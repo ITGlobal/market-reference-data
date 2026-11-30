@@ -2954,14 +2954,6 @@
       "issuerName": "ProShares Trust"
     },
     {
-      "id": "01a22c5d-2216-7a14-af94-a146c00d8e11",
-      "key": "BITO@ITSL",
-      "isin": "US74350X4051",
-      "kind": "Fund",
-      "name": "ProShares Trust",
-      "issuerName": "ProShares Trust"
-    },
-    {
       "id": "01a1165e-d544-76e8-9f0d-376a45148f7d",
       "key": "BITQ@ITSL",
       "isin": "US09175C1036",
@@ -10779,14 +10771,6 @@
       "issuerName": "KALA BIO, Inc."
     },
     {
-      "id": "01a22c5d-2216-7c10-90da-56b4037b700f",
-      "key": "KALA@ITSL",
-      "isin": "US4831194000",
-      "kind": "Equity",
-      "name": "KALA BIO, Inc.",
-      "issuerName": "KALA BIO, Inc."
-    },
-    {
       "id": "01a1165e-d545-7a78-b3e0-3a6b619e3ebb",
       "key": "KALU@ITSL",
       "isin": "US4830077040",
@@ -12173,14 +12157,6 @@
       "id": "01a1165e-d545-798b-b56c-d363da455837",
       "key": "LSTA@ITSL",
       "isin": "US1280583022",
-      "kind": "Equity",
-      "name": "Lisata Therapeutics, Inc.",
-      "issuerName": "Lisata Therapeutics, Inc."
-    },
-    {
-      "id": "01a22c5d-2216-7562-937d-506aea63371d",
-      "key": "LSTA@ITSL",
-      "isin": "US1280584012",
       "kind": "Equity",
       "name": "Lisata Therapeutics, Inc.",
       "issuerName": "Lisata Therapeutics, Inc."
@@ -18465,14 +18441,6 @@
       "issuerName": "SelectQuote, Inc."
     },
     {
-      "id": "01a22c5d-2216-7bb6-b0a4-f36c02133360",
-      "key": "SLQT@ITSL",
-      "isin": "US8163074094",
-      "kind": "Equity",
-      "name": "SelectQuote, Inc.",
-      "issuerName": "SelectQuote, Inc."
-    },
-    {
       "id": "01a1165e-d545-73b3-9de8-f1d1c68da728",
       "key": "SLRC@ITSL",
       "isin": "US83413U1007",
@@ -20422,14 +20390,6 @@
       "issuerName": "ProShares Trust"
     },
     {
-      "id": "01a22c5d-2216-7bd9-8636-897cf9874d49",
-      "key": "UBT@ITSL",
-      "isin": "US74350X6031",
-      "kind": "Fund",
-      "name": "ProShares Trust",
-      "issuerName": "ProShares Trust"
-    },
-    {
       "id": "01a1165e-d545-7aff-93b2-742629e66c49",
       "key": "UCTT@ITSL",
       "isin": "US90385V1070",
@@ -20672,6 +20632,14 @@
       }
     },
     {
+      "id": "01a22c5d-2216-7562-937d-506aea63371d",
+      "key": "US1280584012@ITSL",
+      "isin": "US1280584012",
+      "kind": "Equity",
+      "name": "Lisata Therapeutics, Inc.",
+      "issuerName": "Lisata Therapeutics, Inc."
+    },
+    {
       "id": "01a1e8af-fcf3-7349-b18a-128b5defe402",
       "key": "US1682701@ITSL",
       "isin": "US91282CMH15",
@@ -20687,6 +20655,38 @@
         "dayCount": "ActAct",
         "maturityDate": "2027-01-31"
       }
+    },
+    {
+      "id": "01a22c5d-2216-7c10-90da-56b4037b700f",
+      "key": "US4831194000@ITSL",
+      "isin": "US4831194000",
+      "kind": "Equity",
+      "name": "KALA BIO, Inc.",
+      "issuerName": "KALA BIO, Inc."
+    },
+    {
+      "id": "01a22c5d-2216-7a14-af94-a146c00d8e11",
+      "key": "US74350X4051@ITSL",
+      "isin": "US74350X4051",
+      "kind": "Fund",
+      "name": "ProShares Trust",
+      "issuerName": "ProShares Trust"
+    },
+    {
+      "id": "01a22c5d-2216-7bd9-8636-897cf9874d49",
+      "key": "US74350X6031@ITSL",
+      "isin": "US74350X6031",
+      "kind": "Fund",
+      "name": "ProShares Trust",
+      "issuerName": "ProShares Trust"
+    },
+    {
+      "id": "01a22c5d-2216-7bb6-b0a4-f36c02133360",
+      "key": "US8163074094@ITSL",
+      "isin": "US8163074094",
+      "kind": "Equity",
+      "name": "SelectQuote, Inc.",
+      "issuerName": "SelectQuote, Inc."
     },
     {
       "id": "01a1165e-d544-72e5-a854-d9c90d688ebf",
