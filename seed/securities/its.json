@@ -1634,6 +1634,14 @@
       "issuerName": "Annexon, Inc."
     },
     {
+      "id": "01a22c5d-2216-7927-95d7-bbbeb272ec7f",
+      "key": "ANT@ITSL",
+      "isin": "US03703U1079",
+      "kind": "Equity",
+      "name": "Anthropic, PBC",
+      "issuerName": "Anthropic, PBC"
+    },
+    {
       "id": "01a1165e-d544-79a0-9fb7-f55250b22b39",
       "key": "ANVS@ITSL",
       "isin": "US03615A1088",
@@ -2690,6 +2698,30 @@
       "issuerName": "Boise Cascade Company"
     },
     {
+      "id": "01a22c5d-2216-76bf-90e0-de46a10e1851",
+      "key": "BCCI.cc@ITSL",
+      "isin": "KZPF00000058",
+      "kind": "Fund",
+      "name": "BCC Invest",
+      "issuerName": "BCC Invest"
+    },
+    {
+      "id": "01a22c5d-2216-77b8-a595-13e1db046095",
+      "key": "BCCIrb@ITSL",
+      "isin": "KZPF00000231",
+      "kind": "Fund",
+      "name": "BCC Invest",
+      "issuerName": "BCC Invest"
+    },
+    {
+      "id": "01a22c5d-2216-75d1-9ed8-85055d7b3028",
+      "key": "BCCIwah@ITSL",
+      "isin": "KZPF00000900",
+      "kind": "Fund",
+      "name": "BCC Invest",
+      "issuerName": "BCC Invest"
+    },
+    {
       "id": "01a1165e-d544-7680-90b0-8d5b6b666291",
       "key": "BCE@ITSL",
       "isin": "CA05534B7604",
@@ -2917,6 +2949,14 @@
       "id": "01a1165e-d545-78b0-9b91-fb2ab539a0b6",
       "key": "BITO@ITSL",
       "isin": "US74347G4405",
+      "kind": "Fund",
+      "name": "ProShares Trust",
+      "issuerName": "ProShares Trust"
+    },
+    {
+      "id": "01a22c5d-2216-7a14-af94-a146c00d8e11",
+      "key": "BITO@ITSL",
+      "isin": "US74350X4051",
       "kind": "Fund",
       "name": "ProShares Trust",
       "issuerName": "ProShares Trust"
@@ -8729,6 +8769,23 @@
       }
     },
     {
+      "id": "01a22c5d-2216-7dd0-8bd4-26d8a57ee104",
+      "key": "HCBNb23@ITSL",
+      "isin": "KZ2C00017473",
+      "kind": "Debt",
+      "name": "Home Credit Bank JSC (SB of JSC ForteBank) HCBNb23",
+      "issuerName": "Home Credit Bank JSC (SB of JSC ForteBank)",
+      "debt": {
+        "faceValue": 1000,
+        "faceCurrency": "KZT",
+        "rateType": "Fixed",
+        "couponRate": 17.75,
+        "couponFrequency": "SemiAnnual",
+        "dayCount": "ActAct",
+        "maturityDate": "2027-08-07"
+      }
+    },
+    {
       "id": "01a1165e-d545-7697-95f0-521f8b8cb326",
       "key": "HCBNb25@ITSL",
       "isin": "KZ2C00017333",
@@ -10183,6 +10240,14 @@
       "issuerName": "iShares Trust"
     },
     {
+      "id": "01a22c5d-2215-74a1-9730-3cb3575d1122",
+      "key": "ITEQ@ITSL",
+      "isin": "US0321085997",
+      "kind": "Fund",
+      "name": "Amplify ETF Trust",
+      "issuerName": "Amplify ETF Trust"
+    },
+    {
       "id": "01a1165e-d545-74ae-8148-b9c09df90bc9",
       "key": "ITG@ITSL",
       "isin": "US45047B1052",
@@ -10714,6 +10779,14 @@
       "issuerName": "KALA BIO, Inc."
     },
     {
+      "id": "01a22c5d-2216-7c10-90da-56b4037b700f",
+      "key": "KALA@ITSL",
+      "isin": "US4831194000",
+      "kind": "Equity",
+      "name": "KALA BIO, Inc.",
+      "issuerName": "KALA BIO, Inc."
+    },
+    {
       "id": "01a1165e-d545-7a78-b3e0-3a6b619e3ebb",
       "key": "KALU@ITSL",
       "isin": "US4830077040",
@@ -10736,6 +10809,14 @@
       "kind": "Equity",
       "name": "Kardigan, Inc.",
       "issuerName": "Kardigan, Inc."
+    },
+    {
+      "id": "01a22c5d-2216-745d-96f7-a2199c38744e",
+      "key": "KASXf@ITSL",
+      "isin": "KZPF00000983",
+      "kind": "Fund",
+      "name": "BCC Invest",
+      "issuerName": "BCC Invest"
     },
     {
       "id": "01a1165e-d545-734a-9347-ceba9a9ca682",
@@ -12097,6 +12178,14 @@
       "issuerName": "Lisata Therapeutics, Inc."
     },
     {
+      "id": "01a22c5d-2216-7562-937d-506aea63371d",
+      "key": "LSTA@ITSL",
+      "isin": "US1280584012",
+      "kind": "Equity",
+      "name": "Lisata Therapeutics, Inc.",
+      "issuerName": "Lisata Therapeutics, Inc."
+    },
+    {
       "id": "01a1165e-d545-7cdf-ba23-1e173dd978a2",
       "key": "LSTR@ITSL",
       "isin": "US5150981018",
@@ -12423,6 +12512,14 @@
       "kind": "Equity",
       "name": "Mobileye Global Inc.",
       "issuerName": "Mobileye Global Inc."
+    },
+    {
+      "id": "01a22c5d-2216-7b27-ae16-9f8cd09b64b4",
+      "key": "MBM.f@ITSL",
+      "isin": "KZPF00000991",
+      "kind": "Fund",
+      "name": "BCC Invest",
+      "issuerName": "BCC Invest"
     },
     {
       "id": "01a1165e-d545-7d6c-b5b7-47de2861a8fe",
@@ -12799,6 +12896,14 @@
       "kind": "Equity",
       "name": "TPG Mortgage Investment Trust, Inc.",
       "issuerName": "TPG Mortgage Investment Trust, Inc."
+    },
+    {
+      "id": "01a22c5d-2216-753d-9f70-4f624397811a",
+      "key": "MJ@ITSL",
+      "isin": "US0321084743",
+      "kind": "Fund",
+      "name": "Amplify ETF Trust",
+      "issuerName": "Amplify ETF Trust"
     },
     {
       "id": "01a1165e-d545-7f86-ab6e-4f34cdaaca98",
@@ -18360,6 +18465,14 @@
       "issuerName": "SelectQuote, Inc."
     },
     {
+      "id": "01a22c5d-2216-7bb6-b0a4-f36c02133360",
+      "key": "SLQT@ITSL",
+      "isin": "US8163074094",
+      "kind": "Equity",
+      "name": "SelectQuote, Inc.",
+      "issuerName": "SelectQuote, Inc."
+    },
+    {
       "id": "01a1165e-d545-73b3-9de8-f1d1c68da728",
       "key": "SLRC@ITSL",
       "isin": "US83413U1007",
@@ -20304,6 +20417,14 @@
       "id": "01a1165e-d545-71cc-91b9-79f3860a81bb",
       "key": "UBT@ITSL",
       "isin": "US74347R1721",
+      "kind": "Fund",
+      "name": "ProShares Trust",
+      "issuerName": "ProShares Trust"
+    },
+    {
+      "id": "01a22c5d-2216-7bd9-8636-897cf9874d49",
+      "key": "UBT@ITSL",
+      "isin": "US74350X6031",
       "kind": "Fund",
       "name": "ProShares Trust",
       "issuerName": "ProShares Trust"

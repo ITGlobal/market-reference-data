@@ -86,6 +86,20 @@
       }
     },
     {
+      "id": "01a22c5d-22a8-7621-aa2b-3cbbb10a9bfa",
+      "code": "ANT",
+      "name": "Options on ANT",
+      "venue": "ITSL",
+      "quoteUnit": "Currency",
+      "quoteAsset": "USD",
+      "exerciseStyle": "European",
+      "settlementMethod": "Cash",
+      "premiumStyle": "Upfront",
+      "underlying": {
+        "security": "US03703U1079"
+      }
+    },
+    {
       "id": "01a1165e-d55b-782f-a851-3f42046557f2",
       "code": "APP",
       "name": "Options on APP",
@@ -335,6 +349,20 @@
       "premiumStyle": "Upfront",
       "underlying": {
         "security": "US26603R1068"
+      }
+    },
+    {
+      "id": "01a22c5d-22a8-731b-ab23-dfc626844171",
+      "code": "ENPH",
+      "name": "Options on ENPH",
+      "venue": "ITSL",
+      "quoteUnit": "Currency",
+      "quoteAsset": "USD",
+      "exerciseStyle": "European",
+      "settlementMethod": "Cash",
+      "premiumStyle": "Upfront",
+      "underlying": {
+        "security": "US29355A1079"
       }
     },
     {
@@ -643,6 +671,20 @@
       "premiumStyle": "Upfront",
       "underlying": {
         "security": "US75734B1008"
+      }
+    },
+    {
+      "id": "01a22c5d-22a8-7d77-a25c-4c8ebda98c52",
+      "code": "SEDG",
+      "name": "Options on SEDG",
+      "venue": "ITSL",
+      "quoteUnit": "Currency",
+      "quoteAsset": "USD",
+      "exerciseStyle": "European",
+      "settlementMethod": "Cash",
+      "premiumStyle": "Upfront",
+      "underlying": {
+        "security": "US83417M1045"
       }
     },
     {
