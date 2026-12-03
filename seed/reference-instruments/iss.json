@@ -6111,6 +6111,42 @@
       "venue": "MISX",
       "quoteUnit": "Points",
       "provider": "Московская Биржа"
+    },
+    {
+      "id": "01a22c5b-c426-7267-b329-48da573f89fd",
+      "type": "Index",
+      "code": "AIMOEX",
+      "description": "Индекс МосБиржи - Финуслуг Искусственного Интеллекта",
+      "venue": "MISX",
+      "quoteUnit": "Points",
+      "provider": "Московская Биржа"
+    },
+    {
+      "id": "01a22c5b-c427-73cc-842c-a6d6985a6d67",
+      "type": "Index",
+      "code": "AIMOEXTR",
+      "description": "Индекс МосБиржи - Финуслуг Искусственного Интеллекта полной доходности",
+      "venue": "MISX",
+      "quoteUnit": "Points",
+      "provider": "Московская Биржа"
+    },
+    {
+      "id": "01a22c5b-c427-7669-87d8-4cd41cc57c42",
+      "type": "Index",
+      "code": "FIXANT",
+      "description": "Фиксинг МосБиржи ANT",
+      "venue": "MISX",
+      "quoteUnit": "Points",
+      "provider": "Московская Биржа"
+    },
+    {
+      "id": "01a22c5b-c427-72cf-ba94-cad856fa75af",
+      "type": "Index",
+      "code": "FIXSNDK8",
+      "description": "Фиксинг МосБиржи SNDK 8",
+      "venue": "MISX",
+      "quoteUnit": "Points",
+      "provider": "Московская Биржа"
     }
   ]
 }
