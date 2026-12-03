@@ -42,7 +42,8 @@
           "quoteAsset": { "type": "string", "minLength": 1 },
           "settlementMethod": { "type": "string", "enum": ["Physical", "Cash"] },
           "underlying": { "$ref": "#/$defs/underlying" },
-          "settlementFixing": { "type": "string", "minLength": 1 }
+          "settlementFixing": { "type": "string", "minLength": 1 },
+          "specificationLink": { "type": "string", "pattern": "^https://[^ ]+$" }
         },
         "additionalProperties": false
       }

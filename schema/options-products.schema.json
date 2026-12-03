@@ -55,7 +55,8 @@
           "settlementMethod": { "type": "string", "enum": ["Physical", "Cash"] },
           "premiumStyle": { "type": "string", "enum": ["Upfront", "Margined"] },
           "underlying": { "$ref": "#/$defs/underlying" },
-          "settlementFixing": { "type": "string", "minLength": 1 }
+          "settlementFixing": { "type": "string", "minLength": 1 },
+          "specificationLink": { "type": "string", "pattern": "^https://[^ ]+$" }
         },
         "additionalProperties": false
       }

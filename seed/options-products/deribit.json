@@ -14,7 +14,8 @@
       "premiumStyle": "Upfront",
       "underlying": {
         "asset": "AVAX"
-      }
+      },
+      "specificationLink": "https://support.deribit.com/hc/en-us/articles/31424932728093-Linear-USDC-Options"
     },
     {
       "id": "01a0ed84-7f53-726b-850f-a3037525739e",
@@ -44,7 +45,8 @@
       "premiumStyle": "Upfront",
       "underlying": {
         "asset": "BTC"
-      }
+      },
+      "specificationLink": "https://support.deribit.com/hc/en-us/articles/31424939096093-Inverse-Options"
     },
     {
       "id": "01a0ed7b-46a2-7b91-918b-a38ba38664dc",
@@ -59,7 +61,8 @@
       "premiumStyle": "Upfront",
       "underlying": {
         "asset": "BTC"
-      }
+      },
+      "specificationLink": "https://support.deribit.com/hc/en-us/articles/31424932728093-Linear-USDC-Options"
     },
     {
       "id": "01a0ed84-7f53-7845-bdc2-dbf8ca1a90fa",
@@ -89,7 +92,8 @@
       "premiumStyle": "Upfront",
       "underlying": {
         "asset": "ETH"
-      }
+      },
+      "specificationLink": "https://support.deribit.com/hc/en-us/articles/31424939096093-Inverse-Options"
     },
     {
       "id": "01a0ed7b-46a2-7683-a4ac-3d072c992188",
@@ -104,7 +108,8 @@
       "premiumStyle": "Upfront",
       "underlying": {
         "asset": "ETH"
-      }
+      },
+      "specificationLink": "https://support.deribit.com/hc/en-us/articles/31424932728093-Linear-USDC-Options"
     },
     {
       "id": "01a0ed7b-46a2-7313-9d4c-b180c2702cf2",
@@ -119,7 +124,8 @@
       "premiumStyle": "Upfront",
       "underlying": {
         "asset": "HYPE"
-      }
+      },
+      "specificationLink": "https://support.deribit.com/hc/en-us/articles/31424932728093-Linear-USDC-Options"
     },
     {
       "id": "01a139d0-5ca8-79e4-9e42-0c605ef9796c",
@@ -164,7 +170,8 @@
       "premiumStyle": "Upfront",
       "underlying": {
         "asset": "SOL"
-      }
+      },
+      "specificationLink": "https://support.deribit.com/hc/en-us/articles/31424932728093-Linear-USDC-Options"
     },
     {
       "id": "01a0ed7b-46a2-7266-80cd-32ab9902a40d",
@@ -179,7 +186,8 @@
       "premiumStyle": "Upfront",
       "underlying": {
         "asset": "TRX"
-      }
+      },
+      "specificationLink": "https://support.deribit.com/hc/en-us/articles/31424932728093-Linear-USDC-Options"
     },
     {
       "id": "01a0ed7b-46a2-7615-bfe4-73f456355a03",
@@ -194,7 +202,8 @@
       "premiumStyle": "Upfront",
       "underlying": {
         "asset": "XRP"
-      }
+      },
+      "specificationLink": "https://support.deribit.com/hc/en-us/articles/31424932728093-Linear-USDC-Options"
     }
   ]
 }

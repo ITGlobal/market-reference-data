@@ -12,7 +12,8 @@
       "settlementMethod": "Cash",
       "underlying": {
         "security": "US4642867802"
-      }
+      },
+      "specificationLink": "https://www.moex.com/ru/documents/fyuchersnye-kontrakty-na-inostrannye-tsennye-bumagi-i-raschetnye-znacheniya-na-nih"
     },
     {
       "id": "01a0ec4b-0498-7e3f-a3af-89695c32c701",
@@ -25,7 +26,8 @@
       "settlementMethod": "Cash",
       "underlying": {
         "security": "US37950E2596"
-      }
+      },
+      "specificationLink": "https://www.moex.com/ru/documents/fyuchersnye-kontrakty-na-inostrannye-tsennye-bumagi-i-raschetnye-znacheniya-na-nih"
     },
     {
       "id": "01a0ec4b-0498-75da-9239-bf19015697c3",
@@ -38,7 +40,8 @@
       "settlementMethod": "Cash",
       "underlying": {
         "security": "US4642864007"
-      }
+      },
+      "specificationLink": "https://www.moex.com/ru/documents/fyuchersnye-kontrakty-na-inostrannye-tsennye-bumagi-i-raschetnye-znacheniya-na-nih"
     },
     {
       "id": "01a0ec4b-0498-7304-b5d1-5052363f67b3",
@@ -51,7 +54,8 @@
       "settlementMethod": "Cash",
       "underlying": {
         "security": "DE0005933931"
-      }
+      },
+      "specificationLink": "https://www.moex.com/ru/documents/fyuchersnye-kontrakty-na-inostrannye-tsennye-bumagi-i-raschetnye-znacheniya-na-nih"
     },
     {
       "id": "01a0ec4b-0498-7ff5-8962-655c11499080",
@@ -64,7 +68,8 @@
       "settlementMethod": "Cash",
       "underlying": {
         "security": "US78467X1090"
-      }
+      },
+      "specificationLink": "https://www.moex.com/ru/documents/fyuchersnye-kontrakty-na-inostrannye-tsennye-bumagi-i-raschetnye-znacheniya-na-nih"
     },
     {
       "id": "01a0ec4b-0498-72b1-8c32-fcefe0437a12",
@@ -77,7 +82,8 @@
       "settlementMethod": "Cash",
       "underlying": {
         "security": "US46438R2040"
-      }
+      },
+      "specificationLink": "https://www.moex.com/ru/documents/27258"
     },
     {
       "id": "01a1a0bc-69a3-7e72-8d94-e749d7fa2c0f",
@@ -90,7 +96,8 @@
       "settlementMethod": "Cash",
       "underlying": {
         "security": "US46438R2040"
-      }
+      },
+      "specificationLink": "https://www.moex.com/ru/documents/27258"
     },
     {
       "id": "01a0ec4b-0498-75d6-acc6-bf6f7946a777",
@@ -103,7 +110,8 @@
       "settlementMethod": "Cash",
       "underlying": {
         "security": "HK2800008867"
-      }
+      },
+      "specificationLink": "https://www.moex.com/ru/documents/fyuchersnye-kontrakty-na-inostrannye-tsennye-bumagi-i-raschetnye-znacheniya-na-nih"
     },
     {
       "id": "01a0ec4b-0498-788d-b29f-578e897ef251",
@@ -116,7 +124,8 @@
       "settlementMethod": "Cash",
       "underlying": {
         "security": "KR7000660001"
-      }
+      },
+      "specificationLink": "https://www.moex.com/ru/documents/fyuchersnye-kontrakty-na-inostrannye-tsennye-bumagi-i-raschetnye-znacheniya-na-nih"
     },
     {
       "id": "01a0ec4b-0498-78bc-83ea-3a56a9be0741",
@@ -129,7 +138,8 @@
       "settlementMethod": "Cash",
       "underlying": {
         "security": "US46438F1012"
-      }
+      },
+      "specificationLink": "https://www.moex.com/ru/documents/27258"
     },
     {
       "id": "01a0ec4b-0498-747e-add8-581c93fd41a2",
@@ -142,7 +152,8 @@
       "settlementMethod": "Cash",
       "underlying": {
         "security": "IE00BZCQB185"
-      }
+      },
+      "specificationLink": "https://www.moex.com/ru/documents/fyuchersnye-kontrakty-na-inostrannye-tsennye-bumagi-i-raschetnye-znacheniya-na-nih"
     },
     {
       "id": "01a0ecaa-c728-797a-924c-60996d7acb44",
@@ -158,7 +169,8 @@
           "code": "KEYRATE",
           "venue": "MISX"
         }
-      }
+      },
+      "specificationLink": "https://www.moex.com/ru/documents/fyuchersnye-kontrakty-na-indeksy-dolgovogo-i-denezhnogo-rynka"
     },
     {
       "id": "01a0ec4b-0498-79b8-9cdb-81b9c2bf3c0f",
@@ -171,7 +183,8 @@
       "settlementMethod": "Cash",
       "underlying": {
         "security": "US4642867729"
-      }
+      },
+      "specificationLink": "https://www.moex.com/ru/documents/fyuchersnye-kontrakty-na-inostrannye-tsennye-bumagi-i-raschetnye-znacheniya-na-nih"
     },
     {
       "id": "01a0ec4b-0498-75d8-a11f-69aac482dae7",
@@ -184,7 +197,8 @@
       "settlementMethod": "Cash",
       "underlying": {
         "security": "JP3027710007"
-      }
+      },
+      "specificationLink": "https://www.moex.com/ru/documents/fyuchersnye-kontrakty-na-inostrannye-tsennye-bumagi-i-raschetnye-znacheniya-na-nih"
     },
     {
       "id": "01a0ec4b-0498-7299-bcc2-fab4622189c4",
@@ -197,7 +211,8 @@
       "settlementMethod": "Cash",
       "underlying": {
         "security": "US7223041028"
-      }
+      },
+      "specificationLink": "https://www.moex.com/ru/documents/fyuchersnye-kontrakty-na-inostrannye-tsennye-bumagi-i-raschetnye-znacheniya-na-nih"
     },
     {
       "id": "01a0ec4b-0498-73e6-bf82-759ea2b0196b",
@@ -210,7 +225,8 @@
       "settlementMethod": "Cash",
       "underlying": {
         "security": "US4642876555"
-      }
+      },
+      "specificationLink": "https://www.moex.com/ru/documents/fyuchersnye-kontrakty-na-inostrannye-tsennye-bumagi-i-raschetnye-znacheniya-na-nih"
     },
     {
       "id": "01a0ec4b-0498-7c3b-9b76-b3fb222bb121",
@@ -223,7 +239,8 @@
       "settlementMethod": "Cash",
       "underlying": {
         "security": "KR7005930003"
-      }
+      },
+      "specificationLink": "https://www.moex.com/ru/documents/fyuchersnye-kontrakty-na-inostrannye-tsennye-bumagi-i-raschetnye-znacheniya-na-nih"
     },
     {
       "id": "01a0ec4b-0498-73ed-ad43-c6a69a40d1ec",
@@ -236,7 +253,8 @@
       "settlementMethod": "Cash",
       "underlying": {
         "security": "US46434V4234"
-      }
+      },
+      "specificationLink": "https://www.moex.com/ru/documents/fyuchersnye-kontrakty-na-inostrannye-tsennye-bumagi-i-raschetnye-znacheniya-na-nih"
     },
     {
       "id": "01a0ec4b-0498-7755-bc39-77774265b39b",
@@ -249,7 +267,8 @@
       "settlementMethod": "Cash",
       "underlying": {
         "security": "US46138G6153"
-      }
+      },
+      "specificationLink": "https://www.moex.com/ru/documents/fyuchersnye-kontrakty-na-inostrannye-tsennye-bumagi-i-raschetnye-znacheniya-na-nih"
     },
     {
       "id": "01a0ec4b-0498-781b-bbb0-6652a97dd971",
@@ -262,7 +281,8 @@
       "settlementMethod": "Cash",
       "underlying": {
         "security": "IE0008471009"
-      }
+      },
+      "specificationLink": "https://www.moex.com/ru/documents/fyuchersnye-kontrakty-na-inostrannye-tsennye-bumagi-i-raschetnye-znacheniya-na-nih"
     },
     {
       "id": "01a0ec4b-0498-7a86-933b-f71d61d00c72",
@@ -275,7 +295,8 @@
       "settlementMethod": "Cash",
       "underlying": {
         "security": "KYG875721634"
-      }
+      },
+      "specificationLink": "https://www.moex.com/ru/documents/fyuchersnye-kontrakty-na-inostrannye-tsennye-bumagi-i-raschetnye-znacheniya-na-nih"
     },
     {
       "id": "01a0ec4b-0498-721b-a6c1-a6fc418eef67",
@@ -288,7 +309,8 @@
       "settlementMethod": "Cash",
       "underlying": {
         "security": "US4642874329"
-      }
+      },
+      "specificationLink": "https://www.moex.com/ru/documents/fyuchersnye-kontrakty-na-inostrannye-tsennye-bumagi-i-raschetnye-znacheniya-na-nih"
     },
     {
       "id": "01a0ec4b-0498-768f-a8fd-d7d88932f73e",
@@ -301,7 +323,8 @@
       "settlementMethod": "Cash",
       "underlying": {
         "security": "KYG9830T1067"
-      }
+      },
+      "specificationLink": "https://www.moex.com/ru/documents/fyuchersnye-kontrakty-na-inostrannye-tsennye-bumagi-i-raschetnye-znacheniya-na-nih"
     },
     {
       "id": "01a11bb5-8f81-7007-839e-9fd0c787d687",
@@ -314,7 +337,8 @@
       "settlementMethod": "Physical",
       "underlying": {
         "security": "RU000A0HL5M1"
-      }
+      },
+      "specificationLink": "https://www.moex.com/ru/documents/4979"
     },
     {
       "id": "01a11bb5-8f81-7008-a4a4-e21a27f99581",
@@ -327,7 +351,8 @@
       "settlementMethod": "Physical",
       "underlying": {
         "security": "RU0009046510"
-      }
+      },
+      "specificationLink": "https://www.moex.com/ru/documents/4979"
     },
     {
       "id": "01a11bb5-8f81-7009-8eca-090a035bbf33",
@@ -340,7 +365,8 @@
       "settlementMethod": "Physical",
       "underlying": {
         "security": "RU000A0JSQ90"
-      }
+      },
+      "specificationLink": "https://www.moex.com/ru/documents/4979"
     },
     {
       "id": "01a11bb5-8f81-700a-8b61-0cb8dba07082",
@@ -353,7 +379,8 @@
       "settlementMethod": "Physical",
       "underlying": {
         "security": "US98387E2054"
-      }
+      },
+      "specificationLink": "https://www.moex.com/ru/documents/fyuchersnye-kontrakty-na-inostrannye-tsennye-bumagi-i-raschetnye-znacheniya-na-nih"
     },
     {
       "id": "01a11bb5-8f81-700b-9ee6-71492769cf17",
@@ -366,7 +393,8 @@
       "settlementMethod": "Physical",
       "underlying": {
         "security": "US5603172082"
-      }
+      },
+      "specificationLink": "https://www.moex.com/ru/documents/fyuchersnye-kontrakty-na-inostrannye-tsennye-bumagi-i-raschetnye-znacheniya-na-nih"
     },
     {
       "id": "01a11bb5-8f81-700c-9d9d-919c0405870c",
@@ -379,7 +407,8 @@
       "settlementMethod": "Physical",
       "underlying": {
         "security": "RU000A0DKVS5"
-      }
+      },
+      "specificationLink": "https://www.moex.com/ru/documents/4979"
     },
     {
       "id": "01a11bb5-8f81-700d-96ec-b82a89d61004",
@@ -392,7 +421,8 @@
       "settlementMethod": "Physical",
       "underlying": {
         "security": "RU000A0JP7J7"
-      }
+      },
+      "specificationLink": "https://www.moex.com/ru/documents/4979"
     },
     {
       "id": "01a11bb5-8f81-700e-ab9f-530a7c835065",
@@ -405,7 +435,8 @@
       "settlementMethod": "Physical",
       "underlying": {
         "security": "RU000A0JNAA8"
-      }
+      },
+      "specificationLink": "https://www.moex.com/ru/documents/4979"
     },
     {
       "id": "01a11bb5-8f81-700f-9778-d6b955c0f866",
@@ -418,7 +449,8 @@
       "settlementMethod": "Physical",
       "underlying": {
         "security": "JE00B6T5S470"
-      }
+      },
+      "specificationLink": "https://www.moex.com/ru/documents/fyuchersnye-kontrakty-na-inostrannye-tsennye-bumagi-i-raschetnye-znacheniya-na-nih"
     },
     {
       "id": "01a11bb5-8f81-7010-b7a4-702e214675b5",
@@ -431,7 +463,8 @@
       "settlementMethod": "Physical",
       "underlying": {
         "security": "RU000A0JPVJ0"
-      }
+      },
+      "specificationLink": "https://www.moex.com/ru/documents/4979"
     },
     {
       "id": "01a11bb5-8f81-7011-820e-fc16bc1f77ec",
@@ -444,7 +477,8 @@
       "settlementMethod": "Physical",
       "underlying": {
         "security": "US87238U2033"
-      }
+      },
+      "specificationLink": "https://www.moex.com/ru/documents/fyuchersnye-kontrakty-na-inostrannye-tsennye-bumagi-i-raschetnye-znacheniya-na-nih"
     },
     {
       "id": "01a11bb5-8f81-7012-904e-ed63868475bd",
@@ -457,7 +491,8 @@
       "settlementMethod": "Physical",
       "underlying": {
         "security": "NL0009805522"
-      }
+      },
+      "specificationLink": "https://www.moex.com/ru/documents/fyuchersnye-kontrakty-na-inostrannye-tsennye-bumagi-i-raschetnye-znacheniya-na-nih"
     },
     {
       "id": "01a11bb5-8f81-7013-b9b1-ed6cddb21c1d",
@@ -470,7 +505,8 @@
       "settlementMethod": "Cash",
       "underlying": {
         "asset": "ALUM"
-      }
+      },
+      "specificationLink": "https://www.moex.com/ru/documents/17695"
     },
     {
       "id": "01a11bb5-8f81-7014-b428-142ce7356af2",
@@ -483,7 +519,8 @@
       "settlementMethod": "Cash",
       "underlying": {
         "asset": "COPPER"
-      }
+      },
+      "specificationLink": "https://www.moex.com/ru/documents/17695"
     },
     {
       "id": "01a11bb5-8f81-7015-bafa-dcfcc36716f8",
@@ -496,7 +533,8 @@
       "settlementMethod": "Cash",
       "underlying": {
         "asset": "NICKEL"
-      }
+      },
+      "specificationLink": "https://www.moex.com/ru/documents/17695"
     },
     {
       "id": "01a11bb5-8f81-7016-8968-6909095f6986",
@@ -509,7 +547,8 @@
       "settlementMethod": "Cash",
       "underlying": {
         "asset": "ZINC"
-      }
+      },
+      "specificationLink": "https://www.moex.com/ru/documents/17695"
     },
     {
       "id": "01a11bb5-8f81-7017-ae43-4fc2b43a8ed1",
@@ -522,7 +561,8 @@
       "settlementMethod": "Cash",
       "underlying": {
         "asset": "WTI"
-      }
+      },
+      "specificationLink": "https://www.moex.com/ru/documents/26811"
     },
     {
       "id": "01a11bb5-8f81-7018-bcbc-1059d7432756",
@@ -535,7 +575,8 @@
       "settlementMethod": "Cash",
       "underlying": {
         "asset": "XAU"
-      }
+      },
+      "specificationLink": "https://www.moex.com/ru/documents/25655"
     },
     {
       "id": "01a11bb5-8f81-7019-9f7e-15e681219ca0",
@@ -548,7 +589,8 @@
       "settlementMethod": "Cash",
       "underlying": {
         "asset": "XAG"
-      }
+      },
+      "specificationLink": "https://www.moex.com/ru/documents/25655"
     },
     {
       "id": "01a11bb5-8f81-701a-b47f-80d147a094b2",
@@ -561,7 +603,8 @@
       "settlementMethod": "Cash",
       "underlying": {
         "asset": "WHEAT"
-      }
+      },
+      "specificationLink": "https://www.moex.com/ru/documents/24522"
     },
     {
       "id": "01a15db5-c388-787e-bd89-6416c33f61d8",
@@ -575,7 +618,8 @@
       "underlying": {
         "security": "US03823U1025"
       },
-      "settlementFixing": "IUSD2"
+      "settlementFixing": "IUSD2",
+      "specificationLink": "https://spbexchange.ru/about/raskrytie_informacii/vn_norm_docs/specf_icb/"
     },
     {
       "id": "01a15db5-c388-7a66-a955-ec4254845b5b",
@@ -589,7 +633,8 @@
       "underlying": {
         "security": "US21873S1087"
       },
-      "settlementFixing": "IUSD2"
+      "settlementFixing": "IUSD2",
+      "specificationLink": "https://spbexchange.ru/about/raskrytie_informacii/vn_norm_docs/specf_icb/"
     },
     {
       "id": "01a15db5-c388-7ef6-b267-14dec18e9892",
@@ -603,7 +648,8 @@
       "underlying": {
         "security": "US4576422053"
       },
-      "settlementFixing": "IUSD2"
+      "settlementFixing": "IUSD2",
+      "specificationLink": "https://spbexchange.ru/about/raskrytie_informacii/vn_norm_docs/specf_icb/"
     },
     {
       "id": "01a15db5-c388-7144-87b9-7168ce457d96",
@@ -617,7 +663,8 @@
       "underlying": {
         "security": "US02156V1098"
       },
-      "settlementFixing": "IUSD2"
+      "settlementFixing": "IUSD2",
+      "specificationLink": "https://spbexchange.ru/about/raskrytie_informacii/vn_norm_docs/specf_icb/"
     },
     {
       "id": "01a15db5-c388-7178-b593-1ed634df294a",
@@ -631,7 +678,8 @@
       "underlying": {
         "security": "US88023B1035"
       },
-      "settlementFixing": "IUSD2"
+      "settlementFixing": "IUSD2",
+      "specificationLink": "https://spbexchange.ru/about/raskrytie_informacii/vn_norm_docs/specf_icb/"
     },
     {
       "id": "01a15db5-c388-7bbe-b811-c933bf519c85",
@@ -645,7 +693,8 @@
       "underlying": {
         "security": "US75734B1008"
       },
-      "settlementFixing": "IUSD2"
+      "settlementFixing": "IUSD2",
+      "specificationLink": "https://spbexchange.ru/about/raskrytie_informacii/vn_norm_docs/specf_icb/"
     },
     {
       "id": "01a15db5-c388-7f5c-8d63-3b04ba0c1369",
@@ -659,7 +708,8 @@
       "underlying": {
         "security": "US46222L1089"
       },
-      "settlementFixing": "IUSD2"
+      "settlementFixing": "IUSD2",
+      "specificationLink": "https://spbexchange.ru/about/raskrytie_informacii/vn_norm_docs/specf_icb/"
     },
     {
       "id": "01a15db5-c388-7d30-b843-c6ee0b4c66b0",
@@ -673,7 +723,8 @@
       "underlying": {
         "security": "KYG254571055"
       },
-      "settlementFixing": "IUSD2"
+      "settlementFixing": "IUSD2",
+      "specificationLink": "https://spbexchange.ru/about/raskrytie_informacii/vn_norm_docs/specf_icb/"
     }
   ]
 }
