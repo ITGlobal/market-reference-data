@@ -717,7 +717,8 @@
       "settlementMethod": "Cash",
       "underlying": {
         "security": "US4642872349"
-      }
+      },
+      "specificationLink": "https://www.moex.com/ru/documents/fyuchersnye-kontrakty-na-inostrannye-tsennye-bumagi-i-raschetnye-znacheniya-na-nih"
     },
     {
       "id": "01a0ec4b-0498-78a2-92d3-e485a2d5c9ee",
