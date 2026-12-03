@@ -2354,6 +2354,14 @@
       "issuerName": "AeroVironment, Inc."
     },
     {
+      "id": "01a23aec-f7d6-74c0-a5da-65c257e77db6",
+      "key": "AVBC@ITSL",
+      "isin": "US05369T1007",
+      "kind": "Equity",
+      "name": "Avidia Bancorp, Inc.",
+      "issuerName": "Avidia Bancorp, Inc."
+    },
+    {
       "id": "01a1165e-d544-7292-94d8-c85e9d169b24",
       "key": "AVD@ITSL",
       "isin": "US0303711081",
@@ -2944,6 +2952,14 @@
       "kind": "Fund",
       "name": "Bitwise Bitcoin ETF",
       "issuerName": "Bitwise Bitcoin ETF"
+    },
+    {
+      "id": "01a23aec-f7d7-7edc-9773-4cb49e5c87a3",
+      "key": "BITI@ITSL",
+      "isin": "US74350X2071",
+      "kind": "Fund",
+      "name": "ProShares Trust",
+      "issuerName": "ProShares Trust"
     },
     {
       "id": "01a1165e-d545-78b0-9b91-fb2ab539a0b6",
@@ -8348,6 +8364,14 @@
       "kind": "Fund",
       "name": "Global Single Div Stoсk ЕTF Umbrеlla OEIC PLC.",
       "issuerName": "Global Single Div Stoсk ЕTF Umbrеlla OEIC PLC."
+    },
+    {
+      "id": "01a23aec-f7d7-748f-a0ad-57b883db7338",
+      "key": "GOVT@ITSL",
+      "isin": "US46429B2676",
+      "kind": "Fund",
+      "name": "iShares Trust",
+      "issuerName": "iShares Trust"
     },
     {
       "id": "01a1165e-d545-7a5e-b629-8a57a4b9b9c1",
@@ -17481,6 +17505,14 @@
       "issuerName": "Runway Growth Finance Corp."
     },
     {
+      "id": "01a23aec-f7d7-7543-9a73-2b9f7a0bfa6f",
+      "key": "RWM@ITSL",
+      "isin": "US74350X7021",
+      "kind": "Fund",
+      "name": "ProShares Trust",
+      "issuerName": "ProShares Trust"
+    },
+    {
       "id": "01a1165e-d545-7345-aaf4-c4ebf5ae490c",
       "key": "RWT@ITSL",
       "isin": "US7580754023",
@@ -18561,6 +18593,14 @@
       "issuerName": "Semtech Corporation"
     },
     {
+      "id": "01a23aec-f7d7-7fed-ab2f-cd0cd2f242be",
+      "key": "SN@ITSL",
+      "isin": "KYG8068L1086",
+      "kind": "Equity",
+      "name": "SharkNinja, Inc.",
+      "issuerName": "SharkNinja, Inc."
+    },
+    {
       "id": "01a1165e-d545-7798-b7d0-2032571ee87f",
       "key": "SNDR@ITSL",
       "isin": "US80689H1023",
@@ -18695,6 +18735,14 @@
       "kind": "Fund",
       "name": "SPDR Series Trust",
       "issuerName": "SPDR Series Trust"
+    },
+    {
+      "id": "01a23aec-f7d7-7e68-b124-9504461850ee",
+      "key": "SPDN@ITSL",
+      "isin": "US25460E8690",
+      "kind": "Fund",
+      "name": "Direxion Shares ETF Trust",
+      "issuerName": "Direxion Shares ETF Trust"
     },
     {
       "id": "01a1165e-d545-761b-8cbf-8b1bfa887c8a",
@@ -19135,6 +19183,14 @@
       "kind": "Equity",
       "name": "StoneCo Ltd.",
       "issuerName": "StoneCo Ltd."
+    },
+    {
+      "id": "01a23aec-f7d7-75c2-88c1-ec6fd8ca95ad",
+      "key": "STNG@ITSL",
+      "isin": "MHY7542C1306",
+      "kind": "Equity",
+      "name": "Scorpio Tankers Inc.",
+      "issuerName": "Scorpio Tankers Inc."
     },
     {
       "id": "01a1165e-d545-7e62-b2cd-c2b08d021133",
@@ -20657,6 +20713,14 @@
       }
     },
     {
+      "id": "01a23aec-f7d7-7052-b791-6b3d2cb20cb9",
+      "key": "US2312695073@ITSL",
+      "isin": "US2312695073",
+      "kind": "Equity",
+      "name": "Curis, Inc.",
+      "issuerName": "Curis, Inc."
+    },
+    {
       "id": "01a22c5d-2216-7c10-90da-56b4037b700f",
       "key": "US4831194000@ITSL",
       "isin": "US4831194000",
@@ -20687,6 +20751,22 @@
       "kind": "Equity",
       "name": "SelectQuote, Inc.",
       "issuerName": "SelectQuote, Inc."
+    },
+    {
+      "id": "01a23aec-f7d7-7fb5-8736-ac2608fc0711",
+      "key": "US82935V5057@ITSL",
+      "isin": "US82935V5057",
+      "kind": "Equity",
+      "name": "Compower Ltd.",
+      "issuerName": "Compower Ltd."
+    },
+    {
+      "id": "01a23aec-f7d7-7477-afc1-0333b64d6f51",
+      "key": "US92852R8097@ITSL",
+      "isin": "US92852R8097",
+      "kind": "Equity",
+      "name": "Vivakor, Inc.",
+      "issuerName": "Vivakor, Inc."
     },
     {
       "id": "01a1165e-d544-72e5-a854-d9c90d688ebf",
