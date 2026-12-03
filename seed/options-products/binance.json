@@ -14,7 +14,8 @@
       "premiumStyle": "Upfront",
       "underlying": {
         "asset": "BNB"
-      }
+      },
+      "specificationLink": "https://www.binance.com/en/about-legal/contractspecs-options"
     },
     {
       "id": "01a144c4-d137-7837-bb8e-f0177887d9f3",
@@ -29,7 +30,8 @@
       "premiumStyle": "Upfront",
       "underlying": {
         "asset": "BTC"
-      }
+      },
+      "specificationLink": "https://www.binance.com/en/about-legal/contractspecs-options"
     },
     {
       "id": "01a144c4-d137-7171-8140-1b43d6b93f41",
@@ -44,7 +46,8 @@
       "premiumStyle": "Upfront",
       "underlying": {
         "asset": "DOGE"
-      }
+      },
+      "specificationLink": "https://www.binance.com/en/about-legal/contractspecs-options"
     },
     {
       "id": "01a144c4-d137-7f23-ab98-110533403dec",
@@ -59,7 +62,8 @@
       "premiumStyle": "Upfront",
       "underlying": {
         "asset": "ETH"
-      }
+      },
+      "specificationLink": "https://www.binance.com/en/about-legal/contractspecs-options"
     },
     {
       "id": "01a144c4-d137-726f-8314-b803c5fa419f",
@@ -74,7 +78,8 @@
       "premiumStyle": "Upfront",
       "underlying": {
         "asset": "SOL"
-      }
+      },
+      "specificationLink": "https://www.binance.com/en/about-legal/contractspecs-options"
     },
     {
       "id": "01a144c4-d137-7931-8377-e4343273f23f",
@@ -89,7 +94,8 @@
       "premiumStyle": "Upfront",
       "underlying": {
         "asset": "XAG"
-      }
+      },
+      "specificationLink": "https://www.binance.com/en/about-legal/contractspecs-commodities-options"
     },
     {
       "id": "01a144c4-d137-7c9e-b1da-2b1847b167e0",
@@ -104,7 +110,8 @@
       "premiumStyle": "Upfront",
       "underlying": {
         "asset": "XAU"
-      }
+      },
+      "specificationLink": "https://www.binance.com/en/about-legal/contractspecs-commodities-options"
     },
     {
       "id": "01a144c4-d137-7597-8a2d-5464b27f764a",
@@ -119,7 +126,8 @@
       "premiumStyle": "Upfront",
       "underlying": {
         "asset": "XRP"
-      }
+      },
+      "specificationLink": "https://www.binance.com/en/about-legal/contractspecs-options"
     }
   ]
 }

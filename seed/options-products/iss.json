@@ -17,7 +17,8 @@
           "code": "AFKS",
           "venue": "MISX"
         }
-      }
+      },
+      "specificationLink": "https://www.moex.com/ru/documents/8123"
     },
     {
       "id": "01a0f24e-75f2-7be9-9dcf-d444a5b3528f",
@@ -32,7 +33,8 @@
       "premiumStyle": "Upfront",
       "underlying": {
         "security": "RU000A0DQZE3"
-      }
+      },
+      "specificationLink": "https://www.moex.com/ru/documents/24520"
     },
     {
       "id": "01a0ec4b-049e-79a8-b136-6eea6eaff12b",
@@ -50,7 +52,8 @@
           "code": "AFLT",
           "venue": "MISX"
         }
-      }
+      },
+      "specificationLink": "https://www.moex.com/ru/documents/8123"
     },
     {
       "id": "01a0f24e-75f2-7252-90a2-a241191051a4",
@@ -65,7 +68,8 @@
       "premiumStyle": "Upfront",
       "underlying": {
         "security": "RU0009062285"
-      }
+      },
+      "specificationLink": "https://www.moex.com/ru/documents/24520"
     },
     {
       "id": "01a0f24e-75f2-77c8-8f4b-2c6261881eda",
@@ -83,7 +87,8 @@
           "code": "ALRS",
           "venue": "MISX"
         }
-      }
+      },
+      "specificationLink": "https://www.moex.com/ru/documents/8123"
     },
     {
       "id": "01a0ec4b-049e-7035-a008-43a128ea6c2b",
@@ -98,7 +103,8 @@
       "premiumStyle": "Upfront",
       "underlying": {
         "security": "RU0007252813"
-      }
+      },
+      "specificationLink": "https://www.moex.com/ru/documents/24520"
     },
     {
       "id": "01a0ec4b-049e-7c81-a51f-a883cdff4c6d",
@@ -113,7 +119,8 @@
       "premiumStyle": "Upfront",
       "underlying": {
         "security": "RU000A106T36"
-      }
+      },
+      "specificationLink": "https://www.moex.com/ru/documents/24520"
     },
     {
       "id": "01a0ec4b-049e-715e-ae50-2cb74f8b32af",
@@ -131,7 +138,8 @@
           "code": "BR",
           "venue": "MISX"
         }
-      }
+      },
+      "specificationLink": "https://www.moex.com/ru/documents/26812"
     },
     {
       "id": "01a0ec4b-049f-7705-8fe0-a004677bea7a",
@@ -146,7 +154,8 @@
       "premiumStyle": "Upfront",
       "underlying": {
         "security": "RU0009046510"
-      }
+      },
+      "specificationLink": "https://www.moex.com/ru/documents/24520"
     },
     {
       "id": "01a0ec4b-049f-72a2-9c6b-7a050f56f94f",
@@ -164,7 +173,8 @@
           "code": "CNY",
           "venue": "MISX"
         }
-      }
+      },
+      "specificationLink": "https://www.moex.com/ru/documents/9260"
     },
     {
       "id": "01a0f24e-75f2-759b-89c2-e74d3acb91d7",
@@ -180,7 +190,8 @@
       "underlying": {
         "asset": "CNY"
       },
-      "settlementFixing": "CNYFIXME"
+      "settlementFixing": "CNYFIXME",
+      "specificationLink": "https://www.moex.com/ru/documents/25666"
     },
     {
       "id": "01a0ec4b-049f-7d76-8b6c-2e8576b0947c",
@@ -213,7 +224,8 @@
       "premiumStyle": "Upfront",
       "underlying": {
         "security": "RU000A107ER5"
-      }
+      },
+      "specificationLink": "https://www.moex.com/ru/documents/24520"
     },
     {
       "id": "01a0ec4b-049f-7ffe-bdac-925476fc6a90",
@@ -231,7 +243,8 @@
           "code": "ED",
           "venue": "MISX"
         }
-      }
+      },
+      "specificationLink": "https://www.moex.com/ru/documents/13956"
     },
     {
       "id": "01a0ec4b-049f-76af-b347-83aad8c0de15",
@@ -249,7 +262,8 @@
           "code": "Eu",
           "venue": "MISX"
         }
-      }
+      },
+      "specificationLink": "https://www.moex.com/ru/documents/9260"
     },
     {
       "id": "01a0f24e-75f2-7e4f-bc08-aba30c161546",
@@ -265,7 +279,8 @@
       "underlying": {
         "asset": "EUR"
       },
-      "settlementFixing": "EURFIXME"
+      "settlementFixing": "EURFIXME",
+      "specificationLink": "https://www.moex.com/ru/documents/25666"
     },
     {
       "id": "01a0ec4b-049f-7c01-bcf8-1fd44066da04",
@@ -283,7 +298,8 @@
           "code": "FEES",
           "venue": "MISX"
         }
-      }
+      },
+      "specificationLink": "https://www.moex.com/ru/documents/8123"
     },
     {
       "id": "01a0f24e-75f2-79b0-a388-06c9b51e8f7c",
@@ -298,7 +314,8 @@
       "premiumStyle": "Upfront",
       "underlying": {
         "security": "RU000A0JPNN9"
-      }
+      },
+      "specificationLink": "https://www.moex.com/ru/documents/24520"
     },
     {
       "id": "01a0f24e-75f2-7f0f-bfcb-785b82a8bfb8",
@@ -316,7 +333,8 @@
           "code": "GAZR",
           "venue": "MISX"
         }
-      }
+      },
+      "specificationLink": "https://www.moex.com/ru/documents/8123"
     },
     {
       "id": "01a0ec4b-049f-7c1b-afb4-e60710db9471",
@@ -331,7 +349,8 @@
       "premiumStyle": "Upfront",
       "underlying": {
         "security": "RU0007661625"
-      }
+      },
+      "specificationLink": "https://www.moex.com/ru/documents/24520"
     },
     {
       "id": "01a0ec4b-049f-7f10-b429-09ecdd1ee4dc",
@@ -347,7 +366,8 @@
       "underlying": {
         "asset": "XAU"
       },
-      "settlementFixing": "GOLDFIXME"
+      "settlementFixing": "GOLDFIXME",
+      "specificationLink": "https://www.moex.com/ru/documents/26022"
     },
     {
       "id": "01a0f24e-75f2-7d8f-8ab5-e0f20c7a67c7",
@@ -365,7 +385,8 @@
           "code": "GMKN",
           "venue": "MISX"
         }
-      }
+      },
+      "specificationLink": "https://www.moex.com/ru/documents/8123"
     },
     {
       "id": "01a0ec4b-049f-79f3-ac7a-62b0195b3b28",
@@ -380,7 +401,8 @@
       "premiumStyle": "Upfront",
       "underlying": {
         "security": "RU0007288411"
-      }
+      },
+      "specificationLink": "https://www.moex.com/ru/documents/24520"
     },
     {
       "id": "01a0ec4b-049f-7921-bb68-54a41895d230",
@@ -398,7 +420,8 @@
           "code": "GOLD",
           "venue": "MISX"
         }
-      }
+      },
+      "specificationLink": "https://www.moex.com/ru/documents/9950"
     },
     {
       "id": "01a0ec4b-049f-7a57-b862-fd229b465c93",
@@ -434,7 +457,8 @@
           "code": "HYDR",
           "venue": "MISX"
         }
-      }
+      },
+      "specificationLink": "https://www.moex.com/ru/documents/8123"
     },
     {
       "id": "01a0ec4b-049f-76c1-83aa-4406c71aef0f",
@@ -452,7 +476,8 @@
           "code": "IMOEX",
           "venue": "MISX"
         }
-      }
+      },
+      "specificationLink": "https://www.moex.com/ru/documents/26215"
     },
     {
       "id": "01a0ec4b-049f-72c5-8cae-fb29ed4ecfe8",
@@ -470,7 +495,8 @@
           "code": "IRAO",
           "venue": "MISX"
         }
-      }
+      },
+      "specificationLink": "https://www.moex.com/ru/documents/8123"
     },
     {
       "id": "01a0f24e-75f2-78ad-9d4c-886bd9f8bad7",
@@ -485,7 +511,8 @@
       "premiumStyle": "Upfront",
       "underlying": {
         "security": "RU000A0JPNM1"
-      }
+      },
+      "specificationLink": "https://www.moex.com/ru/documents/24520"
     },
     {
       "id": "01a0ec4b-049f-7397-8299-3d8ce49a0c94",
@@ -500,7 +527,8 @@
       "premiumStyle": "Upfront",
       "underlying": {
         "security": "RU000A0JNAB6"
-      }
+      },
+      "specificationLink": "https://www.moex.com/ru/documents/24520"
     },
     {
       "id": "01a0f24e-75f2-7455-b4cf-97fbb53bcd44",
@@ -518,7 +546,8 @@
           "code": "LKOH",
           "venue": "MISX"
         }
-      }
+      },
+      "specificationLink": "https://www.moex.com/ru/documents/8123"
     },
     {
       "id": "01a0ec4b-049f-7493-9367-3bb28cadba09",
@@ -533,7 +562,8 @@
       "premiumStyle": "Upfront",
       "underlying": {
         "security": "RU0009024277"
-      }
+      },
+      "specificationLink": "https://www.moex.com/ru/documents/24520"
     },
     {
       "id": "01a0ec4b-049f-74ca-b9a2-5a525e0772be",
@@ -551,7 +581,8 @@
           "code": "MAGN",
           "venue": "MISX"
         }
-      }
+      },
+      "specificationLink": "https://www.moex.com/ru/documents/8123"
     },
     {
       "id": "01a0f24e-75f2-733f-9086-53c56cba812d",
@@ -566,7 +597,8 @@
       "premiumStyle": "Upfront",
       "underlying": {
         "security": "RU0009084396"
-      }
+      },
+      "specificationLink": "https://www.moex.com/ru/documents/24520"
     },
     {
       "id": "01a0f24e-75f2-7ca6-99fd-d5cd5336adc1",
@@ -584,7 +616,8 @@
           "code": "MGNT",
           "venue": "MISX"
         }
-      }
+      },
+      "specificationLink": "https://www.moex.com/ru/documents/8123"
     },
     {
       "id": "01a0ec4b-049f-708e-bb48-4a4b4e8823f1",
@@ -599,7 +632,8 @@
       "premiumStyle": "Upfront",
       "underlying": {
         "security": "RU000A0JKQU8"
-      }
+      },
+      "specificationLink": "https://www.moex.com/ru/documents/24520"
     },
     {
       "id": "01a0ec4b-049f-701f-9ec7-8817ca95d40f",
@@ -617,7 +651,8 @@
           "code": "MIX",
           "venue": "MISX"
         }
-      }
+      },
+      "specificationLink": "https://www.moex.com/ru/documents/3257"
     },
     {
       "id": "01a0f24e-75f2-7286-8f15-286a081a9135",
@@ -635,7 +670,8 @@
           "code": "MOEX",
           "venue": "MISX"
         }
-      }
+      },
+      "specificationLink": "https://www.moex.com/ru/documents/8123"
     },
     {
       "id": "01a0ec4b-049f-7d86-a80e-37fdd1290f05",
@@ -650,7 +686,8 @@
       "premiumStyle": "Upfront",
       "underlying": {
         "security": "RU000A0JR4A1"
-      }
+      },
+      "specificationLink": "https://www.moex.com/ru/documents/24520"
     },
     {
       "id": "01a0ec4b-049f-7d56-ae0c-34c5c3cfc70f",
@@ -665,7 +702,8 @@
       "premiumStyle": "Upfront",
       "underlying": {
         "security": "RU0008958863"
-      }
+      },
+      "specificationLink": "https://www.moex.com/ru/documents/24520"
     },
     {
       "id": "01a0ec4b-049f-722c-97cb-33e9e3c97a16",
@@ -680,7 +718,8 @@
       "premiumStyle": "Upfront",
       "underlying": {
         "security": "RU000A0DKXV5"
-      }
+      },
+      "specificationLink": "https://www.moex.com/ru/documents/24520"
     },
     {
       "id": "01a0f24e-75f2-78a0-b292-085013207784",
@@ -698,7 +737,8 @@
           "code": "MTSI",
           "venue": "MISX"
         }
-      }
+      },
+      "specificationLink": "https://www.moex.com/ru/documents/8123"
     },
     {
       "id": "01a0ec4b-049f-788d-a756-086ae71e77fa",
@@ -713,7 +753,8 @@
       "premiumStyle": "Upfront",
       "underlying": {
         "security": "RU0007775219"
-      }
+      },
+      "specificationLink": "https://www.moex.com/ru/documents/24520"
     },
     {
       "id": "01a0ec4b-049f-7268-a46b-bf64882ac468",
@@ -731,7 +772,8 @@
           "code": "MXI",
           "venue": "MISX"
         }
-      }
+      },
+      "specificationLink": "https://www.moex.com/ru/documents/10062"
     },
     {
       "id": "01a0ec4b-049f-73c8-9c74-9ace7ed67fb2",
@@ -749,7 +791,8 @@
           "code": "NASD",
           "venue": "MISX"
         }
-      }
+      },
+      "specificationLink": "https://www.moex.com/ru/documents/24732"
     },
     {
       "id": "01a0ec4b-049f-7f5a-89b8-888488ec82de",
@@ -767,7 +810,8 @@
           "code": "NG",
           "venue": "MISX"
         }
-      }
+      },
+      "specificationLink": "https://www.moex.com/ru/documents/26812"
     },
     {
       "id": "01a0ec4b-049f-73e6-a3e4-48d54a1304e1",
@@ -785,7 +829,8 @@
           "code": "NLMK",
           "venue": "MISX"
         }
-      }
+      },
+      "specificationLink": "https://www.moex.com/ru/documents/8123"
     },
     {
       "id": "01a0f24e-75f2-758a-9293-a0752d2a6cb3",
@@ -800,7 +845,8 @@
       "premiumStyle": "Upfront",
       "underlying": {
         "security": "RU0009046452"
-      }
+      },
+      "specificationLink": "https://www.moex.com/ru/documents/24520"
     },
     {
       "id": "01a0ec4b-049f-79ce-a3e5-a0752d25c793",
@@ -815,7 +861,8 @@
       "premiumStyle": "Upfront",
       "underlying": {
         "security": "RU000A0DKVS5"
-      }
+      },
+      "specificationLink": "https://www.moex.com/ru/documents/24520"
     },
     {
       "id": "01a0ec4b-049f-79b1-b1c2-77774ae7176a",
@@ -830,7 +877,8 @@
       "premiumStyle": "Upfront",
       "underlying": {
         "security": "RU000A10CW95"
-      }
+      },
+      "specificationLink": "https://www.moex.com/ru/documents/24520"
     },
     {
       "id": "01a0ec4b-049f-7121-93d7-15a7c031bcae",
@@ -848,7 +896,8 @@
           "code": "PLT",
           "venue": "MISX"
         }
-      }
+      },
+      "specificationLink": "https://www.moex.com/ru/documents/9950"
     },
     {
       "id": "01a0ec4b-049f-749a-9c73-7e3b996737f8",
@@ -863,7 +912,8 @@
       "premiumStyle": "Upfront",
       "underlying": {
         "security": "RU000A0JNAA8"
-      }
+      },
+      "specificationLink": "https://www.moex.com/ru/documents/24520"
     },
     {
       "id": "01a0ec4b-049f-7baa-96d3-86ab7c9e5bcc",
@@ -878,7 +928,8 @@
       "premiumStyle": "Upfront",
       "underlying": {
         "security": "RU000A103X66"
-      }
+      },
+      "specificationLink": "https://www.moex.com/ru/documents/24520"
     },
     {
       "id": "01a0f24e-75f2-7aae-9f83-06da835c3af1",
@@ -896,7 +947,8 @@
           "code": "ROSN",
           "venue": "MISX"
         }
-      }
+      },
+      "specificationLink": "https://www.moex.com/ru/documents/8123"
     },
     {
       "id": "01a0ec4b-049f-73e7-9fb9-223cb0a676bf",
@@ -911,7 +963,8 @@
       "premiumStyle": "Upfront",
       "underlying": {
         "security": "RU000A0J2Q06"
-      }
+      },
+      "specificationLink": "https://www.moex.com/ru/documents/24520"
     },
     {
       "id": "01a0ec4b-049f-7aba-a508-da06387d60ba",
@@ -929,7 +982,8 @@
           "code": "RTKM",
           "venue": "MISX"
         }
-      }
+      },
+      "specificationLink": "https://www.moex.com/ru/documents/8123"
     },
     {
       "id": "01a0f24e-75f2-72ea-8822-c336b6c2475a",
@@ -944,7 +998,8 @@
       "premiumStyle": "Upfront",
       "underlying": {
         "security": "RU0008943394"
-      }
+      },
+      "specificationLink": "https://www.moex.com/ru/documents/24520"
     },
     {
       "id": "01a0ec4b-049f-7f3e-96a2-f043ceb27fa1",
@@ -962,7 +1017,8 @@
           "code": "RTS",
           "venue": "MISX"
         }
-      }
+      },
+      "specificationLink": "https://www.moex.com/ru/documents/3248"
     },
     {
       "id": "01a0ec4b-049f-749f-b3c6-cae0fce7436b",
@@ -977,7 +1033,8 @@
       "premiumStyle": "Upfront",
       "underlying": {
         "security": "RU000A1025V3"
-      }
+      },
+      "specificationLink": "https://www.moex.com/ru/documents/24520"
     },
     {
       "id": "01a0ec4b-049f-74d1-a59a-d6f7c2f7d606",
@@ -995,7 +1052,8 @@
           "code": "SBPR",
           "venue": "MISX"
         }
-      }
+      },
+      "specificationLink": "https://www.moex.com/ru/documents/8123"
     },
     {
       "id": "01a0f24e-75f2-7e7c-beb7-55eb7cf1e05b",
@@ -1010,7 +1068,8 @@
       "premiumStyle": "Upfront",
       "underlying": {
         "security": "RU0009029557"
-      }
+      },
+      "specificationLink": "https://www.moex.com/ru/documents/24520"
     },
     {
       "id": "01a0f24e-75f2-7903-979d-78be3c4abf6f",
@@ -1028,7 +1087,8 @@
           "code": "SBRF",
           "venue": "MISX"
         }
-      }
+      },
+      "specificationLink": "https://www.moex.com/ru/documents/8123"
     },
     {
       "id": "01a0ec4b-049f-74fe-a93d-480ccb00274a",
@@ -1043,7 +1103,8 @@
       "premiumStyle": "Upfront",
       "underlying": {
         "security": "RU0009029540"
-      }
+      },
+      "specificationLink": "https://www.moex.com/ru/documents/24520"
     },
     {
       "id": "01a0ec4b-049f-7e7d-bd18-eb2c48ee84fc",
@@ -1058,7 +1119,8 @@
       "premiumStyle": "Upfront",
       "underlying": {
         "security": "RU0009062467"
-      }
+      },
+      "specificationLink": "https://www.moex.com/ru/documents/24520"
     },
     {
       "id": "01a0ec4b-049f-7943-a089-af43178ff442",
@@ -1076,7 +1138,8 @@
           "code": "SILV",
           "venue": "MISX"
         }
-      }
+      },
+      "specificationLink": "https://www.moex.com/ru/documents/9950"
     },
     {
       "id": "01a0ec4b-049f-7ca2-aeb7-e5996c37f072",
@@ -1092,7 +1155,8 @@
       "underlying": {
         "asset": "XAG"
       },
-      "settlementFixing": "SILVFIXME"
+      "settlementFixing": "SILVFIXME",
+      "specificationLink": "https://www.moex.com/ru/documents/26022"
     },
     {
       "id": "01a0ec4b-049f-764d-85e8-73baf344c148",
@@ -1107,7 +1171,8 @@
       "premiumStyle": "Upfront",
       "underlying": {
         "security": "RU000A0ZZG02"
-      }
+      },
+      "specificationLink": "https://www.moex.com/ru/documents/24520"
     },
     {
       "id": "01a0ec4b-049f-7f57-8f07-ff7756fcadd6",
@@ -1125,7 +1190,8 @@
           "code": "SNGP",
           "venue": "MISX"
         }
-      }
+      },
+      "specificationLink": "https://www.moex.com/ru/documents/8123"
     },
     {
       "id": "01a0f24e-75f2-71bb-8b1a-d33061a5bc97",
@@ -1140,7 +1206,8 @@
       "premiumStyle": "Upfront",
       "underlying": {
         "security": "RU0009029524"
-      }
+      },
+      "specificationLink": "https://www.moex.com/ru/documents/24520"
     },
     {
       "id": "01a0ec4b-049f-72cb-8c14-b86aab254c48",
@@ -1158,7 +1225,8 @@
           "code": "SNGR",
           "venue": "MISX"
         }
-      }
+      },
+      "specificationLink": "https://www.moex.com/ru/documents/8123"
     },
     {
       "id": "01a0f24e-75f2-7600-b914-64474c1473d2",
@@ -1173,7 +1241,8 @@
       "premiumStyle": "Upfront",
       "underlying": {
         "security": "RU0008926258"
-      }
+      },
+      "specificationLink": "https://www.moex.com/ru/documents/24520"
     },
     {
       "id": "01a0ec4b-049f-7c2b-9ffd-0a9294cee7f9",
@@ -1188,7 +1257,8 @@
       "premiumStyle": "Upfront",
       "underlying": {
         "security": "RU000A0JQ9P9"
-      }
+      },
+      "specificationLink": "https://www.moex.com/ru/documents/24520"
     },
     {
       "id": "01a0ec4b-049f-76e0-bae8-ff9fa73c457a",
@@ -1206,7 +1276,8 @@
           "code": "SPYF",
           "venue": "MISX"
         }
-      }
+      },
+      "specificationLink": "https://www.moex.com/ru/documents/24732"
     },
     {
       "id": "01a0ec4b-049f-7934-8ff1-003959396eca",
@@ -1239,7 +1310,8 @@
       "premiumStyle": "Upfront",
       "underlying": {
         "security": "RU000A0ZZAC4"
-      }
+      },
+      "specificationLink": "https://www.moex.com/ru/documents/24520"
     },
     {
       "id": "01a0ec4b-049f-7bcc-8dbc-4604f902b167",
@@ -1257,7 +1329,8 @@
           "code": "Si",
           "venue": "MISX"
         }
-      }
+      },
+      "specificationLink": "https://www.moex.com/ru/documents/9260"
     },
     {
       "id": "01a0f24e-75f2-7bf5-974d-f310e1efa7dc",
@@ -1273,7 +1346,8 @@
       "underlying": {
         "asset": "USD"
       },
-      "settlementFixing": "USDFIXME"
+      "settlementFixing": "USDFIXME",
+      "specificationLink": "https://www.moex.com/ru/documents/25666"
     },
     {
       "id": "01a0f24e-75f2-76fb-bace-0d8907bb4cf2",
@@ -1291,7 +1365,8 @@
           "code": "TATN",
           "venue": "MISX"
         }
-      }
+      },
+      "specificationLink": "https://www.moex.com/ru/documents/8123"
     },
     {
       "id": "01a0ec4b-049f-70f8-9bca-8e9c55e4edc4",
@@ -1306,7 +1381,8 @@
       "premiumStyle": "Upfront",
       "underlying": {
         "security": "RU0009033591"
-      }
+      },
+      "specificationLink": "https://www.moex.com/ru/documents/24520"
     },
     {
       "id": "01a0ec4b-049f-7fe0-86f6-44953a773eb2",
@@ -1321,7 +1397,8 @@
       "premiumStyle": "Upfront",
       "underlying": {
         "security": "RU0006944147"
-      }
+      },
+      "specificationLink": "https://www.moex.com/ru/documents/24520"
     },
     {
       "id": "01a0ec4b-049f-7954-bdf4-300178b8e8e0",
@@ -1336,7 +1413,8 @@
       "premiumStyle": "Upfront",
       "underlying": {
         "security": "RU000A107UL4"
-      }
+      },
+      "specificationLink": "https://www.moex.com/ru/documents/24520"
     },
     {
       "id": "01a0ec4b-049f-7b23-9275-978f641b89ca",
@@ -1354,7 +1432,8 @@
           "code": "TRNF",
           "venue": "MISX"
         }
-      }
+      },
+      "specificationLink": "https://www.moex.com/ru/documents/8123"
     },
     {
       "id": "01a0ec4b-049f-7a7e-b71a-554771ea8c10",
@@ -1372,7 +1451,8 @@
           "code": "UCNY",
           "venue": "MISX"
         }
-      }
+      },
+      "specificationLink": "https://www.moex.com/ru/documents/13957"
     },
     {
       "id": "01a0f24e-75f2-7570-9ce9-66db61b4fdf2",
@@ -1390,7 +1470,8 @@
           "code": "VKCO",
           "venue": "MISX"
         }
-      }
+      },
+      "specificationLink": "https://www.moex.com/ru/documents/8123"
     },
     {
       "id": "01a0ec4b-049f-7bfe-a1f2-6c8c425c5257",
@@ -1405,7 +1486,8 @@
       "premiumStyle": "Upfront",
       "underlying": {
         "security": "RU000A106YF0"
-      }
+      },
+      "specificationLink": "https://www.moex.com/ru/documents/24520"
     },
     {
       "id": "01a0ec4b-049f-7673-a2a9-a8758d91f630",
@@ -1423,7 +1505,8 @@
           "code": "VTBR",
           "venue": "MISX"
         }
-      }
+      },
+      "specificationLink": "https://www.moex.com/ru/documents/8123"
     },
     {
       "id": "01a0f24e-75f2-7a47-a395-6568e3f133bc",
@@ -1438,7 +1521,8 @@
       "premiumStyle": "Upfront",
       "underlying": {
         "security": "RU000A0JP5V6"
-      }
+      },
+      "specificationLink": "https://www.moex.com/ru/documents/24520"
     },
     {
       "id": "01a0ec4b-049f-7e61-b84f-07daa4aaa5fd",
@@ -1456,7 +1540,8 @@
           "code": "WHEAT",
           "venue": "MISX"
         }
-      }
+      },
+      "specificationLink": "https://www.moex.com/ru/documents/24523"
     },
     {
       "id": "01a0ec4b-049f-7d77-ac52-f93d7ce43de1",
@@ -1471,7 +1556,8 @@
       "premiumStyle": "Upfront",
       "underlying": {
         "security": "RU000A107T19"
-      }
+      },
+      "specificationLink": "https://www.moex.com/ru/documents/24520"
     }
   ]
 }

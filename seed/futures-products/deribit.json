@@ -12,7 +12,8 @@
       "settlementMethod": "Cash",
       "underlying": {
         "asset": "BONK"
-      }
+      },
+      "specificationLink": "https://support.deribit.com/hc/en-us/articles/31424969384605-Linear-Perpetual"
     },
     {
       "id": "01a0ed7b-469a-72bc-92f2-512ff07645b9",
@@ -25,7 +26,8 @@
       "settlementMethod": "Cash",
       "underlying": {
         "asset": "MOG"
-      }
+      },
+      "specificationLink": "https://support.deribit.com/hc/en-us/articles/31424969384605-Linear-Perpetual"
     },
     {
       "id": "01a0ed7b-469a-7b1a-bc9f-96ff84ed10ea",
@@ -38,7 +40,8 @@
       "settlementMethod": "Cash",
       "underlying": {
         "asset": "PEPE"
-      }
+      },
+      "specificationLink": "https://support.deribit.com/hc/en-us/articles/31424969384605-Linear-Perpetual"
     },
     {
       "id": "01a0ed7b-469a-7e12-92c3-fa6004e762f7",
@@ -51,7 +54,8 @@
       "settlementMethod": "Cash",
       "underlying": {
         "asset": "SHIB"
-      }
+      },
+      "specificationLink": "https://support.deribit.com/hc/en-us/articles/31424969384605-Linear-Perpetual"
     },
     {
       "id": "01a1e8b4-aa89-7fe3-9134-ab076582dacb",
@@ -67,7 +71,8 @@
           "code": "AAOI_USDC",
           "venue": "XDRB"
         }
-      }
+      },
+      "specificationLink": "https://support.deribit.com/hc/en-us/articles/31424969384605-Linear-Perpetual"
     },
     {
       "id": "01a17cc7-83a0-70cb-9280-627bdffe8e9c",
@@ -83,7 +88,8 @@
           "code": "AAPL_USDC",
           "venue": "XDRB"
         }
-      }
+      },
+      "specificationLink": "https://support.deribit.com/hc/en-us/articles/31424969384605-Linear-Perpetual"
     },
     {
       "id": "01a0ed7b-469a-7fa6-87e1-ec9d080f3357",
@@ -96,7 +102,8 @@
       "settlementMethod": "Cash",
       "underlying": {
         "asset": "AAVE"
-      }
+      },
+      "specificationLink": "https://support.deribit.com/hc/en-us/articles/31424969384605-Linear-Perpetual"
     },
     {
       "id": "01a0ed7b-469a-7ba7-8aea-921620858c64",
@@ -109,7 +116,8 @@
       "settlementMethod": "Cash",
       "underlying": {
         "asset": "ADA"
-      }
+      },
+      "specificationLink": "https://support.deribit.com/hc/en-us/articles/31424969384605-Linear-Perpetual"
     },
     {
       "id": "01a0ed7b-469a-7d13-9f36-1ffa5ef3b23a",
@@ -122,7 +130,8 @@
       "settlementMethod": "Cash",
       "underlying": {
         "asset": "AERO"
-      }
+      },
+      "specificationLink": "https://support.deribit.com/hc/en-us/articles/31424969384605-Linear-Perpetual"
     },
     {
       "id": "01a0ed7b-469a-78b3-a487-57fdad656f76",
@@ -135,7 +144,8 @@
       "settlementMethod": "Cash",
       "underlying": {
         "asset": "ALGO"
-      }
+      },
+      "specificationLink": "https://support.deribit.com/hc/en-us/articles/31424969384605-Linear-Perpetual"
     },
     {
       "id": "01a0ed7b-469a-758b-8453-1bffd203eb85",
@@ -148,7 +158,8 @@
       "settlementMethod": "Cash",
       "underlying": {
         "asset": "ALT"
-      }
+      },
+      "specificationLink": "https://support.deribit.com/hc/en-us/articles/31424969384605-Linear-Perpetual"
     },
     {
       "id": "01a17cc7-83a5-7ac5-a1b0-9eb4aa370322",
@@ -164,7 +175,8 @@
           "code": "AMD_USDC",
           "venue": "XDRB"
         }
-      }
+      },
+      "specificationLink": "https://support.deribit.com/hc/en-us/articles/31424969384605-Linear-Perpetual"
     },
     {
       "id": "01a17cc7-83a5-74f2-859f-772e69ac30be",
@@ -180,7 +192,8 @@
           "code": "AMZN_USDC",
           "venue": "XDRB"
         }
-      }
+      },
+      "specificationLink": "https://support.deribit.com/hc/en-us/articles/31424969384605-Linear-Perpetual"
     },
     {
       "id": "01a21c05-f1e7-7cbb-83b2-2142e5e8bfa8",
@@ -196,7 +209,8 @@
           "code": "ANT_USDC",
           "venue": "XDRB"
         }
-      }
+      },
+      "specificationLink": "https://support.deribit.com/hc/en-us/articles/31424969384605-Linear-Perpetual"
     },
     {
       "id": "01a0ed7b-469a-7131-88f6-a8732eda2618",
@@ -209,7 +223,8 @@
       "settlementMethod": "Cash",
       "underlying": {
         "asset": "APE"
-      }
+      },
+      "specificationLink": "https://support.deribit.com/hc/en-us/articles/31424969384605-Linear-Perpetual"
     },
     {
       "id": "01a0ed7b-469a-7c56-a26a-82f5f470a185",
@@ -222,7 +237,8 @@
       "settlementMethod": "Cash",
       "underlying": {
         "asset": "APT"
-      }
+      },
+      "specificationLink": "https://support.deribit.com/hc/en-us/articles/31424969384605-Linear-Perpetual"
     },
     {
       "id": "01a0ed7b-469a-755c-93cf-25cdea0c189a",
@@ -235,7 +251,8 @@
       "settlementMethod": "Cash",
       "underlying": {
         "asset": "ARB"
-      }
+      },
+      "specificationLink": "https://support.deribit.com/hc/en-us/articles/31424969384605-Linear-Perpetual"
     },
     {
       "id": "01a17cc7-83a5-7868-aa3b-94d68cc79521",
@@ -251,7 +268,8 @@
           "code": "ARM_USDC",
           "venue": "XDRB"
         }
-      }
+      },
+      "specificationLink": "https://support.deribit.com/hc/en-us/articles/31424969384605-Linear-Perpetual"
     },
     {
       "id": "01a0ed7b-469a-7ce2-83c2-c636dbceafff",
@@ -264,7 +282,8 @@
       "settlementMethod": "Cash",
       "underlying": {
         "asset": "ASTER"
-      }
+      },
+      "specificationLink": "https://support.deribit.com/hc/en-us/articles/31424969384605-Linear-Perpetual"
     },
     {
       "id": "01a0ed7b-469a-7c8c-a6e7-1a5a2245cb61",
@@ -277,7 +296,8 @@
       "settlementMethod": "Cash",
       "underlying": {
         "asset": "ATOM"
-      }
+      },
+      "specificationLink": "https://support.deribit.com/hc/en-us/articles/31424969384605-Linear-Perpetual"
     },
     {
       "id": "01a0ed7b-469a-7da4-a9d3-f9136e0bafd7",
@@ -290,7 +310,8 @@
       "settlementMethod": "Cash",
       "underlying": {
         "asset": "AVAX"
-      }
+      },
+      "specificationLink": "https://support.deribit.com/hc/en-us/articles/31424954805405-Linear-Futures"
     },
     {
       "id": "01a0ed7b-469a-7431-930d-02f3caf440a1",
@@ -303,7 +324,8 @@
       "settlementMethod": "Cash",
       "underlying": {
         "asset": "AVAX"
-      }
+      },
+      "specificationLink": "https://support.deribit.com/hc/en-us/articles/31424969384605-Linear-Perpetual"
     },
     {
       "id": "01a17cc7-83a5-7522-98d0-7c8e41b43802",
@@ -319,7 +341,8 @@
           "code": "AVGO_USDC",
           "venue": "XDRB"
         }
-      }
+      },
+      "specificationLink": "https://support.deribit.com/hc/en-us/articles/31424969384605-Linear-Perpetual"
     },
     {
       "id": "01a0ed7b-469a-7e77-8531-232e60adefb6",
@@ -332,7 +355,8 @@
       "settlementMethod": "Cash",
       "underlying": {
         "asset": "AVNT"
-      }
+      },
+      "specificationLink": "https://support.deribit.com/hc/en-us/articles/31424969384605-Linear-Perpetual"
     },
     {
       "id": "01a0ed7b-469a-71f3-9004-59f2b6104e3c",
@@ -345,7 +369,8 @@
       "settlementMethod": "Cash",
       "underlying": {
         "asset": "BASED1"
-      }
+      },
+      "specificationLink": "https://support.deribit.com/hc/en-us/articles/31424969384605-Linear-Perpetual"
     },
     {
       "id": "01a0ed7b-469a-7820-93ce-1e9a9bb953a1",
@@ -358,7 +383,8 @@
       "settlementMethod": "Cash",
       "underlying": {
         "asset": "BCH"
-      }
+      },
+      "specificationLink": "https://support.deribit.com/hc/en-us/articles/31424969384605-Linear-Perpetual"
     },
     {
       "id": "01a0ed7b-469a-7a7b-a9f1-64e7e5666f44",
@@ -371,7 +397,8 @@
       "settlementMethod": "Cash",
       "underlying": {
         "asset": "BERA"
-      }
+      },
+      "specificationLink": "https://support.deribit.com/hc/en-us/articles/31424969384605-Linear-Perpetual"
     },
     {
       "id": "01a17cc7-83a5-7981-a682-9b5d41accef6",
@@ -387,7 +414,8 @@
           "code": "BE_USDC",
           "venue": "XDRB"
         }
-      }
+      },
+      "specificationLink": "https://support.deribit.com/hc/en-us/articles/31424969384605-Linear-Perpetual"
     },
     {
       "id": "01a0ed7b-469a-7cd7-98ae-a931e946350a",
@@ -400,7 +428,8 @@
       "settlementMethod": "Cash",
       "underlying": {
         "asset": "BILL"
-      }
+      },
+      "specificationLink": "https://support.deribit.com/hc/en-us/articles/31424969384605-Linear-Perpetual"
     },
     {
       "id": "01a1e8b4-aa89-7be3-902f-3a1f4eecf8c3",
@@ -416,7 +445,8 @@
           "code": "BMNR_USDC",
           "venue": "XDRB"
         }
-      }
+      },
+      "specificationLink": "https://support.deribit.com/hc/en-us/articles/31424969384605-Linear-Perpetual"
     },
     {
       "id": "01a0ed7b-469a-7333-a3fe-331e120873c1",
@@ -429,7 +459,8 @@
       "settlementMethod": "Cash",
       "underlying": {
         "asset": "BNB"
-      }
+      },
+      "specificationLink": "https://support.deribit.com/hc/en-us/articles/31424969384605-Linear-Perpetual"
     },
     {
       "id": "01a0ed7b-469a-787e-9344-a7a3bb1d2df9",
@@ -442,7 +473,8 @@
       "settlementMethod": "Cash",
       "underlying": {
         "asset": "BOME"
-      }
+      },
+      "specificationLink": "https://support.deribit.com/hc/en-us/articles/31424969384605-Linear-Perpetual"
     },
     {
       "id": "01a0ed7b-469a-77e6-ad4c-b2d78c2bb249",
@@ -455,7 +487,8 @@
       "settlementMethod": "Cash",
       "underlying": {
         "asset": "BRENT"
-      }
+      },
+      "specificationLink": "https://support.deribit.com/hc/en-us/articles/31424969384605-Linear-Perpetual"
     },
     {
       "id": "01a0ed7b-469a-7d88-87f0-8e0966a02e6d",
@@ -468,7 +501,8 @@
       "settlementMethod": "Cash",
       "underlying": {
         "asset": "BTC"
-      }
+      },
+      "specificationLink": "https://support.deribit.com/hc/en-us/articles/31424938981533-Inverse-Futures"
     },
     {
       "id": "01a0ed7b-469a-7068-8c19-38ba922fab48",
@@ -481,7 +515,8 @@
       "settlementMethod": "Cash",
       "underlying": {
         "asset": "BTC"
-      }
+      },
+      "specificationLink": "https://support.deribit.com/hc/en-us/articles/31424954847133-Inverse-Perpetual"
     },
     {
       "id": "01a139d0-63ef-764c-87cf-99f3c331f356",
@@ -497,7 +532,8 @@
           "code": "BTCDVOL",
           "venue": "XDRB"
         }
-      }
+      },
+      "specificationLink": "https://support.deribit.com/hc/en-us/articles/31424954825373-DVOL-Futures"
     },
     {
       "id": "01a0ed7b-469a-7805-b142-95bc583ea63a",
@@ -510,7 +546,8 @@
       "settlementMethod": "Cash",
       "underlying": {
         "asset": "BTC"
-      }
+      },
+      "specificationLink": "https://support.deribit.com/hc/en-us/articles/31424954805405-Linear-Futures"
     },
     {
       "id": "01a0ed7b-469a-7076-be47-6f8b58663440",
@@ -523,7 +560,8 @@
       "settlementMethod": "Cash",
       "underlying": {
         "asset": "BTC"
-      }
+      },
+      "specificationLink": "https://support.deribit.com/hc/en-us/articles/31424969384605-Linear-Perpetual"
     },
     {
       "id": "01a0ed84-7f52-7247-babc-94951a877f03",
@@ -549,7 +587,8 @@
       "settlementMethod": "Cash",
       "underlying": {
         "asset": "CASHCAT"
-      }
+      },
+      "specificationLink": "https://support.deribit.com/hc/en-us/articles/31424969384605-Linear-Perpetual"
     },
     {
       "id": "01a17cc7-83a5-7d2a-ab39-5f1c52ef59ef",
@@ -565,7 +604,8 @@
           "code": "CBRS_USDC",
           "venue": "XDRB"
         }
-      }
+      },
+      "specificationLink": "https://support.deribit.com/hc/en-us/articles/31424969384605-Linear-Perpetual"
     },
     {
       "id": "01a0ed7b-469a-7084-9d83-7d2b23a3e57b",
@@ -578,7 +618,8 @@
       "settlementMethod": "Cash",
       "underlying": {
         "asset": "CFX"
-      }
+      },
+      "specificationLink": "https://support.deribit.com/hc/en-us/articles/31424969384605-Linear-Perpetual"
     },
     {
       "id": "01a0ed7b-469a-7cbc-9456-136136208f0c",
@@ -591,7 +632,8 @@
       "settlementMethod": "Cash",
       "underlying": {
         "asset": "CHIP"
-      }
+      },
+      "specificationLink": "https://support.deribit.com/hc/en-us/articles/31424969384605-Linear-Perpetual"
     },
     {
       "id": "01a17cc7-83a5-7a06-aed4-e9f91126c772",
@@ -607,7 +649,8 @@
           "code": "COIN50_USDC",
           "venue": "XDRB"
         }
-      }
+      },
+      "specificationLink": "https://support.deribit.com/hc/en-us/articles/31424969384605-Linear-Perpetual"
     },
     {
       "id": "01a0ed7b-469a-7b6a-99a3-1038050b8a1b",
@@ -620,7 +663,8 @@
       "settlementMethod": "Cash",
       "underlying": {
         "asset": "COMP"
-      }
+      },
+      "specificationLink": "https://support.deribit.com/hc/en-us/articles/31424969384605-Linear-Perpetual"
     },
     {
       "id": "01a17cc7-83a5-7864-8879-07885a8c5f3d",
@@ -636,7 +680,8 @@
           "code": "CRCL_USDC",
           "venue": "XDRB"
         }
-      }
+      },
+      "specificationLink": "https://support.deribit.com/hc/en-us/articles/31424969384605-Linear-Perpetual"
     },
     {
       "id": "01a0ed7b-469a-73b8-b6a2-af14d9394d8c",
@@ -649,7 +694,8 @@
       "settlementMethod": "Cash",
       "underlying": {
         "asset": "CRV"
-      }
+      },
+      "specificationLink": "https://support.deribit.com/hc/en-us/articles/31424969384605-Linear-Perpetual"
     },
     {
       "id": "01a17cc7-83a5-77be-ad08-210695836b10",
@@ -665,7 +711,8 @@
           "code": "CRWV_USDC",
           "venue": "XDRB"
         }
-      }
+      },
+      "specificationLink": "https://support.deribit.com/hc/en-us/articles/31424969384605-Linear-Perpetual"
     },
     {
       "id": "01a0ed7b-469a-7390-b73e-008d91d4892e",
@@ -678,7 +725,8 @@
       "settlementMethod": "Cash",
       "underlying": {
         "asset": "DASH"
-      }
+      },
+      "specificationLink": "https://support.deribit.com/hc/en-us/articles/31424969384605-Linear-Perpetual"
     },
     {
       "id": "01a17cc7-83a5-761b-8988-1f60b57c565f",
@@ -694,7 +742,8 @@
           "code": "DELL_USDC",
           "venue": "XDRB"
         }
-      }
+      },
+      "specificationLink": "https://support.deribit.com/hc/en-us/articles/31424969384605-Linear-Perpetual"
     },
     {
       "id": "01a0ed7b-469a-7a42-a603-91c620c93631",
@@ -707,7 +756,8 @@
       "settlementMethod": "Cash",
       "underlying": {
         "asset": "DOGE"
-      }
+      },
+      "specificationLink": "https://support.deribit.com/hc/en-us/articles/31424969384605-Linear-Perpetual"
     },
     {
       "id": "01a0ed7b-469a-7b34-bfc8-575100cea714",
@@ -720,7 +770,8 @@
       "settlementMethod": "Cash",
       "underlying": {
         "asset": "DOT"
-      }
+      },
+      "specificationLink": "https://support.deribit.com/hc/en-us/articles/31424969384605-Linear-Perpetual"
     },
     {
       "id": "01a17cc7-83a5-7c8e-b78d-a680edda7320",
@@ -736,7 +787,8 @@
           "code": "DRAM_USDC",
           "venue": "XDRB"
         }
-      }
+      },
+      "specificationLink": "https://support.deribit.com/hc/en-us/articles/31424969384605-Linear-Perpetual"
     },
     {
       "id": "01a0ed7b-469a-7bc2-b3a7-7c300f63d5d0",
@@ -749,7 +801,8 @@
       "settlementMethod": "Cash",
       "underlying": {
         "asset": "DYDX"
-      }
+      },
+      "specificationLink": "https://support.deribit.com/hc/en-us/articles/31424969384605-Linear-Perpetual"
     },
     {
       "id": "01a0ed7b-469a-7e36-a8c3-4a59caa480b3",
@@ -762,7 +815,8 @@
       "settlementMethod": "Cash",
       "underlying": {
         "asset": "EDGEX"
-      }
+      },
+      "specificationLink": "https://support.deribit.com/hc/en-us/articles/31424969384605-Linear-Perpetual"
     },
     {
       "id": "01a0ed7b-469a-7a62-9b22-a2bb805987ef",
@@ -775,7 +829,8 @@
       "settlementMethod": "Cash",
       "underlying": {
         "asset": "EIGEN"
-      }
+      },
+      "specificationLink": "https://support.deribit.com/hc/en-us/articles/31424969384605-Linear-Perpetual"
     },
     {
       "id": "01a0ed7b-469a-76f2-9184-aedb0cdd20d5",
@@ -788,7 +843,8 @@
       "settlementMethod": "Cash",
       "underlying": {
         "asset": "ENA"
-      }
+      },
+      "specificationLink": "https://support.deribit.com/hc/en-us/articles/31424969384605-Linear-Perpetual"
     },
     {
       "id": "01a0ed7b-469a-7905-a68c-3729efce60c7",
@@ -801,7 +857,8 @@
       "settlementMethod": "Cash",
       "underlying": {
         "asset": "ETC"
-      }
+      },
+      "specificationLink": "https://support.deribit.com/hc/en-us/articles/31424969384605-Linear-Perpetual"
     },
     {
       "id": "01a0ed7b-469a-75f4-8f11-12a5c5723c6c",
@@ -814,7 +871,8 @@
       "settlementMethod": "Cash",
       "underlying": {
         "asset": "ETH"
-      }
+      },
+      "specificationLink": "https://support.deribit.com/hc/en-us/articles/31424938981533-Inverse-Futures"
     },
     {
       "id": "01a0ed7b-469a-7148-9221-b766bf6cd882",
@@ -827,7 +885,8 @@
       "settlementMethod": "Cash",
       "underlying": {
         "asset": "ETH"
-      }
+      },
+      "specificationLink": "https://support.deribit.com/hc/en-us/articles/31424954847133-Inverse-Perpetual"
     },
     {
       "id": "01a0ed7b-469a-75df-a76f-fdf33a05f34f",
@@ -840,7 +899,8 @@
       "settlementMethod": "Cash",
       "underlying": {
         "asset": "ETHFI"
-      }
+      },
+      "specificationLink": "https://support.deribit.com/hc/en-us/articles/31424969384605-Linear-Perpetual"
     },
     {
       "id": "01a0ed7b-469a-7af1-a06c-0f68d1bac548",
@@ -853,7 +913,8 @@
       "settlementMethod": "Cash",
       "underlying": {
         "asset": "ETH"
-      }
+      },
+      "specificationLink": "https://support.deribit.com/hc/en-us/articles/31424954805405-Linear-Futures"
     },
     {
       "id": "01a0ed7b-469a-785b-98a5-5757b908a86d",
@@ -866,7 +927,8 @@
       "settlementMethod": "Cash",
       "underlying": {
         "asset": "ETH"
-      }
+      },
+      "specificationLink": "https://support.deribit.com/hc/en-us/articles/31424969384605-Linear-Perpetual"
     },
     {
       "id": "01a0ed84-7f52-7bff-b1e8-049cda550b8f",
@@ -892,7 +954,8 @@
       "settlementMethod": "Cash",
       "underlying": {
         "asset": "EURC"
-      }
+      },
+      "specificationLink": "https://support.deribit.com/hc/en-us/articles/31424969384605-Linear-Perpetual"
     },
     {
       "id": "01a17cc7-83a5-76c2-b006-451329676877",
@@ -908,7 +971,8 @@
           "code": "EWY_USDC",
           "venue": "XDRB"
         }
-      }
+      },
+      "specificationLink": "https://support.deribit.com/hc/en-us/articles/31424969384605-Linear-Perpetual"
     },
     {
       "id": "01a0ed7b-469a-794e-9bcb-e054d0d0c115",
@@ -921,7 +985,8 @@
       "settlementMethod": "Cash",
       "underlying": {
         "asset": "FARTCOIN"
-      }
+      },
+      "specificationLink": "https://support.deribit.com/hc/en-us/articles/31424969384605-Linear-Perpetual"
     },
     {
       "id": "01a0ed7b-469a-7f6a-bc9b-0aa96acb60b1",
@@ -934,7 +999,8 @@
       "settlementMethod": "Cash",
       "underlying": {
         "asset": "FET"
-      }
+      },
+      "specificationLink": "https://support.deribit.com/hc/en-us/articles/31424969384605-Linear-Perpetual"
     },
     {
       "id": "01a0ed7b-469a-79b8-8058-250cb192964d",
@@ -947,7 +1013,8 @@
       "settlementMethod": "Cash",
       "underlying": {
         "asset": "FIL"
-      }
+      },
+      "specificationLink": "https://support.deribit.com/hc/en-us/articles/31424969384605-Linear-Perpetual"
     },
     {
       "id": "01a0ed7b-469a-7fe9-ab60-b72902ee23a8",
@@ -960,7 +1027,8 @@
       "settlementMethod": "Cash",
       "underlying": {
         "asset": "XAU"
-      }
+      },
+      "specificationLink": "https://support.deribit.com/hc/en-us/articles/31424969384605-Linear-Perpetual"
     },
     {
       "id": "01a17cc7-83a5-73a4-a84d-3e95c0910ca9",
@@ -976,7 +1044,8 @@
           "code": "GOOGL_USDC",
           "venue": "XDRB"
         }
-      }
+      },
+      "specificationLink": "https://support.deribit.com/hc/en-us/articles/31424969384605-Linear-Perpetual"
     },
     {
       "id": "01a1e8b4-aa89-70d4-b35a-171b92595cda",
@@ -989,7 +1058,8 @@
       "settlementMethod": "Cash",
       "underlying": {
         "asset": "GRAM"
-      }
+      },
+      "specificationLink": "https://support.deribit.com/hc/en-us/articles/31424969384605-Linear-Perpetual"
     },
     {
       "id": "01a1e8b4-aa89-7f97-866a-91fd7654bb68",
@@ -1002,7 +1072,8 @@
       "settlementMethod": "Cash",
       "underlying": {
         "asset": "GRASS"
-      }
+      },
+      "specificationLink": "https://support.deribit.com/hc/en-us/articles/31424969384605-Linear-Perpetual"
     },
     {
       "id": "01a0ed7b-469a-7c33-89ec-248b501f2c7f",
@@ -1015,7 +1086,8 @@
       "settlementMethod": "Cash",
       "underlying": {
         "asset": "HBAR"
-      }
+      },
+      "specificationLink": "https://support.deribit.com/hc/en-us/articles/31424969384605-Linear-Perpetual"
     },
     {
       "id": "01a17cc7-83a5-7a63-aba3-37e79d43ea13",
@@ -1031,7 +1103,8 @@
           "code": "HOOD_USDC",
           "venue": "XDRB"
         }
-      }
+      },
+      "specificationLink": "https://support.deribit.com/hc/en-us/articles/31424969384605-Linear-Perpetual"
     },
     {
       "id": "01a0ed7b-469a-7d9c-b236-d31f82baff92",
@@ -1044,7 +1117,8 @@
       "settlementMethod": "Cash",
       "underlying": {
         "asset": "HYPE"
-      }
+      },
+      "specificationLink": "https://support.deribit.com/hc/en-us/articles/31424954805405-Linear-Futures"
     },
     {
       "id": "01a0ed7b-469a-7863-81b8-98bc86cd003a",
@@ -1057,7 +1131,8 @@
       "settlementMethod": "Cash",
       "underlying": {
         "asset": "HYPE"
-      }
+      },
+      "specificationLink": "https://support.deribit.com/hc/en-us/articles/31424969384605-Linear-Perpetual"
     },
     {
       "id": "01a0ed7b-469a-7e1d-a552-6f5a41c4c087",
@@ -1070,7 +1145,8 @@
       "settlementMethod": "Cash",
       "underlying": {
         "asset": "ICP"
-      }
+      },
+      "specificationLink": "https://support.deribit.com/hc/en-us/articles/31424969384605-Linear-Perpetual"
     },
     {
       "id": "01a0ed7b-469a-742e-ae2d-d9554450474b",
@@ -1083,7 +1159,8 @@
       "settlementMethod": "Cash",
       "underlying": {
         "asset": "INJ"
-      }
+      },
+      "specificationLink": "https://support.deribit.com/hc/en-us/articles/31424969384605-Linear-Perpetual"
     },
     {
       "id": "01a17cc7-83a5-751e-b8a1-b465969d89f4",
@@ -1099,7 +1176,8 @@
           "code": "INTC_USDC",
           "venue": "XDRB"
         }
-      }
+      },
+      "specificationLink": "https://support.deribit.com/hc/en-us/articles/31424969384605-Linear-Perpetual"
     },
     {
       "id": "01a0ed7b-469a-77ff-8aaa-c8e1337ce012",
@@ -1112,7 +1190,8 @@
       "settlementMethod": "Cash",
       "underlying": {
         "asset": "INX"
-      }
+      },
+      "specificationLink": "https://support.deribit.com/hc/en-us/articles/31424969384605-Linear-Perpetual"
     },
     {
       "id": "01a0ed7b-469a-7f5a-bcca-579a45083d76",
@@ -1125,7 +1204,8 @@
       "settlementMethod": "Cash",
       "underlying": {
         "asset": "JASMY"
-      }
+      },
+      "specificationLink": "https://support.deribit.com/hc/en-us/articles/31424969384605-Linear-Perpetual"
     },
     {
       "id": "01a0ed7b-469a-71a1-884f-6309e724c8ea",
@@ -1138,7 +1218,8 @@
       "settlementMethod": "Cash",
       "underlying": {
         "asset": "JTO"
-      }
+      },
+      "specificationLink": "https://support.deribit.com/hc/en-us/articles/31424969384605-Linear-Perpetual"
     },
     {
       "id": "01a0ed7b-469a-72cf-ba9d-38d90754213a",
@@ -1151,7 +1232,8 @@
       "settlementMethod": "Cash",
       "underlying": {
         "asset": "JUP"
-      }
+      },
+      "specificationLink": "https://support.deribit.com/hc/en-us/articles/31424969384605-Linear-Perpetual"
     },
     {
       "id": "01a17cc7-83a5-73e0-b13c-57e725f3977a",
@@ -1167,7 +1249,8 @@
           "code": "KORU_USDC",
           "venue": "XDRB"
         }
-      }
+      },
+      "specificationLink": "https://support.deribit.com/hc/en-us/articles/31424969384605-Linear-Perpetual"
     },
     {
       "id": "01a0ed7b-469a-7c23-b181-b0e94a5e5e61",
@@ -1180,7 +1263,8 @@
       "settlementMethod": "Cash",
       "underlying": {
         "asset": "LDO"
-      }
+      },
+      "specificationLink": "https://support.deribit.com/hc/en-us/articles/31424969384605-Linear-Perpetual"
     },
     {
       "id": "01a0ed7b-469a-7705-9b77-1f6428d80888",
@@ -1193,7 +1277,8 @@
       "settlementMethod": "Cash",
       "underlying": {
         "asset": "LINK"
-      }
+      },
+      "specificationLink": "https://support.deribit.com/hc/en-us/articles/31424969384605-Linear-Perpetual"
     },
     {
       "id": "01a17cc7-83a5-719b-8734-1208b381250b",
@@ -1209,7 +1294,8 @@
           "code": "LITE_USDC",
           "venue": "XDRB"
         }
-      }
+      },
+      "specificationLink": "https://support.deribit.com/hc/en-us/articles/31424969384605-Linear-Perpetual"
     },
     {
       "id": "01a0ed7b-469a-77be-bf2d-364727f241f0",
@@ -1222,7 +1308,8 @@
       "settlementMethod": "Cash",
       "underlying": {
         "asset": "LIT"
-      }
+      },
+      "specificationLink": "https://support.deribit.com/hc/en-us/articles/31424969384605-Linear-Perpetual"
     },
     {
       "id": "01a0ed7b-469a-7472-98c3-824322ce4ae1",
@@ -1235,7 +1322,8 @@
       "settlementMethod": "Cash",
       "underlying": {
         "asset": "LTC"
-      }
+      },
+      "specificationLink": "https://support.deribit.com/hc/en-us/articles/31424969384605-Linear-Perpetual"
     },
     {
       "id": "01a0ed7b-469a-7352-98c1-3da891a78b56",
@@ -1248,7 +1336,8 @@
       "settlementMethod": "Cash",
       "underlying": {
         "asset": "MEGA"
-      }
+      },
+      "specificationLink": "https://support.deribit.com/hc/en-us/articles/31424969384605-Linear-Perpetual"
     },
     {
       "id": "01a0ed7b-469a-7446-9a6c-700ae4ec3a7d",
@@ -1261,7 +1350,8 @@
       "settlementMethod": "Cash",
       "underlying": {
         "asset": "MERL"
-      }
+      },
+      "specificationLink": "https://support.deribit.com/hc/en-us/articles/31424969384605-Linear-Perpetual"
     },
     {
       "id": "01a17cc7-83a5-7b7b-a2b0-b3d57617ae4c",
@@ -1277,7 +1367,8 @@
           "code": "META_USDC",
           "venue": "XDRB"
         }
-      }
+      },
+      "specificationLink": "https://support.deribit.com/hc/en-us/articles/31424969384605-Linear-Perpetual"
     },
     {
       "id": "01a0ed7b-469a-7415-acef-1cdd364eb064",
@@ -1290,7 +1381,8 @@
       "settlementMethod": "Cash",
       "underlying": {
         "asset": "MON"
-      }
+      },
+      "specificationLink": "https://support.deribit.com/hc/en-us/articles/31424969384605-Linear-Perpetual"
     },
     {
       "id": "01a0ed7b-469a-71fd-838d-fbe1e712261d",
@@ -1303,7 +1395,8 @@
       "settlementMethod": "Cash",
       "underlying": {
         "asset": "MORPHO"
-      }
+      },
+      "specificationLink": "https://support.deribit.com/hc/en-us/articles/31424969384605-Linear-Perpetual"
     },
     {
       "id": "01a17cc7-83a5-784b-a644-91ec646df04d",
@@ -1319,7 +1412,8 @@
           "code": "MRVL_USDC",
           "venue": "XDRB"
         }
-      }
+      },
+      "specificationLink": "https://support.deribit.com/hc/en-us/articles/31424969384605-Linear-Perpetual"
     },
     {
       "id": "01a17cc7-83a5-7654-b16e-b8e3a84d9d58",
@@ -1335,7 +1429,8 @@
           "code": "MSFT_USDC",
           "venue": "XDRB"
         }
-      }
+      },
+      "specificationLink": "https://support.deribit.com/hc/en-us/articles/31424969384605-Linear-Perpetual"
     },
     {
       "id": "01a17cc7-83a5-7e35-b536-f100d14a932f",
@@ -1351,7 +1446,8 @@
           "code": "MSTR_USDC",
           "venue": "XDRB"
         }
-      }
+      },
+      "specificationLink": "https://support.deribit.com/hc/en-us/articles/31424969384605-Linear-Perpetual"
     },
     {
       "id": "01a17cc7-83a5-744f-a41c-6085dd8f775c",
@@ -1367,7 +1463,8 @@
           "code": "MU_USDC",
           "venue": "XDRB"
         }
-      }
+      },
+      "specificationLink": "https://support.deribit.com/hc/en-us/articles/31424969384605-Linear-Perpetual"
     },
     {
       "id": "01a17cc7-83a5-77b0-ab49-559b212e86b7",
@@ -1383,7 +1480,8 @@
           "code": "NBIS_USDC",
           "venue": "XDRB"
         }
-      }
+      },
+      "specificationLink": "https://support.deribit.com/hc/en-us/articles/31424969384605-Linear-Perpetual"
     },
     {
       "id": "01a0ed7b-469a-7087-9561-d380ee9946ac",
@@ -1396,7 +1494,8 @@
       "settlementMethod": "Cash",
       "underlying": {
         "asset": "NEAR"
-      }
+      },
+      "specificationLink": "https://support.deribit.com/hc/en-us/articles/31424969384605-Linear-Perpetual"
     },
     {
       "id": "01a0ed7b-469a-701a-a517-8d96f662b2e5",
@@ -1409,7 +1508,8 @@
       "settlementMethod": "Cash",
       "underlying": {
         "asset": "NIGHT"
-      }
+      },
+      "specificationLink": "https://support.deribit.com/hc/en-us/articles/31424969384605-Linear-Perpetual"
     },
     {
       "id": "01a17cc7-83a5-7d34-8878-8fbcdf7b6a6e",
@@ -1425,7 +1525,8 @@
           "code": "NVDA_USDC",
           "venue": "XDRB"
         }
-      }
+      },
+      "specificationLink": "https://support.deribit.com/hc/en-us/articles/31424969384605-Linear-Perpetual"
     },
     {
       "id": "01a0ed7b-469a-72af-b17b-cc7b94ef1cb1",
@@ -1438,7 +1539,8 @@
       "settlementMethod": "Cash",
       "underlying": {
         "asset": "ONDO"
-      }
+      },
+      "specificationLink": "https://support.deribit.com/hc/en-us/articles/31424969384605-Linear-Perpetual"
     },
     {
       "id": "01a0ed7b-469a-70e9-b3ed-26e1bbb2e9d8",
@@ -1451,7 +1553,8 @@
       "settlementMethod": "Cash",
       "underlying": {
         "asset": "OPG"
-      }
+      },
+      "specificationLink": "https://support.deribit.com/hc/en-us/articles/31424969384605-Linear-Perpetual"
     },
     {
       "id": "01a0ed7b-469a-7afd-abd3-81dd9286da66",
@@ -1464,7 +1567,8 @@
       "settlementMethod": "Cash",
       "underlying": {
         "asset": "OPN"
-      }
+      },
+      "specificationLink": "https://support.deribit.com/hc/en-us/articles/31424969384605-Linear-Perpetual"
     },
     {
       "id": "01a0ed7b-469a-78f2-bf0e-c0a101abd330",
@@ -1477,7 +1581,8 @@
       "settlementMethod": "Cash",
       "underlying": {
         "asset": "OP"
-      }
+      },
+      "specificationLink": "https://support.deribit.com/hc/en-us/articles/31424969384605-Linear-Perpetual"
     },
     {
       "id": "01a17cc7-83a5-7c32-9963-bbc29ed92e59",
@@ -1493,7 +1598,8 @@
           "code": "ORCL_USDC",
           "venue": "XDRB"
         }
-      }
+      },
+      "specificationLink": "https://support.deribit.com/hc/en-us/articles/31424969384605-Linear-Perpetual"
     },
     {
       "id": "01a0ed84-7f52-7910-9a7e-8f2ac3a7bea5",
@@ -1519,7 +1625,8 @@
       "settlementMethod": "Cash",
       "underlying": {
         "asset": "PAXG"
-      }
+      },
+      "specificationLink": "https://support.deribit.com/hc/en-us/articles/31424969384605-Linear-Perpetual"
     },
     {
       "id": "01a0ed7b-469a-784a-8212-ecd4b19b8beb",
@@ -1532,7 +1639,8 @@
       "settlementMethod": "Cash",
       "underlying": {
         "asset": "PENDLE"
-      }
+      },
+      "specificationLink": "https://support.deribit.com/hc/en-us/articles/31424969384605-Linear-Perpetual"
     },
     {
       "id": "01a0ed7b-469a-777a-a4f2-9dc4346347be",
@@ -1545,7 +1653,8 @@
       "settlementMethod": "Cash",
       "underlying": {
         "asset": "PENGU"
-      }
+      },
+      "specificationLink": "https://support.deribit.com/hc/en-us/articles/31424969384605-Linear-Perpetual"
     },
     {
       "id": "01a17cc7-83a5-7316-b2d5-befb4761f1a6",
@@ -1561,7 +1670,8 @@
           "code": "PLTR_USDC",
           "venue": "XDRB"
         }
-      }
+      },
+      "specificationLink": "https://support.deribit.com/hc/en-us/articles/31424969384605-Linear-Perpetual"
     },
     {
       "id": "01a0ed7b-469a-7812-b362-5eea4e589d6e",
@@ -1574,7 +1684,8 @@
       "settlementMethod": "Cash",
       "underlying": {
         "asset": "PNUT"
-      }
+      },
+      "specificationLink": "https://support.deribit.com/hc/en-us/articles/31424969384605-Linear-Perpetual"
     },
     {
       "id": "01a0ed7b-469a-713a-8249-e7b81c2ffb47",
@@ -1587,7 +1698,8 @@
       "settlementMethod": "Cash",
       "underlying": {
         "asset": "POL"
-      }
+      },
+      "specificationLink": "https://support.deribit.com/hc/en-us/articles/31424969384605-Linear-Perpetual"
     },
     {
       "id": "01a139ac-46dd-7bf2-9358-f9f09b404d9e",
@@ -1600,7 +1712,8 @@
       "settlementMethod": "Cash",
       "underlying": {
         "asset": "PONS"
-      }
+      },
+      "specificationLink": "https://support.deribit.com/hc/en-us/articles/31424969384605-Linear-Perpetual"
     },
     {
       "id": "01a0ed7b-469a-773d-8dde-8f55ce0100b0",
@@ -1613,7 +1726,8 @@
       "settlementMethod": "Cash",
       "underlying": {
         "asset": "PRL"
-      }
+      },
+      "specificationLink": "https://support.deribit.com/hc/en-us/articles/31424969384605-Linear-Perpetual"
     },
     {
       "id": "01a0ed7b-469a-7920-ba9a-30383c72b12d",
@@ -1626,7 +1740,8 @@
       "settlementMethod": "Cash",
       "underlying": {
         "asset": "PUMP"
-      }
+      },
+      "specificationLink": "https://support.deribit.com/hc/en-us/articles/31424969384605-Linear-Perpetual"
     },
     {
       "id": "01a0ed7b-469a-7b8f-bfba-fefa63cb1890",
@@ -1639,7 +1754,8 @@
       "settlementMethod": "Cash",
       "underlying": {
         "asset": "PYTH"
-      }
+      },
+      "specificationLink": "https://support.deribit.com/hc/en-us/articles/31424969384605-Linear-Perpetual"
     },
     {
       "id": "01a1e8b4-aa89-7d17-9ab4-8b0e9fe1111d",
@@ -1652,7 +1768,8 @@
       "settlementMethod": "Cash",
       "underlying": {
         "asset": "QNT"
-      }
+      },
+      "specificationLink": "https://support.deribit.com/hc/en-us/articles/31424969384605-Linear-Perpetual"
     },
     {
       "id": "01a17cc7-83a5-730b-b5f6-c57d84398737",
@@ -1668,7 +1785,8 @@
           "code": "QQQ_USDC",
           "venue": "XDRB"
         }
-      }
+      },
+      "specificationLink": "https://support.deribit.com/hc/en-us/articles/31424969384605-Linear-Perpetual"
     },
     {
       "id": "01a0ed7b-469a-7fa0-9b8f-841d18421080",
@@ -1681,7 +1799,8 @@
       "settlementMethod": "Cash",
       "underlying": {
         "asset": "RENDER"
-      }
+      },
+      "specificationLink": "https://support.deribit.com/hc/en-us/articles/31424969384605-Linear-Perpetual"
     },
     {
       "id": "01a0ed7b-469a-7acb-9aba-bdb55e4fb643",
@@ -1694,7 +1813,8 @@
       "settlementMethod": "Cash",
       "underlying": {
         "asset": "RESOLV"
-      }
+      },
+      "specificationLink": "https://support.deribit.com/hc/en-us/articles/31424969384605-Linear-Perpetual"
     },
     {
       "id": "01a1e8b4-aa89-73b2-b7f4-1956c2d2e9e7",
@@ -1710,7 +1830,8 @@
           "code": "RKLB_USDC",
           "venue": "XDRB"
         }
-      }
+      },
+      "specificationLink": "https://support.deribit.com/hc/en-us/articles/31424969384605-Linear-Perpetual"
     },
     {
       "id": "01a0ed7b-469a-7745-bfa9-dfe3a34444f8",
@@ -1723,7 +1844,8 @@
       "settlementMethod": "Cash",
       "underlying": {
         "asset": "ROBO"
-      }
+      },
+      "specificationLink": "https://support.deribit.com/hc/en-us/articles/31424969384605-Linear-Perpetual"
     },
     {
       "id": "01a0ed7b-469a-7208-b0e9-d696040b7e66",
@@ -1736,7 +1858,8 @@
       "settlementMethod": "Cash",
       "underlying": {
         "asset": "RUNE"
-      }
+      },
+      "specificationLink": "https://support.deribit.com/hc/en-us/articles/31424969384605-Linear-Perpetual"
     },
     {
       "id": "01a0ed7b-469a-7d6d-8495-28be44b8b134",
@@ -1749,7 +1872,8 @@
       "settlementMethod": "Cash",
       "underlying": {
         "asset": "SAGA"
-      }
+      },
+      "specificationLink": "https://support.deribit.com/hc/en-us/articles/31424969384605-Linear-Perpetual"
     },
     {
       "id": "01a0ed7b-469a-7c16-b009-db372aed9b08",
@@ -1762,7 +1886,8 @@
       "settlementMethod": "Cash",
       "underlying": {
         "asset": "SEI"
-      }
+      },
+      "specificationLink": "https://support.deribit.com/hc/en-us/articles/31424969384605-Linear-Perpetual"
     },
     {
       "id": "01a0ed7b-469a-7261-aae3-103966cf8120",
@@ -1775,7 +1900,8 @@
       "settlementMethod": "Cash",
       "underlying": {
         "asset": "XAG"
-      }
+      },
+      "specificationLink": "https://support.deribit.com/hc/en-us/articles/31424969384605-Linear-Perpetual"
     },
     {
       "id": "01a17cc7-83a5-7a74-b5ad-fc49ff5dac93",
@@ -1791,7 +1917,8 @@
           "code": "SKHY_USDC",
           "venue": "XDRB"
         }
-      }
+      },
+      "specificationLink": "https://support.deribit.com/hc/en-us/articles/31424969384605-Linear-Perpetual"
     },
     {
       "id": "01a17cc7-83a5-72a8-8714-c3163582d327",
@@ -1807,7 +1934,8 @@
           "code": "SNDK_USDC",
           "venue": "XDRB"
         }
-      }
+      },
+      "specificationLink": "https://support.deribit.com/hc/en-us/articles/31424969384605-Linear-Perpetual"
     },
     {
       "id": "01a17cc7-83a5-7016-95a0-ed4f76af7f43",
@@ -1823,7 +1951,8 @@
           "code": "SNXX_USDC",
           "venue": "XDRB"
         }
-      }
+      },
+      "specificationLink": "https://support.deribit.com/hc/en-us/articles/31424969384605-Linear-Perpetual"
     },
     {
       "id": "01a0ed7b-469a-7f6c-b4f2-42d554bfd3e6",
@@ -1836,7 +1965,8 @@
       "settlementMethod": "Cash",
       "underlying": {
         "asset": "SOL"
-      }
+      },
+      "specificationLink": "https://support.deribit.com/hc/en-us/articles/31424954805405-Linear-Futures"
     },
     {
       "id": "01a0ed7b-469a-791e-8b6a-f1a2e38d9273",
@@ -1849,7 +1979,8 @@
       "settlementMethod": "Cash",
       "underlying": {
         "asset": "SOL"
-      }
+      },
+      "specificationLink": "https://support.deribit.com/hc/en-us/articles/31424969384605-Linear-Perpetual"
     },
     {
       "id": "01a17cc7-83a5-783c-8e8b-641656f0f43e",
@@ -1865,7 +1996,8 @@
           "code": "SOXL_USDC",
           "venue": "XDRB"
         }
-      }
+      },
+      "specificationLink": "https://support.deribit.com/hc/en-us/articles/31424969384605-Linear-Perpetual"
     },
     {
       "id": "01a17cc7-83a5-7ad8-a0a2-6ee23d812b59",
@@ -1881,7 +2013,8 @@
           "code": "SOXS_USDC",
           "venue": "XDRB"
         }
-      }
+      },
+      "specificationLink": "https://support.deribit.com/hc/en-us/articles/31424969384605-Linear-Perpetual"
     },
     {
       "id": "01a17cc7-83a5-781f-819f-c5a7756d0981",
@@ -1897,7 +2030,8 @@
           "code": "SPCX_USDC",
           "venue": "XDRB"
         }
-      }
+      },
+      "specificationLink": "https://support.deribit.com/hc/en-us/articles/31424969384605-Linear-Perpetual"
     },
     {
       "id": "01a17cc7-83a5-7f40-89d3-0a6915a1f48f",
@@ -1913,7 +2047,8 @@
           "code": "SPY_USDC",
           "venue": "XDRB"
         }
-      }
+      },
+      "specificationLink": "https://support.deribit.com/hc/en-us/articles/31424969384605-Linear-Perpetual"
     },
     {
       "id": "01a0ed7b-469a-7a03-8cbb-4251730b8631",
@@ -1926,7 +2061,8 @@
       "settlementMethod": "Cash",
       "underlying": {
         "asset": "STRK"
-      }
+      },
+      "specificationLink": "https://support.deribit.com/hc/en-us/articles/31424969384605-Linear-Perpetual"
     },
     {
       "id": "01a0ed7b-469a-780b-a9e6-acd690256479",
@@ -1939,7 +2075,8 @@
       "settlementMethod": "Cash",
       "underlying": {
         "asset": "SUI"
-      }
+      },
+      "specificationLink": "https://support.deribit.com/hc/en-us/articles/31424969384605-Linear-Perpetual"
     },
     {
       "id": "01a0ed7b-469a-76c8-9690-8d19edc42d99",
@@ -1952,7 +2089,8 @@
       "settlementMethod": "Cash",
       "underlying": {
         "asset": "S"
-      }
+      },
+      "specificationLink": "https://support.deribit.com/hc/en-us/articles/31424969384605-Linear-Perpetual"
     },
     {
       "id": "01a0ed7b-469a-79fe-b8ca-1511f7e01ee3",
@@ -1965,7 +2103,8 @@
       "settlementMethod": "Cash",
       "underlying": {
         "asset": "TAO"
-      }
+      },
+      "specificationLink": "https://support.deribit.com/hc/en-us/articles/31424969384605-Linear-Perpetual"
     },
     {
       "id": "01a0ed84-7f52-7c21-82f6-69d754746c9a",
@@ -1990,7 +2129,8 @@
       "settlementMethod": "Cash",
       "underlying": {
         "asset": "TIA"
-      }
+      },
+      "specificationLink": "https://support.deribit.com/hc/en-us/articles/31424969384605-Linear-Perpetual"
     },
     {
       "id": "01a0ed7b-469a-798c-8b17-fc4566d8b05c",
@@ -2003,7 +2143,8 @@
       "settlementMethod": "Cash",
       "underlying": {
         "asset": "TOWNS"
-      }
+      },
+      "specificationLink": "https://support.deribit.com/hc/en-us/articles/31424969384605-Linear-Perpetual"
     },
     {
       "id": "01a0ed7b-469a-7293-9f4e-365014e2de6a",
@@ -2016,7 +2157,8 @@
       "settlementMethod": "Cash",
       "underlying": {
         "asset": "TRUMP"
-      }
+      },
+      "specificationLink": "https://support.deribit.com/hc/en-us/articles/31424969384605-Linear-Perpetual"
     },
     {
       "id": "01a0ed7b-469a-762c-8538-5a1a96c81dea",
@@ -2029,7 +2171,8 @@
       "settlementMethod": "Cash",
       "underlying": {
         "asset": "TRX"
-      }
+      },
+      "specificationLink": "https://support.deribit.com/hc/en-us/articles/31424954805405-Linear-Futures"
     },
     {
       "id": "01a0ed7b-469a-7c67-ac36-582d4121041c",
@@ -2042,7 +2185,8 @@
       "settlementMethod": "Cash",
       "underlying": {
         "asset": "TRX"
-      }
+      },
+      "specificationLink": "https://support.deribit.com/hc/en-us/articles/31424969384605-Linear-Perpetual"
     },
     {
       "id": "01a17cc7-83a5-79f6-b10d-a32e61682892",
@@ -2058,7 +2202,8 @@
           "code": "TSLA_USDC",
           "venue": "XDRB"
         }
-      }
+      },
+      "specificationLink": "https://support.deribit.com/hc/en-us/articles/31424969384605-Linear-Perpetual"
     },
     {
       "id": "01a17cc7-83a5-7365-bf44-8aaf79897df7",
@@ -2074,7 +2219,8 @@
           "code": "TSM_USDC",
           "venue": "XDRB"
         }
-      }
+      },
+      "specificationLink": "https://support.deribit.com/hc/en-us/articles/31424969384605-Linear-Perpetual"
     },
     {
       "id": "01a0ed7b-469a-7376-b9c6-72521c0c917d",
@@ -2087,7 +2233,8 @@
       "settlementMethod": "Cash",
       "underlying": {
         "asset": "UNI"
-      }
+      },
+      "specificationLink": "https://support.deribit.com/hc/en-us/articles/31424969384605-Linear-Perpetual"
     },
     {
       "id": "01a0ed7b-469b-767e-a5f7-3c610c6748bb",
@@ -2100,7 +2247,8 @@
       "settlementMethod": "Cash",
       "underlying": {
         "asset": "VIRTUAL"
-      }
+      },
+      "specificationLink": "https://support.deribit.com/hc/en-us/articles/31424969384605-Linear-Perpetual"
     },
     {
       "id": "01a0ed7b-469b-79fe-ba69-26072fa8fd8b",
@@ -2113,7 +2261,8 @@
       "settlementMethod": "Cash",
       "underlying": {
         "asset": "VVV"
-      }
+      },
+      "specificationLink": "https://support.deribit.com/hc/en-us/articles/31424969384605-Linear-Perpetual"
     },
     {
       "id": "01a1e8b4-aa89-7aa1-9fc8-8e0896720535",
@@ -2129,7 +2278,8 @@
           "code": "WDC_USDC",
           "venue": "XDRB"
         }
-      }
+      },
+      "specificationLink": "https://support.deribit.com/hc/en-us/articles/31424969384605-Linear-Perpetual"
     },
     {
       "id": "01a0ed7b-469b-7d12-bbf8-620011e7335c",
@@ -2142,7 +2292,8 @@
       "settlementMethod": "Cash",
       "underlying": {
         "asset": "WIF"
-      }
+      },
+      "specificationLink": "https://support.deribit.com/hc/en-us/articles/31424969384605-Linear-Perpetual"
     },
     {
       "id": "01a0ed7b-469b-707c-a43a-b7778d157598",
@@ -2155,7 +2306,8 @@
       "settlementMethod": "Cash",
       "underlying": {
         "asset": "WLD"
-      }
+      },
+      "specificationLink": "https://support.deribit.com/hc/en-us/articles/31424969384605-Linear-Perpetual"
     },
     {
       "id": "01a0ed7b-469b-7bf2-aa90-8610db4b8c7e",
@@ -2168,7 +2320,8 @@
       "settlementMethod": "Cash",
       "underlying": {
         "asset": "WLFI"
-      }
+      },
+      "specificationLink": "https://support.deribit.com/hc/en-us/articles/31424969384605-Linear-Perpetual"
     },
     {
       "id": "01a0ed7b-469b-7b01-bdae-2f324f66df83",
@@ -2181,7 +2334,8 @@
       "settlementMethod": "Cash",
       "underlying": {
         "asset": "WTI"
-      }
+      },
+      "specificationLink": "https://support.deribit.com/hc/en-us/articles/31424969384605-Linear-Perpetual"
     },
     {
       "id": "01a0ed7b-469b-7eaf-861d-b55d6eb9e49b",
@@ -2194,7 +2348,8 @@
       "settlementMethod": "Cash",
       "underlying": {
         "asset": "W"
-      }
+      },
+      "specificationLink": "https://support.deribit.com/hc/en-us/articles/31424969384605-Linear-Perpetual"
     },
     {
       "id": "01a0ed7b-469b-70e4-858c-8f406a8b2755",
@@ -2207,7 +2362,8 @@
       "settlementMethod": "Cash",
       "underlying": {
         "asset": "XLM"
-      }
+      },
+      "specificationLink": "https://support.deribit.com/hc/en-us/articles/31424969384605-Linear-Perpetual"
     },
     {
       "id": "01a0ed7b-469b-738c-b92e-d8cc59cc203c",
@@ -2220,7 +2376,8 @@
       "settlementMethod": "Cash",
       "underlying": {
         "asset": "XPL"
-      }
+      },
+      "specificationLink": "https://support.deribit.com/hc/en-us/articles/31424969384605-Linear-Perpetual"
     },
     {
       "id": "01a0ed7b-469b-73fc-9617-1f7a755493f0",
@@ -2233,7 +2390,8 @@
       "settlementMethod": "Cash",
       "underlying": {
         "asset": "XRP"
-      }
+      },
+      "specificationLink": "https://support.deribit.com/hc/en-us/articles/31424954805405-Linear-Futures"
     },
     {
       "id": "01a0ed7b-469b-7bf6-a7e9-790d76a8fcb2",
@@ -2246,7 +2404,8 @@
       "settlementMethod": "Cash",
       "underlying": {
         "asset": "XRP"
-      }
+      },
+      "specificationLink": "https://support.deribit.com/hc/en-us/articles/31424969384605-Linear-Perpetual"
     },
     {
       "id": "01a0ed7b-469b-7b0c-bec9-7b51ef851b8b",
@@ -2259,7 +2418,8 @@
       "settlementMethod": "Cash",
       "underlying": {
         "asset": "ZEC"
-      }
+      },
+      "specificationLink": "https://support.deribit.com/hc/en-us/articles/31424969384605-Linear-Perpetual"
     },
     {
       "id": "01a1e8b4-aa89-744d-a551-87fc3e36ab31",
@@ -2272,7 +2432,8 @@
       "settlementMethod": "Cash",
       "underlying": {
         "asset": "ZRO"
-      }
+      },
+      "specificationLink": "https://support.deribit.com/hc/en-us/articles/31424969384605-Linear-Perpetual"
     }
   ]
 }
