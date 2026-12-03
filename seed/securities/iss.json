@@ -38913,6 +38913,22 @@
       }
     },
     {
+      "id": "01a23aeb-b23e-7c4c-b0cc-6a9d36ef5bbd",
+      "key": "RU000A10B0K1",
+      "isin": "RU000A10B0K1",
+      "kind": "Debt",
+      "name": "СФО БКС Структурные Ноты 69",
+      "debt": {
+        "faceValue": 1000,
+        "faceCurrency": "RUB",
+        "rateType": "Fixed",
+        "couponRate": 0.0100000000,
+        "couponFrequency": "Annual",
+        "dayCount": "ActAct",
+        "maturityDate": "2029-12-11"
+      }
+    },
+    {
       "id": "01a0ec4b-0475-77e0-8529-00e3413d2c9b",
       "key": "RU000A10B0R6",
       "isin": "RU000A10B0R6",
@@ -50240,6 +50256,20 @@
       }
     },
     {
+      "id": "01a23aeb-b23f-7c97-bbfb-abf1d79b9f30",
+      "key": "RU000A10CVL7",
+      "isin": "RU000A10CVL7",
+      "kind": "Debt",
+      "name": "СФО РУМБЕРГ СП-2-81 структ",
+      "debt": {
+        "faceValue": 1000,
+        "faceCurrency": "RUB",
+        "rateType": "Zero",
+        "couponFrequency": "Zero",
+        "maturityDate": "2027-06-11"
+      }
+    },
+    {
       "id": "01a0ec4b-0478-7ede-943d-dc3f21838bb5",
       "key": "RU000A10CW87",
       "isin": "RU000A10CW87",
@@ -58858,6 +58888,34 @@
       }
     },
     {
+      "id": "01a23aeb-b23f-7e2b-a58f-2da7ee3295d0",
+      "key": "RU000A10E9C6",
+      "isin": "RU000A10E9C6",
+      "kind": "Debt",
+      "name": "ТЕЛЛУРИУМ СП-2-18 структурные",
+      "debt": {
+        "faceValue": 1000,
+        "faceCurrency": "RUB",
+        "rateType": "Zero",
+        "couponFrequency": "Zero",
+        "maturityDate": "2026-12-23"
+      }
+    },
+    {
+      "id": "01a23aeb-b23f-7f06-8637-ab3ae04354b6",
+      "key": "RU000A10E9D4",
+      "isin": "RU000A10E9D4",
+      "kind": "Debt",
+      "name": "ТЕЛЛУРИУМ СП-2-19 структурные",
+      "debt": {
+        "faceValue": 1000,
+        "faceCurrency": "RUB",
+        "rateType": "Zero",
+        "couponFrequency": "Zero",
+        "maturityDate": "2028-12-08"
+      }
+    },
+    {
       "id": "01a0ec4b-047a-7a6a-abf5-37eb73850468",
       "key": "RU000A10E9M5",
       "isin": "RU000A10E9M5",
@@ -60016,6 +60074,22 @@
         "couponFrequency": "Annual",
         "dayCount": "ActAct",
         "maturityDate": "2031-12-05"
+      }
+    },
+    {
+      "id": "01a23aeb-b23e-7409-8b27-f98c4da00e11",
+      "key": "RU000A10EGS9",
+      "isin": "RU000A10EGS9",
+      "kind": "Debt",
+      "name": "Банк ВТБ (ПАО) С-1-1728",
+      "debt": {
+        "faceValue": 1000,
+        "faceCurrency": "RUB",
+        "rateType": "Fixed",
+        "couponRate": 0.0100000000,
+        "couponFrequency": "Annual",
+        "dayCount": "ActAct",
+        "maturityDate": "2031-12-23"
       }
     },
     {
@@ -62355,6 +62429,20 @@
       }
     },
     {
+      "id": "01a23aeb-b23f-73d4-b9bc-fa35a8500089",
+      "key": "RU000A10EU38",
+      "isin": "RU000A10EU38",
+      "kind": "Debt",
+      "name": "АЛЬФА-Б С-1-933 структурные",
+      "debt": {
+        "faceValue": 1000,
+        "faceCurrency": "RUB",
+        "rateType": "Zero",
+        "couponFrequency": "Zero",
+        "maturityDate": "2032-11-24"
+      }
+    },
+    {
       "id": "01a22c5b-c4fc-70b3-b039-6c7503edcbd8",
       "key": "RU000A10EU53",
       "isin": "RU000A10EU53",
@@ -64605,6 +64693,20 @@
         "rateType": "Zero",
         "couponFrequency": "Zero",
         "maturityDate": "2027-11-29"
+      }
+    },
+    {
+      "id": "01a23aeb-b23f-7611-a190-c6d3aebbd230",
+      "key": "RU000A10F348",
+      "isin": "RU000A10F348",
+      "kind": "Debt",
+      "name": "Сбер CIB-SN-BND-001S-665 струк",
+      "debt": {
+        "faceValue": 1000,
+        "faceCurrency": "RUB",
+        "rateType": "Zero",
+        "couponFrequency": "Zero",
+        "maturityDate": "2027-12-07"
       }
     },
     {
@@ -70834,6 +70936,22 @@
       }
     },
     {
+      "id": "01a23aeb-b23e-764d-b91d-9a6831339b3b",
+      "key": "RU000A10G7L9",
+      "isin": "RU000A10G7L9",
+      "kind": "Debt",
+      "name": "ВЭБ.РФ ПБО-002Р-К777",
+      "debt": {
+        "faceValue": 1000,
+        "faceCurrency": "RUB",
+        "rateType": "Fixed",
+        "couponRate": 13.8000000000,
+        "couponFrequency": "Monthly",
+        "dayCount": "ActAct",
+        "maturityDate": "2026-12-24"
+      }
+    },
+    {
       "id": "01a154b4-8513-7269-8efa-7a4905c6bb2d",
       "key": "RU000A10G7P0",
       "isin": "RU000A10G7P0",
@@ -70934,6 +71052,22 @@
         "couponFrequency": "Quarterly",
         "dayCount": "ActAct",
         "maturityDate": "2027-11-24"
+      }
+    },
+    {
+      "id": "01a23aeb-b23e-7d83-8eec-34c7b7f096d8",
+      "key": "RU000A10G8A0",
+      "isin": "RU000A10G8A0",
+      "kind": "Debt",
+      "name": "Банк ВТБ (ПАО) Б-1-424",
+      "debt": {
+        "faceValue": 1000,
+        "faceCurrency": "RUB",
+        "rateType": "Fixed",
+        "couponRate": 0.0100000000,
+        "couponFrequency": "Quarterly",
+        "dayCount": "ActAct",
+        "maturityDate": "2030-07-01"
       }
     },
     {
@@ -71290,6 +71424,22 @@
         "couponFrequency": "Quarterly",
         "dayCount": "ActAct",
         "maturityDate": "2031-10-14"
+      }
+    },
+    {
+      "id": "01a23aeb-b23e-7107-a5aa-c6668ae90348",
+      "key": "RU000A10GCF0",
+      "isin": "RU000A10GCF0",
+      "kind": "Debt",
+      "name": "АЛЬФА-БАНК Б1Р67",
+      "debt": {
+        "faceValue": 1000,
+        "faceCurrency": "RUB",
+        "rateType": "Fixed",
+        "couponRate": 0.0200000000,
+        "couponFrequency": "Quarterly",
+        "dayCount": "ActAct",
+        "maturityDate": "2030-02-14"
       }
     },
     {
@@ -72171,6 +72321,26 @@
       }
     },
     {
+      "id": "01a23aeb-b23e-7a41-ae72-ba4c3c23756d",
+      "key": "RU000A10GH25",
+      "isin": "RU000A10GH25",
+      "kind": "Debt",
+      "name": "Борец Капитал 001Р-06",
+      "debt": {
+        "faceValue": 1000,
+        "faceCurrency": "RUB",
+        "rateType": "Floating",
+        "couponRate": 17.9945,
+        "couponFrequency": "Monthly",
+        "dayCount": "ActAct",
+        "maturityDate": "2028-10-23",
+        "floatBenchmark": {
+          "code": "RREFKEYR",
+          "venue": "XXXX"
+        }
+      }
+    },
+    {
       "id": "01a1a0bb-cb81-7851-8f47-8dbbb91bebb9",
       "key": "RU000A10GH58",
       "isin": "RU000A10GH58",
@@ -72529,6 +72699,22 @@
       }
     },
     {
+      "id": "01a23aeb-b23e-7306-ad90-6d2659011411",
+      "key": "RU000A10GLP0",
+      "isin": "RU000A10GLP0",
+      "kind": "Debt",
+      "name": "АЛЬФА-БАНК Б1Р77",
+      "debt": {
+        "faceValue": 1000,
+        "faceCurrency": "RUB",
+        "rateType": "Fixed",
+        "couponRate": 0.0100000000,
+        "couponFrequency": "Quarterly",
+        "dayCount": "ActAct",
+        "maturityDate": "2031-11-07"
+      }
+    },
+    {
       "id": "01a22c5b-c4fc-7965-9cef-86707c58c7e8",
       "key": "RU000A10GM36",
       "isin": "RU000A10GM36",
@@ -72668,6 +72854,38 @@
         "couponFrequency": "Monthly",
         "dayCount": "ActAct",
         "maturityDate": "2031-11-01"
+      }
+    },
+    {
+      "id": "01a23aeb-b23e-7b91-8db7-6f61cb1e03f7",
+      "key": "RU000A10GQH6",
+      "isin": "RU000A10GQH6",
+      "kind": "Debt",
+      "name": "АВТОАССИСТАНС 001Р-02",
+      "debt": {
+        "faceValue": 1000,
+        "faceCurrency": "RUB",
+        "rateType": "Fixed",
+        "couponRate": 25.0000000000,
+        "couponFrequency": "Monthly",
+        "dayCount": "ActAct",
+        "maturityDate": "2029-11-15"
+      }
+    },
+    {
+      "id": "01a23aeb-b23e-7b38-87b8-f48111f5b335",
+      "key": "RU000A10GQN4",
+      "isin": "RU000A10GQN4",
+      "kind": "Debt",
+      "name": "Депфин Югры 34004",
+      "debt": {
+        "faceValue": 1000,
+        "faceCurrency": "RUB",
+        "rateType": "Fixed",
+        "couponRate": 15.6000000000,
+        "couponFrequency": "Monthly",
+        "dayCount": "ActAct",
+        "maturityDate": "2030-02-14"
       }
     },
     {
@@ -72991,6 +73209,13 @@
       "isin": "RU000A108VV9",
       "kind": "Fund",
       "name": "БПИФ Ликвидный"
+    },
+    {
+      "id": "01a23aeb-b23f-7edd-adc8-c7225ffb9596",
+      "key": "SE11",
+      "isin": "RU000A10G2R7",
+      "kind": "Equity",
+      "name": "Симпл Эстэйт Одиннадцать АО ап"
     },
     {
       "id": "01a1a0bb-cb80-7e4b-99b3-a07b36be3bc0",
@@ -74452,6 +74677,22 @@
         "couponFrequency": "SemiAnnual",
         "dayCount": "ActAct",
         "maturityDate": "2033-05-11"
+      }
+    },
+    {
+      "id": "01a23aeb-b23e-7ded-9fd6-ebdb1d6b0521",
+      "key": "SU52006RMFS2",
+      "isin": "RU000A10GKX6",
+      "kind": "Debt",
+      "name": "ОФЗ-ИН 52006 10/06/37",
+      "debt": {
+        "faceValue": 999.92,
+        "faceCurrency": "RUB",
+        "rateType": "Fixed",
+        "couponRate": 2.5000000000,
+        "couponFrequency": "SemiAnnual",
+        "dayCount": "ActAct",
+        "maturityDate": "2037-06-10"
       }
     },
     {
@@ -76457,6 +76698,13 @@
       "isin": "RU000A108BZ2",
       "kind": "Fund",
       "name": "ЗПИФ ПАРУС-ТРИУМФ"
+    },
+    {
+      "id": "01a23aeb-b23d-76d2-b230-776401a6153e",
+      "key": "XTSUMM",
+      "isin": "RU000A10GKK3",
+      "kind": "Fund",
+      "name": "Баланс Эссет Менеджмент Уния"
     },
     {
       "id": "01a0ec4b-047d-75c4-b69a-fa74e32e4aca",
