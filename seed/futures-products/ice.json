@@ -13243,7 +13243,7 @@
     {
       "id": "01a25b10-433e-7acc-9be2-b045f82447cf",
       "code": "MFO",
-      "name": "Fuel Oil Diff - Marine Fuel 0.5% FOB USGC Barges (Platts) vs. Marine Fuel 0.5% FOB Rotterdam Barges (Platts) Balmo Future (in MTs)",
+      "name": "Fuel Oil Diff - Marine Fuel 0.5% FOB USGC Barges vs. Marine Fuel 0.5% FOB Rotterdam Barges Balmo Future (in MTs)",
       "venue": "IFUS",
       "quoteUnit": "Currency",
       "quoteAsset": "USD",
@@ -13393,7 +13393,7 @@
     {
       "id": "01a25b10-433e-790e-8075-3776f5f0cd29",
       "code": "MGJ",
-      "name": "Fuel Oil Diff - Marine Fuel 0.5% Delivered US Atlantic Coast Barges (Platts) vs Marine Fuel 0.5% FOB USGC Barges (Platts) Future (in MTs)",
+      "name": "Fuel Oil Diff - Marine Fuel 0.5% Delivered US Atlantic Coast Barges vs Marine Fuel 0.5% FOB USGC Barges Future (in MTs)",
       "venue": "IFUS",
       "quoteUnit": "Currency",
       "quoteAsset": "USD",
@@ -13408,7 +13408,7 @@
     {
       "id": "01a25b10-433e-7d36-9009-8250468a97ef",
       "code": "MGK",
-      "name": "Fuel Oil Diff - Marine Fuel 0.5% Delivered US Atlantic Coast Barges (Platts) vs Marine Fuel 0.5% FOB USGC Barges (Platts) Future (in Bbls)",
+      "name": "Fuel Oil Diff - Marine Fuel 0.5% Delivered US Atlantic Coast Barges vs Marine Fuel 0.5% FOB USGC Barges Future (in Bbls)",
       "venue": "IFUS",
       "quoteUnit": "Currency",
       "quoteAsset": "USD",
@@ -24662,7 +24662,7 @@
       "settlementMethod": "Cash",
       "underlying": {
         "reference": {
-          "code": "PLATTS_DIRTY_USGC_UKC_EXCLUDING_EU_ETS_XETS",
+          "code": "PLATTS_DIRTY_USGC_UKC_XETS",
           "venue": "XXXX"
         }
       }

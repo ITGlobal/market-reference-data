@@ -7823,7 +7823,7 @@
     },
     {
       "type": "Index",
-      "code": "PLATTS_DIRTY_USGC_UKC_EXCLUDING_EU_ETS_XETS",
+      "code": "PLATTS_DIRTY_USGC_UKC_XETS",
       "description": "Platts Dirty Freight USGC to UK Continent (Excluding EU ETS)",
       "venue": "XXXX",
       "quoteUnit": "Currency",
