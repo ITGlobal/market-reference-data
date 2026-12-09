@@ -3149,6 +3149,5550 @@
       "quoteUnit": "Currency",
       "provider": "S&P Global Platts",
       "id": "01a1b060-e4ad-7dab-9867-a0eb49b945bb"
+    },
+    {
+      "type": "Synthetic",
+      "code": "ASCI_DIFF",
+      "description": "Sour Crude Index (ASCI)",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-2698-7a43-942d-8592fef37ee7"
+    },
+    {
+      "type": "Synthetic",
+      "code": "B99_NY_VS_ULSD",
+      "description": "US B99 NYH vs Heating Oil",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-2699-70d5-8750-da1ca8e6c0bd"
+    },
+    {
+      "type": "Synthetic",
+      "code": "BAKKENCLEARBROOK_DIFF",
+      "description": "Bakken (Clearbrook) Crude Oil",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-269a-7a83-b6cd-5aee279b06ee"
+    },
+    {
+      "type": "Synthetic",
+      "code": "BAKKENDAPL_DIFF",
+      "description": "Bakken (DAPL) Crude Oil",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-269b-75ad-a30e-014788e18141"
+    },
+    {
+      "type": "Synthetic",
+      "code": "BAKKENPATOKA_DIFF",
+      "description": "Bakken (Patoka) Crude Oil",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-269c-7099-9a70-3264891cf336"
+    },
+    {
+      "type": "Synthetic",
+      "code": "BAKKEN_VS_WTI",
+      "description": "Bakken Cushing vs WTI",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-269d-7c99-b4e4-6bcf1079a7d0"
+    },
+    {
+      "type": "Index",
+      "code": "BALTIC_BDI",
+      "description": "Baltic Dry Index",
+      "venue": "XXXX",
+      "quoteUnit": "Points",
+      "provider": "Baltic Exchange",
+      "id": "01a25b0f-269e-79a1-8ef7-cd171f083221"
+    },
+    {
+      "type": "Index",
+      "code": "BALTIC_BLPG2",
+      "description": "Baltic Exchange LPG Route BLPG2",
+      "venue": "XXXX",
+      "quoteUnit": "Currency",
+      "provider": "Baltic Exchange",
+      "id": "01a25b0f-269f-788f-b31c-1706fa0a1b9d"
+    },
+    {
+      "type": "Index",
+      "code": "BALTIC_CAPESIZE_TC",
+      "description": "Baltic Exchange Capesize Timecharter Average",
+      "venue": "XXXX",
+      "quoteUnit": "Currency",
+      "provider": "Baltic Exchange",
+      "id": "01a25b0f-26a0-718e-a346-0d970329ce82"
+    },
+    {
+      "type": "Index",
+      "code": "BALTIC_HANDYSIZE_TC",
+      "description": "Baltic Exchange Handysize Timecharter Average",
+      "venue": "XXXX",
+      "quoteUnit": "Currency",
+      "provider": "Baltic Exchange",
+      "id": "01a25b0f-26a1-7916-80cc-7ace9e3790fc"
+    },
+    {
+      "type": "Index",
+      "code": "BALTIC_PANAMAX_TC",
+      "description": "Baltic Exchange Panamax Timecharter Average",
+      "venue": "XXXX",
+      "quoteUnit": "Currency",
+      "provider": "Baltic Exchange",
+      "id": "01a25b0f-26a2-7db6-a2a9-624cbddec16f"
+    },
+    {
+      "type": "Index",
+      "code": "BALTIC_SUPRAMAX_TC",
+      "description": "Baltic Exchange Supramax Timecharter Average",
+      "venue": "XXXX",
+      "quoteUnit": "Currency",
+      "provider": "Baltic Exchange",
+      "id": "01a25b0f-26a3-7ca9-9ce0-8fe50186f84c"
+    },
+    {
+      "type": "Index",
+      "code": "BALTIC_TC23",
+      "description": "Baltic Exchange Tanker Route TC23",
+      "venue": "XXXX",
+      "quoteUnit": "Currency",
+      "provider": "Baltic Exchange",
+      "id": "01a25b0f-26a4-7c0f-9274-57fba2850942"
+    },
+    {
+      "type": "Index",
+      "code": "BALTIC_TD15",
+      "description": "Baltic Exchange Tanker Route TD15",
+      "venue": "XXXX",
+      "quoteUnit": "Currency",
+      "provider": "Baltic Exchange",
+      "id": "01a25b0f-26a5-7afb-bf81-9deef7121a30"
+    },
+    {
+      "type": "Index",
+      "code": "BALTIC_TD34",
+      "description": "Baltic Exchange Tanker Route TD34",
+      "venue": "XXXX",
+      "quoteUnit": "Currency",
+      "provider": "Baltic Exchange",
+      "id": "01a25b0f-26a6-7265-a70d-0e134c510317"
+    },
+    {
+      "type": "Index",
+      "code": "BALTIC_TD9",
+      "description": "Baltic Exchange Tanker Route TD9",
+      "venue": "XXXX",
+      "quoteUnit": "Currency",
+      "provider": "Baltic Exchange",
+      "id": "01a25b0f-26a7-7b55-96eb-2af4d71a1783"
+    },
+    {
+      "type": "ReferenceRate",
+      "code": "BBSW3M",
+      "description": "3-Month Bank Bill Swap Rate",
+      "venue": "XXXX",
+      "quoteUnit": "PercentPerAnnum",
+      "provider": "ASX",
+      "id": "01a25b0f-26a8-7503-8185-c10625026d20"
+    },
+    {
+      "type": "Basket",
+      "code": "BONOS_LONG_DB",
+      "description": "Long Spanish Government Bond Futures Deliverable Basket",
+      "venue": "IFEU",
+      "quoteUnit": "PercentOfFace",
+      "provider": "ICE",
+      "id": "01a25b0f-26a9-7304-8493-25b689d87c00"
+    },
+    {
+      "type": "Basket",
+      "code": "BONOS_MEDIUM_DB",
+      "description": "Medium Spanish Government Bond Futures Deliverable Basket",
+      "venue": "IFEU",
+      "quoteUnit": "PercentOfFace",
+      "provider": "ICE",
+      "id": "01a25b0f-26aa-7cb6-9a68-0074ad0ebc8e"
+    },
+    {
+      "type": "Basket",
+      "code": "BONOS_SHORT_DB",
+      "description": "Short Spanish Government Bond Futures Deliverable Basket",
+      "venue": "IFEU",
+      "quoteUnit": "PercentOfFace",
+      "provider": "ICE",
+      "id": "01a25b0f-26ab-7ae5-80cf-dfee079ea930"
+    },
+    {
+      "type": "Synthetic",
+      "code": "BRENT_VS_DUBAI",
+      "description": "Brent vs Dubai",
+      "venue": "IFEU",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-26ac-71ed-9d80-9b7b5a4c72c2"
+    },
+    {
+      "type": "Basket",
+      "code": "BTP_LONG_DB",
+      "description": "Long BTP Futures Deliverable Basket",
+      "venue": "IFEU",
+      "quoteUnit": "PercentOfFace",
+      "provider": "ICE",
+      "id": "01a25b0f-26ad-72a6-9f54-b720031ad04d"
+    },
+    {
+      "type": "Basket",
+      "code": "BTP_MEDIUM_DB",
+      "description": "Medium BTP Futures Deliverable Basket",
+      "venue": "IFEU",
+      "quoteUnit": "PercentOfFace",
+      "provider": "ICE",
+      "id": "01a25b0f-26ae-7726-b79a-8dfd7562e7ae"
+    },
+    {
+      "type": "Basket",
+      "code": "BTP_SHORT_DB",
+      "description": "Short BTP Futures Deliverable Basket",
+      "venue": "IFEU",
+      "quoteUnit": "PercentOfFace",
+      "provider": "ICE",
+      "id": "01a25b0f-26af-73e0-a5be-a3ab56f50c8c"
+    },
+    {
+      "type": "Basket",
+      "code": "BUND_LONG_DB",
+      "description": "Long Bund Futures Deliverable Basket",
+      "venue": "IFEU",
+      "quoteUnit": "PercentOfFace",
+      "provider": "ICE",
+      "id": "01a25b0f-26b0-7186-bf1e-e0cf382d55c7"
+    },
+    {
+      "type": "Basket",
+      "code": "BUND_MEDIUM_DB",
+      "description": "Medium Bund Futures Deliverable Basket",
+      "venue": "IFEU",
+      "quoteUnit": "PercentOfFace",
+      "provider": "ICE",
+      "id": "01a25b0f-26b1-74de-ba37-61b824e434d8"
+    },
+    {
+      "type": "Basket",
+      "code": "BUND_SHORT_DB",
+      "description": "Short Bund Futures Deliverable Basket",
+      "venue": "IFEU",
+      "quoteUnit": "PercentOfFace",
+      "provider": "ICE",
+      "id": "01a25b0f-26b2-7833-a4a3-000eb5cf59a1"
+    },
+    {
+      "type": "Basket",
+      "code": "BUND_ULTRA_LONG_DB",
+      "description": "Ultra Long Bund Futures Deliverable Basket",
+      "venue": "IFEU",
+      "quoteUnit": "PercentOfFace",
+      "provider": "ICE",
+      "id": "01a25b0f-26b3-78c4-bdf8-cb3801140a3c"
+    },
+    {
+      "type": "Synthetic",
+      "code": "BUTANE_MB_VS_RBOB",
+      "description": "Normal Butane, Mt. Belvieu Non-TET vs RBOB Gasoline",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-26b4-7b21-9334-14575a0524fc"
+    },
+    {
+      "type": "Synthetic",
+      "code": "BUTANE_MB_WTI_CRACK",
+      "description": "Normal Butane, Mt. Belvieu Non-TET vs WTI",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-26b5-7b8f-a8ca-3640c43a05c0"
+    },
+    {
+      "type": "Synthetic",
+      "code": "CANSOURCUSHING_VS_WTICMA",
+      "description": "Cushing Canadian Sour vs HOU CMA",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-26b6-7144-9919-ce08aa39fdda"
+    },
+    {
+      "type": "Synthetic",
+      "code": "CANSOURHOU_VS_WTICMA",
+      "description": "Houston Canadian Sour vs HOU CMA",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-26b7-7823-a5df-55c605526919"
+    },
+    {
+      "type": "Synthetic",
+      "code": "CARBDIESEL_LA_VS_ULSD",
+      "description": "Los Angeles CARB Diesel vs Heating Oil",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-26b8-7726-8dcd-013ec74d3e6d"
+    },
+    {
+      "type": "Synthetic",
+      "code": "CBOB87_VS_RBOB",
+      "description": "Gulf Coast CBOB 87 Gasoline Prompt Pipeline vs RBOB Gasoline",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-26b9-7f72-ad74-654d662be0f3"
+    },
+    {
+      "type": "Synthetic",
+      "code": "CBOBGC_VS_RBOB",
+      "description": "Gulf Coast CBOB A vs RBOB Gasoline",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-26ba-7211-ad96-845a87ede731"
+    },
+    {
+      "type": "Index",
+      "code": "COINDESK_20",
+      "description": "CoinDesk 20 Index",
+      "venue": "XXXX",
+      "quoteUnit": "Points",
+      "provider": "CoinDesk Indices",
+      "id": "01a25b0f-26bb-7730-93ce-983cceeee904"
+    },
+    {
+      "type": "Index",
+      "code": "COINDESK_5",
+      "description": "CoinDesk 5 Index",
+      "venue": "XXXX",
+      "quoteUnit": "Points",
+      "provider": "CoinDesk Indices",
+      "id": "01a25b0f-26bc-754f-87a4-cf7f0586a1a1"
+    },
+    {
+      "type": "Index",
+      "code": "COINDESK_SOLANA",
+      "description": "CoinDesk Solana Index",
+      "venue": "XXXX",
+      "quoteUnit": "Points",
+      "provider": "CoinDesk Indices",
+      "id": "01a25b0f-26bd-76e0-8c19-54682fb66fbf"
+    },
+    {
+      "type": "Synthetic",
+      "code": "COLDLAKE_VS_BRENT",
+      "description": "Pacific Cold Lake vs ICE Brent",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-26be-7e73-87f1-7e202f4009a9"
+    },
+    {
+      "type": "Synthetic",
+      "code": "COLDLAKE_VS_DUBAI",
+      "description": "Pacific Cold Lake vs Dubai",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-26bf-7486-ba55-b60ff17cc767"
+    },
+    {
+      "type": "Synthetic",
+      "code": "COLONIAL_LINE1_SPACE",
+      "description": "Colonial Pipeline Gasoline Line 1 Space",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "S&P Global Platts",
+      "id": "01a25b0f-26c0-7a15-8bd9-f7f778d28cc6"
+    },
+    {
+      "type": "Synthetic",
+      "code": "COLONIAL_LINE2_SPACE",
+      "description": "Colonial Pipeline Distillate Line 2 Space",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "S&P Global Platts",
+      "id": "01a25b0f-26c1-7720-832e-217d3ec4fd6c"
+    },
+    {
+      "type": "Basket",
+      "code": "CONF_LONG_DB",
+      "description": "Long Swiss Confederation Bond Futures Deliverable Basket",
+      "venue": "IFEU",
+      "quoteUnit": "PercentOfFace",
+      "provider": "ICE",
+      "id": "01a25b0f-26c2-7645-a71e-4aa4f99164fa"
+    },
+    {
+      "type": "Basket",
+      "code": "CONF_MEDIUM_DB",
+      "description": "Medium Swiss Confederation Bond Futures Deliverable Basket",
+      "venue": "IFEU",
+      "quoteUnit": "PercentOfFace",
+      "provider": "ICE",
+      "id": "01a25b0f-26c3-7442-8040-ba98f0f3f375"
+    },
+    {
+      "type": "Synthetic",
+      "code": "CPC_CIF_MED_VS_DATEDBRENT",
+      "description": "CPC Blend CIF Med Cargoes vs Dated Brent",
+      "venue": "IFEU",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-26c4-7263-82ec-f05f7f17d9c7"
+    },
+    {
+      "type": "Synthetic",
+      "code": "CPC_VS_DATEDBRENT",
+      "description": "CPC Blend CIF vs Dated Brent",
+      "venue": "IFEU",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-26c5-7f9d-9969-c769eb179486"
+    },
+    {
+      "type": "Synthetic",
+      "code": "DATEDBRENT_VS_BRENT",
+      "description": "Dated Brent vs Brent",
+      "venue": "IFEU",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-26c6-74cb-93cc-3618ddddb693"
+    },
+    {
+      "type": "Synthetic",
+      "code": "DATEDBRENT_VS_DUBAI",
+      "description": "Dated Brent vs Dubai",
+      "venue": "IFEU",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-26c7-7577-91b3-f01651172222"
+    },
+    {
+      "type": "Synthetic",
+      "code": "DIESEL10_CIF_LEHAVRE_VS_GASOIL",
+      "description": "Diesel 10ppm CIF NWE (Le Havre) Cargoes vs Low Sulphur Gasoil",
+      "venue": "IFEU",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-26c8-7dd4-9441-0eeb5304d444"
+    },
+    {
+      "type": "Synthetic",
+      "code": "DIESEL10_CIF_MED_BRENT_CRACK",
+      "description": "ULSD 10ppm CIF Med Cargoes vs Brent",
+      "venue": "IFEU",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-26c9-7428-8640-4eea7790105e"
+    },
+    {
+      "type": "Synthetic",
+      "code": "DIESEL10_CIF_MED_VS_DIESEL10_FOB_MED",
+      "description": "ULSD 10ppm CIF Med Cargoes vs ULSD 10ppm FOB Med Cargoes",
+      "venue": "IFEU",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-26ca-7580-be33-9ec73ebd0e99"
+    },
+    {
+      "type": "Synthetic",
+      "code": "DIESEL10_CIF_MED_VS_GASOIL",
+      "description": "ULSD 10ppm CIF Med Cargoes vs Low Sulphur Gasoil",
+      "venue": "IFEU",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-26cb-7d9b-8cc0-698bd0e75a3f"
+    },
+    {
+      "type": "Synthetic",
+      "code": "DIESEL10_CIF_NWE_BRENT_CRACK",
+      "description": "ULSD 10ppm CIF NWE Cargoes vs Brent",
+      "venue": "IFEU",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-26cc-77cb-a5e3-a3ecdc8ec1ed"
+    },
+    {
+      "type": "Synthetic",
+      "code": "DIESEL10_CIF_NWE_VS_GASOIL",
+      "description": "Diesel 10ppm UK CIF NWE Cargoes vs Low Sulphur Gasoil",
+      "venue": "IFEU",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-26cd-7f4e-8c9a-e80199e76bea"
+    },
+    {
+      "type": "Synthetic",
+      "code": "DIESEL10_FOB_ARA_BRENT_CRACK",
+      "description": "Diesel 10ppm FOB ARA Barges vs Brent",
+      "venue": "IFEU",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-26ce-7655-a313-c5a15647e480"
+    },
+    {
+      "type": "Synthetic",
+      "code": "DIESEL10_FOB_ARA_VS_GASOIL",
+      "description": "Diesel 10PPM FOB ARA Barges vs Low Sulphur Gasoil",
+      "venue": "IFEU",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-26cf-7e0a-9cfd-d6acc948abc1"
+    },
+    {
+      "type": "Synthetic",
+      "code": "DILBIT_VS_BRENT",
+      "description": "Pacific Dilbit vs ICE Brent",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-26d0-7266-8b2e-2b1e35bb8198"
+    },
+    {
+      "type": "Synthetic",
+      "code": "DILBIT_VS_DUBAI",
+      "description": "Pacific Dilbit vs Dubai",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-26d1-7e9f-a29c-6b226ab0b045"
+    },
+    {
+      "type": "Index",
+      "code": "DXY",
+      "description": "ICE U.S. Dollar Index",
+      "venue": "XXXX",
+      "quoteUnit": "Points",
+      "provider": "ICE Data Indices",
+      "id": "01a25b0f-26d2-7ff6-b4d1-053c3d2fd17a"
+    },
+    {
+      "type": "Synthetic",
+      "code": "EBOBE10_FOB_ARA_BRENT_CRACK",
+      "description": "E10 Eurobob FOB Rotterdam Barges vs Brent",
+      "venue": "IFEU",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-26d3-793d-858b-2c920a1ced94"
+    },
+    {
+      "type": "Synthetic",
+      "code": "EBOBNONOXY_FOB_ARA_BRENT_CRACK",
+      "description": "Eurobob Non-Oxy FOB Rotterdam Barges vs Brent",
+      "venue": "IFEU",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-26d4-7ab3-b20d-5d06a260562e"
+    },
+    {
+      "type": "Synthetic",
+      "code": "EBOBNONOXY_FOB_ARA_VS_EBOBOXY_FOB_ARA",
+      "description": "Eurobob Non-Oxy FOB Rotterdam Barges vs Eurobob Oxy FOB Rotterdam Barges",
+      "venue": "IFEU",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-26d5-72c8-ad80-64620f79029e"
+    },
+    {
+      "type": "Synthetic",
+      "code": "EBOBNONOXY_FOB_ARA_VS_NAPHTHA_CIF_NWE",
+      "description": "Eurobob Non-Oxy FOB Rotterdam Barges vs Naphtha CIF NWE Cargoes",
+      "venue": "IFEU",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-26d6-75b9-887d-a3fddc9b2e7e"
+    },
+    {
+      "type": "Synthetic",
+      "code": "EBOBOXY_FOB_ARA_BRENT_CRACK",
+      "description": "Eurobob Oxy FOB Rotterdam Barges vs Brent",
+      "venue": "IFEU",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-26d7-771f-bd61-576babc0294e"
+    },
+    {
+      "type": "Synthetic",
+      "code": "EBOBOXY_FOB_ARA_VS_NAPHTHA_CIF_NWE",
+      "description": "Eurobob OXY FOB Rotterdam Barges VS Naphtha CIF NWE Cargoes",
+      "venue": "IFEU",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-26d8-7827-afa0-2c1d64f83b93"
+    },
+    {
+      "type": "Synthetic",
+      "code": "EBOBOXY_FOB_NWE_BRENT_CRACK",
+      "description": "Eurobob Oxy Gasoline NWE FOB Barges vs Brent",
+      "venue": "IFEU",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-26d9-7e11-830f-63d9310378d5"
+    },
+    {
+      "type": "Synthetic",
+      "code": "EBOBOXY_FOB_NWE_VS_NAPHTHA_CIF_NWE",
+      "description": "Eurobob Oxy Gasoline NWE FOB Barges vs Naphtha CIF NWE Cargoes",
+      "venue": "IFEU",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-26da-75a8-8803-f2551b280d2e"
+    },
+    {
+      "type": "Index",
+      "code": "ENWEX_DENMARK_OFFSHORE",
+      "description": "ENWEX Denmark Offshore Wind Index",
+      "venue": "XXXX",
+      "quoteUnit": "Points",
+      "provider": "ENWEX",
+      "id": "01a25b0f-26db-7930-bdd5-bbfb8e9ffa8a"
+    },
+    {
+      "type": "Index",
+      "code": "ENWEX_DENMARK_ONSHORE",
+      "description": "ENWEX Denmark Onshore Wind Index",
+      "venue": "XXXX",
+      "quoteUnit": "Points",
+      "provider": "ENWEX",
+      "id": "01a25b0f-26dc-7654-92fd-f6faa021d3c7"
+    },
+    {
+      "type": "Index",
+      "code": "ENWEX_DENMARK_TOTAL",
+      "description": "ENWEX Denmark Total Wind Index",
+      "venue": "XXXX",
+      "quoteUnit": "Points",
+      "provider": "ENWEX",
+      "id": "01a25b0f-26dd-75ab-b09b-1f819218868e"
+    },
+    {
+      "type": "Index",
+      "code": "ENWEX_FRANCE_ONSHORE",
+      "description": "ENWEX France Onshore Wind Index",
+      "venue": "XXXX",
+      "quoteUnit": "Points",
+      "provider": "ENWEX",
+      "id": "01a25b0f-26de-76eb-a4d0-15d9d4a65cf7"
+    },
+    {
+      "type": "Index",
+      "code": "ENWEX_GERMANY_OFFSHORE",
+      "description": "ENWEX Germany Offshore Wind Index",
+      "venue": "XXXX",
+      "quoteUnit": "Points",
+      "provider": "ENWEX",
+      "id": "01a25b0f-26df-79a5-8262-622da2b602e9"
+    },
+    {
+      "type": "Index",
+      "code": "ENWEX_GERMANY_ONSHORE",
+      "description": "ENWEX Germany Onshore Wind Index",
+      "venue": "XXXX",
+      "quoteUnit": "Points",
+      "provider": "ENWEX",
+      "id": "01a25b0f-26e0-7514-ac11-d70717d4fa7d"
+    },
+    {
+      "type": "Index",
+      "code": "ENWEX_GERMANY_TOTAL",
+      "description": "ENWEX Germany Total Wind Index",
+      "venue": "XXXX",
+      "quoteUnit": "Points",
+      "provider": "ENWEX",
+      "id": "01a25b0f-26e1-7cd5-a772-c342cf5358fa"
+    },
+    {
+      "type": "Index",
+      "code": "ENWEX_ITALY_ONSHORE",
+      "description": "ENWEX Italy Onshore Wind Index",
+      "venue": "XXXX",
+      "quoteUnit": "Points",
+      "provider": "ENWEX",
+      "id": "01a25b0f-26e2-7379-b5e6-9f2a49bdbaed"
+    },
+    {
+      "type": "Index",
+      "code": "ENWEX_NETHERLANDS_OFFSHORE",
+      "description": "ENWEX Netherlands Offshore Wind Index",
+      "venue": "XXXX",
+      "quoteUnit": "Points",
+      "provider": "ENWEX",
+      "id": "01a25b0f-26e3-7f4a-9661-2fec99aa0b5c"
+    },
+    {
+      "type": "Index",
+      "code": "ENWEX_NETHERLANDS_ONSHORE",
+      "description": "ENWEX Netherlands Onshore Wind Index",
+      "venue": "XXXX",
+      "quoteUnit": "Points",
+      "provider": "ENWEX",
+      "id": "01a25b0f-26e4-7143-a1ab-c318559394d7"
+    },
+    {
+      "type": "Index",
+      "code": "ENWEX_NETHERLANDS_TOTAL",
+      "description": "ENWEX Netherlands Total Wind Index",
+      "venue": "XXXX",
+      "quoteUnit": "Points",
+      "provider": "ENWEX",
+      "id": "01a25b0f-26e5-7c3c-bcdd-8a2c81b91d3f"
+    },
+    {
+      "type": "Index",
+      "code": "ENWEX_SPAIN_ONSHORE",
+      "description": "ENWEX Spain Onshore Wind Index",
+      "venue": "XXXX",
+      "quoteUnit": "Points",
+      "provider": "ENWEX",
+      "id": "01a25b0f-26e6-77c5-8022-e5de5b1f0bf3"
+    },
+    {
+      "type": "Index",
+      "code": "ENWEX_UNITED_KINGDOM_OFFSHORE",
+      "description": "ENWEX United Kingdom Offshore Wind Index",
+      "venue": "XXXX",
+      "quoteUnit": "Points",
+      "provider": "ENWEX",
+      "id": "01a25b0f-26e7-7d2d-b59d-52ee36c44353"
+    },
+    {
+      "type": "Index",
+      "code": "ENWEX_UNITED_KINGDOM_ONSHORE",
+      "description": "ENWEX United Kingdom Onshore Wind Index",
+      "venue": "XXXX",
+      "quoteUnit": "Points",
+      "provider": "ENWEX",
+      "id": "01a25b0f-26e8-7a7b-b345-ff45e840128c"
+    },
+    {
+      "type": "Index",
+      "code": "ENWEX_UNITED_KINGDOM_TOTAL",
+      "description": "ENWEX United Kingdom Total Wind Index",
+      "venue": "XXXX",
+      "quoteUnit": "Points",
+      "provider": "ENWEX",
+      "id": "01a25b0f-26e9-7538-a5dd-9a621d4aa59b"
+    },
+    {
+      "type": "Index",
+      "code": "ERCOT_DAILY_LOAD",
+      "description": "ERCOT Daily Load",
+      "venue": "XXXX",
+      "quoteUnit": "Points",
+      "provider": "ERCOT",
+      "id": "01a25b0f-26ea-7af1-b584-b8f8fd2372eb"
+    },
+    {
+      "type": "ReferenceRate",
+      "code": "EURIBOR3M",
+      "description": "3-Month EURIBOR",
+      "venue": "XXXX",
+      "quoteUnit": "PercentPerAnnum",
+      "provider": "EMMI",
+      "id": "01a25b0f-26eb-7625-881c-553ee9e25849"
+    },
+    {
+      "type": "Synthetic",
+      "code": "EUR_SWAPNOTE_10Y",
+      "description": "10-Year EUR Swapnote Notional Bond",
+      "venue": "IFEU",
+      "quoteUnit": "PercentOfFace",
+      "provider": "ICE",
+      "id": "01a25b0f-26ec-7349-9cb7-83d8ef73bea7"
+    },
+    {
+      "type": "Synthetic",
+      "code": "EUR_SWAPNOTE_2Y",
+      "description": "2-Year EUR Swapnote Notional Bond",
+      "venue": "IFEU",
+      "quoteUnit": "PercentOfFace",
+      "provider": "ICE",
+      "id": "01a25b0f-26ed-7e83-b0e9-83e5084c800f"
+    },
+    {
+      "type": "Synthetic",
+      "code": "EUR_SWAPNOTE_30Y",
+      "description": "30-Year EUR Swapnote Notional Bond",
+      "venue": "IFEU",
+      "quoteUnit": "PercentOfFace",
+      "provider": "ICE",
+      "id": "01a25b0f-26ee-7f18-a1c0-f7bf423d4f14"
+    },
+    {
+      "type": "Synthetic",
+      "code": "EUR_SWAPNOTE_5Y",
+      "description": "5-Year EUR Swapnote Notional Bond",
+      "venue": "IFEU",
+      "quoteUnit": "PercentOfFace",
+      "provider": "ICE",
+      "id": "01a25b0f-26ef-7841-bb24-d94f909597b5"
+    },
+    {
+      "type": "Index",
+      "code": "EU_BOND_LONG",
+      "description": "Long EU Bond Index",
+      "venue": "XXXX",
+      "quoteUnit": "Points",
+      "provider": "ICE Data Indices",
+      "id": "01a25b0f-26f0-7a6f-a94a-3b6ab8ea197c"
+    },
+    {
+      "type": "Synthetic",
+      "code": "FAME0ADV_FOB_ARA_VS_GASOIL",
+      "description": "Biodiesel Advanced FAME Zero FOB ARA Range (RED Compliant) vs Low Sulphur Gasoil",
+      "venue": "IFEU",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-26f1-76ea-9525-f45b6053a88b"
+    },
+    {
+      "type": "Synthetic",
+      "code": "FAME0_FOB_ARA_VS_GASOIL",
+      "description": "Biodiesel FAME Zero FOB ARA Range (RED Compliant) vs Low Sulphur Gasoil",
+      "venue": "IFEU",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-26f2-7b9f-8fb3-94889b759e60"
+    },
+    {
+      "type": "Synthetic",
+      "code": "FAMEM10_FOB_ARA_VS_GASOIL",
+      "description": "Biodiesel FAME -10 FOB ARA Range (RED Compliant) vs Low Sulphur Gasoil",
+      "venue": "IFEU",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-26f3-75b4-85e0-adb17fb7bd23"
+    },
+    {
+      "type": "Synthetic",
+      "code": "FO180_FOB_AG_BRENT_CRACK",
+      "description": "Middle East Fuel Oil 180 CST FOB Arab Gulf vs Brent",
+      "venue": "IFEU",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-26f4-7bdb-800f-2dfe3f6e2da7"
+    },
+    {
+      "type": "Synthetic",
+      "code": "FO180_FOB_AG_VS_FO180_SG",
+      "description": "Middle East Fuel Oil 180 CST FOB Arab Gulf vs Fuel Oil 180 CST Singapore",
+      "venue": "IFEU",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-26f5-7d0e-b74a-8bb665b15f66"
+    },
+    {
+      "type": "Synthetic",
+      "code": "FO180_SG_BRENT_CRACK",
+      "description": "Fuel Oil 180 CST Singapore vs Brent",
+      "venue": "IFEU",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-26f6-7a94-a786-4461729c8844"
+    },
+    {
+      "type": "Synthetic",
+      "code": "FO180_SG_DUBAI_CRACK",
+      "description": "Fuel Oil 180 CST Singapore vs Dubai",
+      "venue": "IFEU",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-26f7-736b-a15e-c986b187e224"
+    },
+    {
+      "type": "Synthetic",
+      "code": "FO180_SG_VS_FO35_FOB_ARA",
+      "description": "Fuel Oil 180 CST Singapore vs 3.5% FOB Rotterdam Barges",
+      "venue": "IFEU",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-26f8-7cee-9e81-09868d4b74a1"
+    },
+    {
+      "type": "Synthetic",
+      "code": "FO180_SG_VS_FO380_SG",
+      "description": "Fuel Oil 180 CST Singapore vs 380 CST Singapore",
+      "venue": "IFEU",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-26f9-748c-abeb-f7833e78eaa9"
+    },
+    {
+      "type": "Synthetic",
+      "code": "FO1_CIF_MED_VS_FO1_FOB_NWE",
+      "description": "Fuel Oil 1% CIF Med Cargoes vs 1% FOB NWE Cargoes",
+      "venue": "IFEU",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-26fa-710d-b2ca-a1141e2506b0"
+    },
+    {
+      "type": "Synthetic",
+      "code": "FO1_CIF_NWE_VS_FO1_FOB_NWE",
+      "description": "Fuel Oil 1% CIF NWE Cargoes vs 1% FOB NWE Cargoes",
+      "venue": "IFEU",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-26fb-71e6-8f44-dc0a02d775f7"
+    },
+    {
+      "type": "Synthetic",
+      "code": "FO1_FOB_ARA_VS_FO1_FOB_NWE",
+      "description": "Fuel Oil 1% FOB Rotterdam Barges vs 1% FOB NWE Cargoes",
+      "venue": "IFEU",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-26fc-7bdc-8922-a6782ed7dae7"
+    },
+    {
+      "type": "Synthetic",
+      "code": "FO1_FOB_MED_VS_FO1_FOB_NWE",
+      "description": "Fuel Oil 1% FOB Med Cargoes vs 1% FOB NWE Cargoes",
+      "venue": "IFEU",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-26fd-7b5b-965a-c87a906ea974"
+    },
+    {
+      "type": "Synthetic",
+      "code": "FO1_FOB_NWE_BRENT_CRACK",
+      "description": "Fuel Oil 1% FOB NWE Cargoes vs Brent",
+      "venue": "IFEU",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-26fe-7ae4-968f-6f6f037a54f3"
+    },
+    {
+      "type": "Synthetic",
+      "code": "FO1_FOB_NWE_VS_FO35_FOB_ARA",
+      "description": "Fuel Oil 1% FOB NWE Cargoes vs Fuel Oil 3.5% FOB Rotterdam Barges",
+      "venue": "IFEU",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-26ff-7b08-a378-46f98fe6312b"
+    },
+    {
+      "type": "Synthetic",
+      "code": "FO1_NY_BRENT_CRACK",
+      "description": "New York 1% Fuel Oil vs Brent",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-2700-72fb-b604-4966d7bc1c0e"
+    },
+    {
+      "type": "Synthetic",
+      "code": "FO1_NY_VS_FO1_FOB_NWE",
+      "description": "New York 1% Fuel Oil vs 1% FOB NWE Cargoes Fuel Oil",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-2701-7bfa-babe-e1676c9ddd60"
+    },
+    {
+      "type": "Synthetic",
+      "code": "FO1_NY_VS_HSFO_USGC",
+      "description": "New York 1% Fuel Oil vs USGC HSFO",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-2702-78bb-9b23-0265538ed103"
+    },
+    {
+      "type": "Synthetic",
+      "code": "FO1_NY_WTI_CRACK",
+      "description": "New York 1% Fuel Oil vs WTI",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-2703-7fee-b1e6-6605700c5e3a"
+    },
+    {
+      "type": "Synthetic",
+      "code": "FO35_CIF_MED_VS_FO35_FOB_MED",
+      "description": "Fuel Oil 3.5% CIF Med Cargoes vs 3.5% FOB Med Cargoes",
+      "venue": "IFEU",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-2704-7058-aadc-7864a60e51bd"
+    },
+    {
+      "type": "Synthetic",
+      "code": "FO35_FOB_ARA_BRENT_CRACK",
+      "description": "Fuel Oil 3.5% FOB Rotterdam Barges vs Brent",
+      "venue": "IFEU",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-2705-7610-9203-fa9d89fb0137"
+    },
+    {
+      "type": "Synthetic",
+      "code": "FO35_FOB_MED_BRENT_CRACK",
+      "description": "Fuel Oil 3.5% FOB Med Cargoes vs Brent",
+      "venue": "IFEU",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-2706-71ab-aea7-180b4ad72de6"
+    },
+    {
+      "type": "Synthetic",
+      "code": "FO35_FOB_MED_VS_FO35_FOB_ARA",
+      "description": "Fuel Oil 3.5% FOB Med Cargoes vs Fuel Oil 3.5% FOB Rotterdam Barges",
+      "venue": "IFEU",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-2707-7ee1-98d2-684cd199ee92"
+    },
+    {
+      "type": "Synthetic",
+      "code": "FO380_FOB_AG_BRENT_CRACK",
+      "description": "Middle East Fuel Oil 380 CST FOB Arab Gulf vs Brent",
+      "venue": "IFEU",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-2708-7d24-9c1c-e9ac1700d6a6"
+    },
+    {
+      "type": "Synthetic",
+      "code": "FO380_FOB_AG_VS_FO380_SG",
+      "description": "Middle East Fuel Oil 380 CST FOB Arab Gulf vs Fuel Oil 380 CST Singapore",
+      "venue": "IFEU",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-2709-7a2d-bc10-4e444f925273"
+    },
+    {
+      "type": "Synthetic",
+      "code": "FO380_SG_BRENT_CRACK",
+      "description": "Fuel Oil 380 CST Singapore vs Brent",
+      "venue": "IFEU",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-270a-755e-b208-ccbabbbb2e45"
+    },
+    {
+      "type": "Synthetic",
+      "code": "FO380_SG_DUBAI_CRACK",
+      "description": "Fuel Oil 380 CST Singapore vs Dubai",
+      "venue": "IFEU",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-270b-7990-bf96-fcd9d0dcff53"
+    },
+    {
+      "type": "Synthetic",
+      "code": "FO380_SG_VS_FO35_FOB_ARA",
+      "description": "Fuel Oil 380 CST Singapore vs 3.5% FOB Rotterdam Barges",
+      "venue": "IFEU",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-270c-7dd9-9b84-079f828c0118"
+    },
+    {
+      "type": "Synthetic",
+      "code": "FO380_SG_VS_HSFO_USGC",
+      "description": "Fuel Oil 380 CST Singapore vs USGC HSFO",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-270d-7f8b-8e35-8ee127396649"
+    },
+    {
+      "type": "Index",
+      "code": "FTSE_100_DIVIDEND_STND",
+      "description": "FTSE 100 Dividend - Stnd Index",
+      "venue": "XXXX",
+      "quoteUnit": "Points",
+      "provider": "FTSE Russell",
+      "id": "01a25b0f-270e-730b-b098-f959aec7bde8"
+    },
+    {
+      "type": "Index",
+      "code": "FTSE_100_ESG_RISK_ADJUSTED",
+      "description": "FTSE 100 ESG Risk Adjusted Index",
+      "venue": "XXXX",
+      "quoteUnit": "Points",
+      "provider": "FTSE Russell",
+      "id": "01a25b0f-270f-70a6-8c09-760c919dd740"
+    },
+    {
+      "type": "Index",
+      "code": "FTSE_100_TR",
+      "description": "FTSE 100 Total Return Index",
+      "venue": "XXXX",
+      "quoteUnit": "Points",
+      "provider": "FTSE Russell",
+      "id": "01a25b0f-2710-74dd-880d-e94d15150057"
+    },
+    {
+      "type": "Index",
+      "code": "FTSE_ALL_SHARE_ESG_RISK_ADJUSTED",
+      "description": "FTSE All-Share ESG Risk Adjusted Index",
+      "venue": "XXXX",
+      "quoteUnit": "Points",
+      "provider": "FTSE Russell",
+      "id": "01a25b0f-2711-7b10-b305-72f25635e7e0"
+    },
+    {
+      "type": "Index",
+      "code": "FTSE_SOUTH_KOREA_RIC_CAPPED_NET_TAX_USD",
+      "description": "FTSE South Korea RIC Capped Net Tax (USD) Index",
+      "venue": "XXXX",
+      "quoteUnit": "Points",
+      "provider": "FTSE Russell",
+      "id": "01a25b0f-2712-7e3b-b4e5-76ac5a13c9a1"
+    },
+    {
+      "type": "Synthetic",
+      "code": "GASOIL01_CIF_MED_VS_GASOIL01_FOB_MED",
+      "description": "Gasoil 0.1% CIF Med Cargoes vs Gasoil 0.1% FOB Med Cargoes",
+      "venue": "IFEU",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-2713-73ca-9d84-31c64fbdc2f1"
+    },
+    {
+      "type": "Synthetic",
+      "code": "GASOIL01_CIF_MED_VS_GASOIL",
+      "description": "Gasoil 0.1% CIF Med Cargoes vs Low Sulphur Gasoil",
+      "venue": "IFEU",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-2714-75ff-b93d-a560afbfcdaa"
+    },
+    {
+      "type": "Synthetic",
+      "code": "GASOIL01_CIF_NWE_VS_GASOIL",
+      "description": "Gasoil 0.1% CIF NWE Cargoes vs Low Sulphur Gasoil",
+      "venue": "IFEU",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-2715-77d8-9b6b-a03d2c556345"
+    },
+    {
+      "type": "Synthetic",
+      "code": "GASOIL01_FOB_ARA_BRENT_CRACK",
+      "description": "Gasoil 0.1% FOB ARA Barges VS Brent",
+      "venue": "IFEU",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-2716-74b3-9984-0587f6e0dc72"
+    },
+    {
+      "type": "Synthetic",
+      "code": "GASOIL01_FOB_ARA_VS_GASOIL",
+      "description": "Gasoil 0.1% FOB ARA Barges vs Low Sulphur Gasoil",
+      "venue": "IFEU",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-2717-737f-ac8c-99e0b1c2ac38"
+    },
+    {
+      "type": "Synthetic",
+      "code": "GASOIL01_FOB_ARA_VS_VLSFO_FOB_ARA",
+      "description": "Gasoil 0.1% FOB ARA Barges vs Marine Fuel 0.5% FOB Rotterdam Barges",
+      "venue": "IFEU",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-2718-7274-8fb7-147724f76076"
+    },
+    {
+      "type": "Synthetic",
+      "code": "GASOIL10_FOB_AG_VS_GASOIL10_SG",
+      "description": "Middle East Gasoil FOB Arab Gulf vs Singapore Gasoil",
+      "venue": "IFEU",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-2719-7906-b8b5-c431520cd099"
+    },
+    {
+      "type": "Synthetic",
+      "code": "GASOIL10_SG_BRENT_CRACK",
+      "description": "Singapore Gasoil vs Brent",
+      "venue": "IFEU",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-271a-7e93-bae2-3778e957dd0c"
+    },
+    {
+      "type": "Synthetic",
+      "code": "GASOIL10_SG_DUBAI_CRACK",
+      "description": "Singapore Gasoil vs Dubai",
+      "venue": "IFEU",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-271b-7b40-9510-b59212845752"
+    },
+    {
+      "type": "Synthetic",
+      "code": "GASOIL10_SG_VS_GASOIL500_SG",
+      "description": "Singapore Gasoil vs Singapore 0.05% Gasoil",
+      "venue": "IFEU",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-271c-7007-b603-c9c8135c94c4"
+    },
+    {
+      "type": "Synthetic",
+      "code": "GASOIL10_SG_VS_GASOIL",
+      "description": "Singapore Gasoil vs Low Sulphur Gasoil",
+      "venue": "IFEU",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-271d-7585-b635-12ae9b33bc67"
+    },
+    {
+      "type": "Synthetic",
+      "code": "GASOIL500_SG_DUBAI_CRACK",
+      "description": "Singapore Gasoil 0.05% vs Dubai",
+      "venue": "IFEU",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-271e-79bb-b0ce-10fe3131ccf3"
+    },
+    {
+      "type": "Synthetic",
+      "code": "GASOIL500_SG_VS_GASOIL",
+      "description": "Singapore Gasoil 0.05% vs Low Sulphur Gasoil",
+      "venue": "IFEU",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-271f-79ab-975e-0373502d7bdc"
+    },
+    {
+      "type": "Synthetic",
+      "code": "GASOIL50_FOB_ARA_VS_GASOIL",
+      "description": "Gasoil 50ppm FOB Rotterdam Barges vs Low Sulphur Gasoil",
+      "venue": "IFEU",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-2720-7460-80cd-2ac377fa2347"
+    },
+    {
+      "type": "Synthetic",
+      "code": "GASOIL_BRENT_CRACK",
+      "description": "Low Sulphur Gasoil vs Brent",
+      "venue": "IFEU",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-2721-7890-9db5-5eda3bfdd3d1"
+    },
+    {
+      "type": "Synthetic",
+      "code": "GASOIL_VS_VLSFO_FOB_ARA",
+      "description": "Low Sulphur Gasoil vs Marine Fuel 0.5% FOB Rotterdam Barges",
+      "venue": "IFEU",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-2722-7a98-984f-7a9ab9e0896d"
+    },
+    {
+      "type": "Synthetic",
+      "code": "GBP_SWAPNOTE_10Y",
+      "description": "10-Year GBP Swapnote Notional Bond",
+      "venue": "IFEU",
+      "quoteUnit": "PercentOfFace",
+      "provider": "ICE",
+      "id": "01a25b0f-2723-7f51-bdb4-668cc226af17"
+    },
+    {
+      "type": "Synthetic",
+      "code": "GBP_SWAPNOTE_2Y",
+      "description": "2-Year GBP Swapnote Notional Bond",
+      "venue": "IFEU",
+      "quoteUnit": "PercentOfFace",
+      "provider": "ICE",
+      "id": "01a25b0f-2724-7f75-80c0-d7e3d77de076"
+    },
+    {
+      "type": "Synthetic",
+      "code": "GBP_SWAPNOTE_30Y",
+      "description": "30-Year GBP Swapnote Notional Bond",
+      "venue": "IFEU",
+      "quoteUnit": "PercentOfFace",
+      "provider": "ICE",
+      "id": "01a25b0f-2725-7eeb-a694-dd36bb30c646"
+    },
+    {
+      "type": "Synthetic",
+      "code": "GBP_SWAPNOTE_5Y",
+      "description": "5-Year GBP Swapnote Notional Bond",
+      "venue": "IFEU",
+      "quoteUnit": "PercentOfFace",
+      "provider": "ICE",
+      "id": "01a25b0f-2726-74c6-bf0f-2a82d88d4a8b"
+    },
+    {
+      "type": "Basket",
+      "code": "GILT_LONG_DB",
+      "description": "Long Gilt Futures Deliverable Basket",
+      "venue": "IFEU",
+      "quoteUnit": "PercentOfFace",
+      "provider": "ICE",
+      "id": "01a25b0f-2727-7cfb-953f-e687e9f63b64"
+    },
+    {
+      "type": "Basket",
+      "code": "GILT_MEDIUM_DB",
+      "description": "Medium Gilt Futures Deliverable Basket",
+      "venue": "IFEU",
+      "quoteUnit": "PercentOfFace",
+      "provider": "ICE",
+      "id": "01a25b0f-2728-7202-b9d9-ea7ab5708dec"
+    },
+    {
+      "type": "Basket",
+      "code": "GILT_SHORT_DB",
+      "description": "Short Gilt Futures Deliverable Basket",
+      "venue": "IFEU",
+      "quoteUnit": "PercentOfFace",
+      "provider": "ICE",
+      "id": "01a25b0f-2729-77cc-910e-e43ed392e289"
+    },
+    {
+      "type": "Basket",
+      "code": "GILT_ULTRA_LONG_DB",
+      "description": "Ultra Long Gilt Futures Deliverable Basket",
+      "venue": "IFEU",
+      "quoteUnit": "PercentOfFace",
+      "provider": "ICE",
+      "id": "01a25b0f-272a-7966-a380-7f58a078efd7"
+    },
+    {
+      "type": "Synthetic",
+      "code": "GRP3SUBOCTANE_VS_RBOB",
+      "description": "Group 3 Sub-Octane Gasoline vs RBOB Gasoline",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-272b-72c4-b129-3807787dafb8"
+    },
+    {
+      "type": "Synthetic",
+      "code": "GRP3VGRADE_VS_RBOB",
+      "description": "Group 3 V-Grade Sub-Octane Gasoline vs RBOB Gasoline",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-272c-703b-b107-c62c979d84a1"
+    },
+    {
+      "type": "Synthetic",
+      "code": "HITANHOU_DIFF",
+      "description": "Canadian High TAN (Houston) Crude Oil",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-272d-7f36-887d-28253a1d037f"
+    },
+    {
+      "type": "Synthetic",
+      "code": "HLS_VS_WTI",
+      "description": "HLS vs WTI",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-272e-7d01-b0d4-1b7a8f6a3967"
+    },
+    {
+      "type": "Synthetic",
+      "code": "HSFO_USAC_VS_HSFO_USGC",
+      "description": "USAC HSFO vs USGC HSFO",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-272f-7834-92be-a6e30620f9a2"
+    },
+    {
+      "type": "Synthetic",
+      "code": "HSFO_USGC_BRENT_CRACK",
+      "description": "USGC HSFO vs Brent",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-2730-7bcb-9700-06e77740ce5c"
+    },
+    {
+      "type": "Synthetic",
+      "code": "HSFO_USGC_VS_FO35_FOB_ARA",
+      "description": "USGC HSFO vs Fuel Oil 3.5% FOB Rotterdam Barges",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-2731-7044-bf8e-dedea7a74d0d"
+    },
+    {
+      "type": "Synthetic",
+      "code": "HSFO_USGC_WTI_CRACK",
+      "description": "USGC HSFO vs WTI",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-2732-7176-90e2-8c84490149c1"
+    },
+    {
+      "type": "Synthetic",
+      "code": "HVO4_FOB_ARA_VS_GASOIL",
+      "description": "HVO FOB ARA Range (Class IV) vs Low Sulphur Gasoil",
+      "venue": "IFEU",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-2733-7c2d-a7e7-92b3fbd52d47"
+    },
+    {
+      "type": "Synthetic",
+      "code": "HVO_FOB_ARA_VS_GASOIL",
+      "description": "HVO FOB ARA Range (Class II) vs Low Sulphur Gasoil",
+      "venue": "IFEU",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-2734-755f-8beb-962b939727f0"
+    },
+    {
+      "type": "Index",
+      "code": "ICE_C5_1A",
+      "description": "ICE C5 1A Index",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-2735-730e-bdf4-88499a0ed224"
+    },
+    {
+      "type": "Index",
+      "code": "ICE_C5_ENB_1A",
+      "description": "ICE C5 ENB 1a Index",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-2736-7aae-b447-bab7f490acf9"
+    },
+    {
+      "type": "Index",
+      "code": "ICE_C5_PEA_1A",
+      "description": "ICE C5 PEA 1a Index",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-2737-7962-84da-6be5d0d61490"
+    },
+    {
+      "type": "Index",
+      "code": "ICE_CLK_1A",
+      "description": "ICE CLK 1a Index",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-2738-7453-ad12-d6efa0e17d01"
+    },
+    {
+      "type": "Index",
+      "code": "ICE_CLK_EDM_1A",
+      "description": "ICE CLK EDM 1a Index",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-2739-7a97-948e-b043d602ed64"
+    },
+    {
+      "type": "Index",
+      "code": "ICE_GLOBAL_CARBON",
+      "description": "ICE Global Carbon Index",
+      "venue": "XXXX",
+      "quoteUnit": "Points",
+      "provider": "ICE Data Indices",
+      "id": "01a25b0f-273a-7ff4-b937-d55ce7e862eb"
+    },
+    {
+      "type": "Index",
+      "code": "ICE_HITAN_EDM_1A",
+      "description": "ICE HITAN EDM 1a Index",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-273b-74f5-85a1-2fc248404f8e"
+    },
+    {
+      "type": "Index",
+      "code": "ICE_MORTGAGE_CONF30",
+      "description": "ICE U.S. Conforming 30-year Fixed Mortgage Rate Lock Weighted APR Index",
+      "venue": "XXXX",
+      "quoteUnit": "PercentPerAnnum",
+      "provider": "ICE Data Indices",
+      "id": "01a25b0f-273c-782b-91be-eda036793d23"
+    },
+    {
+      "type": "Index",
+      "code": "ICE_MORTGAGE_JUMBO30",
+      "description": "ICE U.S. Jumbo 30-year Fixed Mortgage Rate Lock Weighted APR Index",
+      "venue": "XXXX",
+      "quoteUnit": "PercentPerAnnum",
+      "provider": "ICE Data Indices",
+      "id": "01a25b0f-273d-7383-a286-c7f59416df48"
+    },
+    {
+      "type": "Index",
+      "code": "ICE_MUNI_AAA_10Y",
+      "description": "ICE Municipal AAA 10-Year Yield",
+      "venue": "XXXX",
+      "quoteUnit": "PercentPerAnnum",
+      "provider": "ICE Data Indices",
+      "id": "01a25b0f-273e-7706-ba33-5805dc7bc281"
+    },
+    {
+      "type": "Index",
+      "code": "ICE_SW_1A",
+      "description": "ICE SW 1a Index",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-273f-7dd5-92a8-ed2dd3993b39"
+    },
+    {
+      "type": "Index",
+      "code": "ICE_SYN_1A",
+      "description": "ICE SYN 1A Index",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-2740-7fdc-bfa3-39d26e16d40b"
+    },
+    {
+      "type": "Index",
+      "code": "ICE_UHC_1A",
+      "description": "ICE UHC 1A Index",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-2741-7965-b2e4-5015905c2089"
+    },
+    {
+      "type": "Index",
+      "code": "ICE_WCS_1A",
+      "description": "ICE WCS 1A Index",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-2742-764d-aa16-00ecacaec3c2"
+    },
+    {
+      "type": "Index",
+      "code": "ICE_WCS_1B",
+      "description": "ICE WCS 1B Index",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-2743-706f-a8ce-8b5bff9d0bbf"
+    },
+    {
+      "type": "Synthetic",
+      "code": "JET_CIF_NWE_BRENT_CRACK",
+      "description": "Jet CIF NWE Cargoes vs Brent",
+      "venue": "IFEU",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-2744-7cee-b033-e7680f6a1a6b"
+    },
+    {
+      "type": "Synthetic",
+      "code": "JET_CIF_NWE_VS_GASOIL",
+      "description": "Jet CIF NWE Cargoes vs Low Sulphur Gasoil",
+      "venue": "IFEU",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-2745-7a59-9932-d9a7d3c2650b"
+    },
+    {
+      "type": "Synthetic",
+      "code": "JET_FOB_ARA_VS_GASOIL",
+      "description": "Jet FOB Rotterdam Barges vs Low Sulphur Gasoil",
+      "venue": "IFEU",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-2746-7427-860f-def58c0a2071"
+    },
+    {
+      "type": "Synthetic",
+      "code": "JET_FOB_ARA_VS_JET_CIF_NWE",
+      "description": "Jet FOB Rotterdam Barges vs Jet CIF NWE Cargoes",
+      "venue": "IFEU",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-2747-7e72-b744-b985cfe1c22d"
+    },
+    {
+      "type": "Synthetic",
+      "code": "JET_FOB_MED_VS_JET_CIF_NWE",
+      "description": "Jet FOB Med Cargoes vs Jet CIF NWE Cargoes",
+      "venue": "IFEU",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-2748-7a00-9253-09adab8b9e60"
+    },
+    {
+      "type": "Synthetic",
+      "code": "JET_LA_VS_ULSD",
+      "description": "LA Jet Fuel vs Heating Oil",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-2749-75a5-9282-48eaec1d9df6"
+    },
+    {
+      "type": "Synthetic",
+      "code": "JET_SG_DUBAI_CRACK",
+      "description": "Singapore Jet Kerosene Cargoes vs Dubai",
+      "venue": "IFEU",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-274a-7f30-aef4-b9c95e32599b"
+    },
+    {
+      "type": "Synthetic",
+      "code": "JET_SG_VS_GASOIL10_SG",
+      "description": "Singapore Jet Kerosene Cargoes vs Singapore Gasoil",
+      "venue": "IFEU",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-274b-7a61-bcae-6e59ea545934"
+    },
+    {
+      "type": "Synthetic",
+      "code": "JET_SG_VS_GASOIL500_SG",
+      "description": "Singapore Jet Kerosene Cargoes vs Singapore Gasoil 0.05%",
+      "venue": "IFEU",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-274c-78ed-a265-5693e52c263d"
+    },
+    {
+      "type": "Synthetic",
+      "code": "JET_SG_VS_GASOIL",
+      "description": "Singapore Jet Kerosene vs Low Sulphur Gasoil",
+      "venue": "IFEU",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-274d-7f05-8730-9a861d05820f"
+    },
+    {
+      "type": "Synthetic",
+      "code": "JET_USGC_BRENT_CRACK",
+      "description": "Gulf Coast Jet Fuel vs Brent",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-274e-7f5a-972d-001887be7a3d"
+    },
+    {
+      "type": "Synthetic",
+      "code": "JET_USGC_VS_ULSD",
+      "description": "Gulf Coast Jet Fuel vs Heating Oil",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-274f-77ad-9208-207f6baacf4e"
+    },
+    {
+      "type": "Synthetic",
+      "code": "JSVERDRUP_VS_DATEDBRENT",
+      "description": "Johan Sverdrup vs Dated Brent",
+      "venue": "IFEU",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-2750-77bb-8935-0977b3bc537c"
+    },
+    {
+      "type": "Synthetic",
+      "code": "LIZA_VS_DATEDBRENT",
+      "description": "Liza Crude Oil vs Dated Brent",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-2751-7614-98d9-f4e556101211"
+    },
+    {
+      "type": "Synthetic",
+      "code": "LLS_VS_BRENT",
+      "description": "LLS vs Brent",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-2752-7a6d-b606-6f033e376489"
+    },
+    {
+      "type": "Synthetic",
+      "code": "LLS_VS_WTI",
+      "description": "LLS vs WTI",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-2753-7613-aa02-58a3864ae987"
+    },
+    {
+      "type": "Synthetic",
+      "code": "MARS_VS_BRENT",
+      "description": "Mars vs Brent",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-2754-71d6-b8a5-9952536ebc77"
+    },
+    {
+      "type": "Synthetic",
+      "code": "MARS_VS_WTI",
+      "description": "Mars vs WTI",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-2755-7bff-8752-4cef302950fe"
+    },
+    {
+      "type": "Synthetic",
+      "code": "MARS_VS_WTIHOU",
+      "description": "Mars vs HOU",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-2756-7ad7-8644-c7e17d83887b"
+    },
+    {
+      "type": "Synthetic",
+      "code": "MF01_FOB_ARA_VS_VLSFO_FOB_ARA",
+      "description": "Marine Fuel 0.1% FOB Rotterdam Barges vs Marine Fuel 0.5% FOB Rotterdam Barges",
+      "venue": "IFEU",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-2757-785f-a213-a35ac9db1bc8"
+    },
+    {
+      "type": "Synthetic",
+      "code": "MOGAS92_SG_BRENT_CRACK",
+      "description": "Singapore Mogas 92 Unleaded vs Brent",
+      "venue": "IFEU",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-2758-7911-8b8d-d8d1694036f4"
+    },
+    {
+      "type": "Synthetic",
+      "code": "MOGAS92_SG_DUBAI_CRACK",
+      "description": "Singapore Mogas 92 Unleaded vs Dubai",
+      "venue": "IFEU",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-2759-717b-9c67-f756778392e6"
+    },
+    {
+      "type": "Synthetic",
+      "code": "MOGAS92_SG_VS_EBOBNONOXY_FOB_ARA",
+      "description": "Singapore Mogas 92 Unleaded vs Eurobob Non-Oxy FOB Rotterdam Barges",
+      "venue": "IFEU",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-275a-7012-a3f0-f64319ce6b5d"
+    },
+    {
+      "type": "Synthetic",
+      "code": "MOGAS92_SG_VS_EBOBOXY_FOB_ARA",
+      "description": "Singapore Mogas 92 Unleaded vs Eurobob Oxy FOB Rotterdam Barges",
+      "venue": "IFEU",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-275b-7a4b-a751-d5a70ce8b19f"
+    },
+    {
+      "type": "Synthetic",
+      "code": "MOGAS92_SG_VS_EBOBOXY_FOB_NWE",
+      "description": "Singapore Mogas 92 Unleaded vs Eurobob Oxy Gasoline NWE FOB Barges",
+      "venue": "IFEU",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-275c-7c62-80d5-3131c4011739"
+    },
+    {
+      "type": "Synthetic",
+      "code": "MOGAS92_SG_VS_NAPHTHA_CF_JP",
+      "description": "Singapore Mogas 92 Unleaded vs Naphtha C+F Japan Cargoes",
+      "venue": "IFEU",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-275d-737c-9143-51a07b209ce3"
+    },
+    {
+      "type": "Synthetic",
+      "code": "MOGAS95_SG_BRENT_CRACK",
+      "description": "Singapore Mogas 95 Unleaded vs Brent",
+      "venue": "IFEU",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-275e-7f64-9f37-3f245af79fc3"
+    },
+    {
+      "type": "Synthetic",
+      "code": "MOGAS95_SG_VS_MOGAS92_SG",
+      "description": "Singapore Mogas 95 Unleaded vs Singapore Mogas 92 Unleaded",
+      "venue": "IFEU",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-275f-7ca7-84d8-92319d874195"
+    },
+    {
+      "type": "Synthetic",
+      "code": "MOGAS97_SG_BRENT_CRACK",
+      "description": "Singapore Mogas 97 Unleaded vs Brent",
+      "venue": "IFEU",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-2760-7df8-a11e-1888c28b88d5"
+    },
+    {
+      "type": "Synthetic",
+      "code": "MOGAS97_SG_VS_MOGAS92_SG",
+      "description": "Singapore Mogas 97 Unleaded vs Singapore Mogas 92 Unleaded",
+      "venue": "IFEU",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-2761-771b-b6e1-14125f827b39"
+    },
+    {
+      "type": "Synthetic",
+      "code": "MOGAS97_SG_VS_MOGAS95_SG",
+      "description": "Singapore Mogas 97 Unleaded vs Singapore Mogas 95 Unleaded",
+      "venue": "IFEU",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-2762-7b03-a7b7-9618af2fe47e"
+    },
+    {
+      "type": "Index",
+      "code": "MSCI_ACWI_APAC_EX_JAPAN_NTR",
+      "description": "MSCI All Country Asia Pacific ex Japan NTR Index",
+      "venue": "XXXX",
+      "quoteUnit": "Points",
+      "provider": "MSCI",
+      "id": "01a25b0f-2763-79a7-8256-03fd928c9f9a"
+    },
+    {
+      "type": "Index",
+      "code": "MSCI_ACWI_ASIA_EX_JAPAN_NTR",
+      "description": "MSCI AC Asia ex Japan NTR Index",
+      "venue": "XXXX",
+      "quoteUnit": "Points",
+      "provider": "MSCI",
+      "id": "01a25b0f-2764-7d06-9636-33211c8947e3"
+    },
+    {
+      "type": "Index",
+      "code": "MSCI_ACWI_EX_AUSTRALIA_NTR",
+      "description": "MSCI ACWI ex Australia NTR Index",
+      "venue": "XXXX",
+      "quoteUnit": "Points",
+      "provider": "MSCI",
+      "id": "01a25b0f-2765-7a67-941b-a89630778131"
+    },
+    {
+      "type": "Index",
+      "code": "MSCI_ACWI_EX_CHINA_EX_HK_NTR",
+      "description": "MSCI ACWI ex China ex HK NTR Index",
+      "venue": "XXXX",
+      "quoteUnit": "Points",
+      "provider": "MSCI",
+      "id": "01a25b0f-2766-7347-a087-da82fefcf7c5"
+    },
+    {
+      "type": "Index",
+      "code": "MSCI_ACWI_EX_US_NTR",
+      "description": "MSCI All Country World Ex-US Net Total Return (NTR) Index",
+      "venue": "XXXX",
+      "quoteUnit": "Points",
+      "provider": "MSCI",
+      "id": "01a25b0f-2767-75c6-af23-dda186253739"
+    },
+    {
+      "type": "Index",
+      "code": "MSCI_ACWI_GTR",
+      "description": "MSCI All Country World Total Return (GTR) Index",
+      "venue": "XXXX",
+      "quoteUnit": "Points",
+      "provider": "MSCI",
+      "id": "01a25b0f-2768-76bb-b338-e912d2f9a5bc"
+    },
+    {
+      "type": "Index",
+      "code": "MSCI_ACWI_LCTC_NTR",
+      "description": "MSCI ACWI Low Carbon Target Core NTR Index",
+      "venue": "XXXX",
+      "quoteUnit": "Points",
+      "provider": "MSCI",
+      "id": "01a25b0f-2769-7e06-ac75-1fa53111c718"
+    },
+    {
+      "type": "Index",
+      "code": "MSCI_ACWI_NTR",
+      "description": "MSCI ACWI NTR Index",
+      "venue": "XXXX",
+      "quoteUnit": "Points",
+      "provider": "MSCI",
+      "id": "01a25b0f-276a-7816-b76f-828596945f0a"
+    },
+    {
+      "type": "Index",
+      "code": "MSCI_ACWI_NTR_EUR",
+      "description": "MSCI ACWI NTR (EUR) Index",
+      "venue": "XXXX",
+      "quoteUnit": "Points",
+      "provider": "MSCI",
+      "id": "01a25b0f-276b-732a-b8f3-4a58d778d245"
+    },
+    {
+      "type": "Index",
+      "code": "MSCI_ACWI_NTR_USD",
+      "description": "MSCI ACWI NTR USD Index",
+      "venue": "XXXX",
+      "quoteUnit": "Points",
+      "provider": "MSCI",
+      "id": "01a25b0f-276c-7589-ae14-ecbda7323f10"
+    },
+    {
+      "type": "Index",
+      "code": "MSCI_ACWI_TRF",
+      "description": "MSCI All Country World Total Return (TRF) Index",
+      "venue": "XXXX",
+      "quoteUnit": "Points",
+      "provider": "MSCI",
+      "id": "01a25b0f-276d-7ec0-b854-ccc1ce9e73ac"
+    },
+    {
+      "type": "Index",
+      "code": "MSCI_AUSTRALIA_NTR",
+      "description": "MSCI Australia NTR Index",
+      "venue": "XXXX",
+      "quoteUnit": "Points",
+      "provider": "MSCI",
+      "id": "01a25b0f-276e-7b29-9197-782fab9741f3"
+    },
+    {
+      "type": "Index",
+      "code": "MSCI_BRAZIL_NTR",
+      "description": "MSCI Brazil NTR Index",
+      "venue": "XXXX",
+      "quoteUnit": "Points",
+      "provider": "MSCI",
+      "id": "01a25b0f-276f-7384-bd20-added2a67faf"
+    },
+    {
+      "type": "Index",
+      "code": "MSCI_CANADA",
+      "description": "MSCI Canada Index",
+      "venue": "XXXX",
+      "quoteUnit": "Points",
+      "provider": "MSCI",
+      "id": "01a25b0f-2770-7466-96c9-b7cffc6f8903"
+    },
+    {
+      "type": "Index",
+      "code": "MSCI_CANADA_GTR",
+      "description": "MSCI Canada GTR Index",
+      "venue": "XXXX",
+      "quoteUnit": "Points",
+      "provider": "MSCI",
+      "id": "01a25b0f-2771-75bb-b687-ca1fc78b394c"
+    },
+    {
+      "type": "Index",
+      "code": "MSCI_CHILE_NTR",
+      "description": "MSCI Chile NTR Index",
+      "venue": "XXXX",
+      "quoteUnit": "Points",
+      "provider": "MSCI",
+      "id": "01a25b0f-2772-7236-aca8-183eab31d106"
+    },
+    {
+      "type": "Index",
+      "code": "MSCI_CHINA_NTR",
+      "description": "MSCI China NTR Index",
+      "venue": "XXXX",
+      "quoteUnit": "Points",
+      "provider": "MSCI",
+      "id": "01a25b0f-2773-7648-bf52-37312070217e"
+    },
+    {
+      "type": "Index",
+      "code": "MSCI_COLOMBIA_NTR",
+      "description": "MSCI Colombia NTR Index",
+      "venue": "XXXX",
+      "quoteUnit": "Points",
+      "provider": "MSCI",
+      "id": "01a25b0f-2774-7624-a995-8b04ace030a0"
+    },
+    {
+      "type": "Index",
+      "code": "MSCI_EAFE",
+      "description": "MSCI EAFE Index",
+      "venue": "XXXX",
+      "quoteUnit": "Points",
+      "provider": "MSCI",
+      "id": "01a25b0f-2775-7512-b29a-6a9212408494"
+    },
+    {
+      "type": "Index",
+      "code": "MSCI_EAFE_CTB_NTR",
+      "description": "MSCI EAFE Climate Change CTB NTR Index",
+      "venue": "XXXX",
+      "quoteUnit": "Points",
+      "provider": "MSCI",
+      "id": "01a25b0f-2776-7314-819c-7742581e3648"
+    },
+    {
+      "type": "Index",
+      "code": "MSCI_EAFE_EX_HK_NTR",
+      "description": "MSCI EAFE ex HK NTR Index",
+      "venue": "XXXX",
+      "quoteUnit": "Points",
+      "provider": "MSCI",
+      "id": "01a25b0f-2777-721a-be0b-f0c6870f9bd3"
+    },
+    {
+      "type": "Index",
+      "code": "MSCI_EAFE_LCTC_NTR",
+      "description": "MSCI EAFE Low Carbon Target Core NTR Index",
+      "venue": "XXXX",
+      "quoteUnit": "Points",
+      "provider": "MSCI",
+      "id": "01a25b0f-2778-765f-9954-5f2ebfac8220"
+    },
+    {
+      "type": "Index",
+      "code": "MSCI_EAFE_NTR",
+      "description": "MSCI EAFE Net Total Return (NTR) Index",
+      "venue": "XXXX",
+      "quoteUnit": "Points",
+      "provider": "MSCI",
+      "id": "01a25b0f-2779-716b-9dc1-5d508f96fca1"
+    },
+    {
+      "type": "Index",
+      "code": "MSCI_EAFE_PAB_NTR",
+      "description": "MSCI EAFE Climate Paris Aligned PAB NTR Index",
+      "venue": "XXXX",
+      "quoteUnit": "Points",
+      "provider": "MSCI",
+      "id": "01a25b0f-277a-7d20-ad4a-380504c437ef"
+    },
+    {
+      "type": "Index",
+      "code": "MSCI_EAFE_SEL_NTR",
+      "description": "MSCI EAFE Selection NTR Index",
+      "venue": "XXXX",
+      "quoteUnit": "Points",
+      "provider": "MSCI",
+      "id": "01a25b0f-277b-71c8-b54b-113643b47660"
+    },
+    {
+      "type": "Index",
+      "code": "MSCI_EAFE_TRF",
+      "description": "MSCI EAFE Total Return (TRF) Index",
+      "venue": "XXXX",
+      "quoteUnit": "Points",
+      "provider": "MSCI",
+      "id": "01a25b0f-277c-79e6-9e48-c07d64f6f32c"
+    },
+    {
+      "type": "Index",
+      "code": "MSCI_EM",
+      "description": "MSCI Emerging Market Index",
+      "venue": "XXXX",
+      "quoteUnit": "Points",
+      "provider": "MSCI",
+      "id": "01a25b0f-277d-77f3-9a1c-551b58ab6e2b"
+    },
+    {
+      "type": "Index",
+      "code": "MSCI_EMU_CDISC_NTR_EUR",
+      "description": "MSCI EMU Consumer Discretionary Net Return EUR Index",
+      "venue": "XXXX",
+      "quoteUnit": "Points",
+      "provider": "MSCI",
+      "id": "01a25b0f-277e-70b5-9733-8f56e99d31dc"
+    },
+    {
+      "type": "Index",
+      "code": "MSCI_EMU_COMM_NTR_EUR",
+      "description": "MSCI EMU Communication Services Net Return EUR Index",
+      "venue": "XXXX",
+      "quoteUnit": "Points",
+      "provider": "MSCI",
+      "id": "01a25b0f-277f-7546-aa4d-ba46cc5f57c9"
+    },
+    {
+      "type": "Index",
+      "code": "MSCI_EMU_CSTAP_NTR_EUR",
+      "description": "MSCI EMU Consumer Staples Net Return EUR Index",
+      "venue": "XXXX",
+      "quoteUnit": "Points",
+      "provider": "MSCI",
+      "id": "01a25b0f-2780-7827-b4e0-d7a9d40b733e"
+    },
+    {
+      "type": "Index",
+      "code": "MSCI_EMU_ENERGY_NTR_EUR",
+      "description": "MSCI EMU Energy Net Return EUR Index",
+      "venue": "XXXX",
+      "quoteUnit": "Points",
+      "provider": "MSCI",
+      "id": "01a25b0f-2781-7edb-89c8-bf9442d45eeb"
+    },
+    {
+      "type": "Index",
+      "code": "MSCI_EMU_FIN_NTR_EUR",
+      "description": "MSCI EMU Financials Net Return EUR Index",
+      "venue": "XXXX",
+      "quoteUnit": "Points",
+      "provider": "MSCI",
+      "id": "01a25b0f-2782-726f-a9e0-b6e685ace74d"
+    },
+    {
+      "type": "Index",
+      "code": "MSCI_EMU_HC_NTR_EUR",
+      "description": "MSCI EMU Health Care Net Return EUR Index",
+      "venue": "XXXX",
+      "quoteUnit": "Points",
+      "provider": "MSCI",
+      "id": "01a25b0f-2783-7a27-a086-063a238663e0"
+    },
+    {
+      "type": "Index",
+      "code": "MSCI_EMU_IND_NTR_EUR",
+      "description": "MSCI EMU Industrials Net Return EUR Index",
+      "venue": "XXXX",
+      "quoteUnit": "Points",
+      "provider": "MSCI",
+      "id": "01a25b0f-2784-7b5c-bb42-295e56c24b9e"
+    },
+    {
+      "type": "Index",
+      "code": "MSCI_EMU_IT_NTR_EUR",
+      "description": "MSCI EMU Information Technology Net Return EUR Index",
+      "venue": "XXXX",
+      "quoteUnit": "Points",
+      "provider": "MSCI",
+      "id": "01a25b0f-2785-77d6-ba64-6ea9fafff865"
+    },
+    {
+      "type": "Index",
+      "code": "MSCI_EMU_MAT_NTR_EUR",
+      "description": "MSCI EMU Materials Net Return EUR Index",
+      "venue": "XXXX",
+      "quoteUnit": "Points",
+      "provider": "MSCI",
+      "id": "01a25b0f-2786-777f-b1a2-a02e90b0fb2e"
+    },
+    {
+      "type": "Index",
+      "code": "MSCI_EMU_NTR_EUR",
+      "description": "MSCI EMU NTR (EUR) Index",
+      "venue": "XXXX",
+      "quoteUnit": "Points",
+      "provider": "MSCI",
+      "id": "01a25b0f-2787-780e-b8ea-fbe27033540d"
+    },
+    {
+      "type": "Index",
+      "code": "MSCI_EMU_UTIL_NTR_EUR",
+      "description": "MSCI EMU Utilities Net Return EUR Index",
+      "venue": "XXXX",
+      "quoteUnit": "Points",
+      "provider": "MSCI",
+      "id": "01a25b0f-2788-7821-b8d3-7b26cf441b64"
+    },
+    {
+      "type": "Index",
+      "code": "MSCI_EM_ASIA_EX_CHINA_NTR",
+      "description": "MSCI EM Asia ex China NTR Index",
+      "venue": "XXXX",
+      "quoteUnit": "Points",
+      "provider": "MSCI",
+      "id": "01a25b0f-2789-7076-9a80-e4d59f84e6c0"
+    },
+    {
+      "type": "Index",
+      "code": "MSCI_EM_ASIA_NTR",
+      "description": "MSCI Emerging Markets Asia (NTR) Index",
+      "venue": "XXXX",
+      "quoteUnit": "Points",
+      "provider": "MSCI",
+      "id": "01a25b0f-278a-7a93-b01e-3a02daf94db5"
+    },
+    {
+      "type": "Index",
+      "code": "MSCI_EM_ASIA_NTR_USD",
+      "description": "MSCI Emerging Market (EM) Asia NTR USD Index",
+      "venue": "XXXX",
+      "quoteUnit": "Points",
+      "provider": "MSCI",
+      "id": "01a25b0f-278b-7d06-9f21-748f19e7f795"
+    },
+    {
+      "type": "Index",
+      "code": "MSCI_EM_EMEA_NTR",
+      "description": "MSCI Emerging Market EMEA NTR Index",
+      "venue": "XXXX",
+      "quoteUnit": "Points",
+      "provider": "MSCI",
+      "id": "01a25b0f-278c-764e-90f1-057a8647bc64"
+    },
+    {
+      "type": "Index",
+      "code": "MSCI_EM_EW_NTR",
+      "description": "MSCI Emerging Markets Equal Weighted NTR Index",
+      "venue": "XXXX",
+      "quoteUnit": "Points",
+      "provider": "MSCI",
+      "id": "01a25b0f-278d-7ca7-b128-8364882020fc"
+    },
+    {
+      "type": "Index",
+      "code": "MSCI_EM_EX_CHINA_EX_TAIWAN_NTR",
+      "description": "MSCI EM ex China ex Taiwan NTR Index",
+      "venue": "XXXX",
+      "quoteUnit": "Points",
+      "provider": "MSCI",
+      "id": "01a25b0f-278e-77d4-b698-2cc0d3eea1cd"
+    },
+    {
+      "type": "Index",
+      "code": "MSCI_EM_EX_CHINA_EX_TAIWAN_PRICE",
+      "description": "MSCI EM ex China ex Taiwan Price Index",
+      "venue": "XXXX",
+      "quoteUnit": "Points",
+      "provider": "MSCI",
+      "id": "01a25b0f-278f-79b0-ba26-1ac6825cdeca"
+    },
+    {
+      "type": "Index",
+      "code": "MSCI_EM_EX_CHINA_NTR",
+      "description": "MSCI Emerging Market ex China NTR Index",
+      "venue": "XXXX",
+      "quoteUnit": "Points",
+      "provider": "MSCI",
+      "id": "01a25b0f-2790-7908-a01e-0dcea6e94927"
+    },
+    {
+      "type": "Index",
+      "code": "MSCI_EM_LATAM",
+      "description": "MSCI Emerging Markets Latin America Index",
+      "venue": "XXXX",
+      "quoteUnit": "Points",
+      "provider": "MSCI",
+      "id": "01a25b0f-2791-7688-92f0-ed838d4a8f71"
+    },
+    {
+      "type": "Index",
+      "code": "MSCI_EM_LATAM_NTR",
+      "description": "MSCI Emerging Market Latin America NTR Index",
+      "venue": "XXXX",
+      "quoteUnit": "Points",
+      "provider": "MSCI",
+      "id": "01a25b0f-2792-7220-93dc-fcecbe663ab6"
+    },
+    {
+      "type": "Index",
+      "code": "MSCI_EM_LCTC_NTR",
+      "description": "MSCI EM Low Carbon Target Core NTR Index",
+      "venue": "XXXX",
+      "quoteUnit": "Points",
+      "provider": "MSCI",
+      "id": "01a25b0f-2793-71aa-bda6-648f1a50ce22"
+    },
+    {
+      "type": "Index",
+      "code": "MSCI_EM_MINVOL_NTR",
+      "description": "MSCI Emerging Markets Minimum Volatility NTR Index",
+      "venue": "XXXX",
+      "quoteUnit": "Points",
+      "provider": "MSCI",
+      "id": "01a25b0f-2794-7d59-bd19-b86ca8193830"
+    },
+    {
+      "type": "Index",
+      "code": "MSCI_EM_NTR",
+      "description": "MSCI Emerging Markets Net Total Return (NTR) Index",
+      "venue": "XXXX",
+      "quoteUnit": "Points",
+      "provider": "MSCI",
+      "id": "01a25b0f-2795-7c3e-853b-79b256d0aae4"
+    },
+    {
+      "type": "Index",
+      "code": "MSCI_EM_NTR_EUR",
+      "description": "MSCI Emerging Markets NTR (EUR) Index",
+      "venue": "XXXX",
+      "quoteUnit": "Points",
+      "provider": "MSCI",
+      "id": "01a25b0f-2796-7cea-a423-576d946040cb"
+    },
+    {
+      "type": "Index",
+      "code": "MSCI_EM_NTR_USD",
+      "description": "MSCI Emerging Market NTR USD Index",
+      "venue": "XXXX",
+      "quoteUnit": "Points",
+      "provider": "MSCI",
+      "id": "01a25b0f-2797-7751-ab6b-64450fa28965"
+    },
+    {
+      "type": "Index",
+      "code": "MSCI_EM_PAB_NTR",
+      "description": "MSCI EM Climate Paris Aligned PAB NTR Index",
+      "venue": "XXXX",
+      "quoteUnit": "Points",
+      "provider": "MSCI",
+      "id": "01a25b0f-2798-7df0-afd0-1cc67ab01831"
+    },
+    {
+      "type": "Index",
+      "code": "MSCI_EM_SEL_NTR",
+      "description": "MSCI Emerging Market Selection NTR Index",
+      "venue": "XXXX",
+      "quoteUnit": "Points",
+      "provider": "MSCI",
+      "id": "01a25b0f-2799-7b3f-ad3c-61a29bd27c0f"
+    },
+    {
+      "type": "Index",
+      "code": "MSCI_EM_TRF",
+      "description": "MSCI Emerging Markets Total Return (TRF) Index",
+      "venue": "XXXX",
+      "quoteUnit": "Points",
+      "provider": "MSCI",
+      "id": "01a25b0f-279a-787f-8ad9-f601895a8c88"
+    },
+    {
+      "type": "Index",
+      "code": "MSCI_EURO",
+      "description": "MSCI Euro Index",
+      "venue": "XXXX",
+      "quoteUnit": "Points",
+      "provider": "MSCI",
+      "id": "01a25b0f-279b-7e8e-ae75-876d717d810c"
+    },
+    {
+      "type": "Index",
+      "code": "MSCI_EUROPE",
+      "description": "MSCI Europe Index",
+      "venue": "XXXX",
+      "quoteUnit": "Points",
+      "provider": "MSCI",
+      "id": "01a25b0f-279c-7850-9c67-47f01642cddd"
+    },
+    {
+      "type": "Index",
+      "code": "MSCI_EUROPE_CDISC_NTR_EUR",
+      "description": "MSCI Europe Consumer Discretionary NTR EUR Index",
+      "venue": "XXXX",
+      "quoteUnit": "Points",
+      "provider": "MSCI",
+      "id": "01a25b0f-279d-7074-bd78-8b58c3a8efbd"
+    },
+    {
+      "type": "Index",
+      "code": "MSCI_EUROPE_COMM_NTR_EUR",
+      "description": "MSCI Europe Communication Services NTR EUR Index",
+      "venue": "XXXX",
+      "quoteUnit": "Points",
+      "provider": "MSCI",
+      "id": "01a25b0f-279e-74bb-8083-70a6385288d9"
+    },
+    {
+      "type": "Index",
+      "code": "MSCI_EUROPE_CSTAP_NTR_EUR",
+      "description": "MSCI Europe Consumer Staples NTR EUR Index",
+      "venue": "XXXX",
+      "quoteUnit": "Points",
+      "provider": "MSCI",
+      "id": "01a25b0f-279f-747a-a11f-fe89f1a41065"
+    },
+    {
+      "type": "Index",
+      "code": "MSCI_EUROPE_CTB_NTR",
+      "description": "MSCI Europe Climate Change CTB NTR Index",
+      "venue": "XXXX",
+      "quoteUnit": "Points",
+      "provider": "MSCI",
+      "id": "01a25b0f-27a0-7176-8938-0a79fb345e44"
+    },
+    {
+      "type": "Index",
+      "code": "MSCI_EUROPE_ENERGY_NTR_EUR",
+      "description": "MSCI Europe Energy NTR EUR Index",
+      "venue": "XXXX",
+      "quoteUnit": "Points",
+      "provider": "MSCI",
+      "id": "01a25b0f-27a1-7c9d-bedc-a3ea4262d80a"
+    },
+    {
+      "type": "Index",
+      "code": "MSCI_EUROPE_EW_NTR_EUR",
+      "description": "MSCI Europe Equal Weighted NTR (EUR) Index",
+      "venue": "XXXX",
+      "quoteUnit": "Points",
+      "provider": "MSCI",
+      "id": "01a25b0f-27a2-7508-8591-6bc70a40c5bd"
+    },
+    {
+      "type": "Index",
+      "code": "MSCI_EUROPE_EX_UK_NTR",
+      "description": "MSCI Europe ex UK NTR Index",
+      "venue": "XXXX",
+      "quoteUnit": "Points",
+      "provider": "MSCI",
+      "id": "01a25b0f-27a3-7b99-8f06-557aa90221c3"
+    },
+    {
+      "type": "Index",
+      "code": "MSCI_EUROPE_FIN_NTR_EUR",
+      "description": "MSCI Europe Financials NTR EUR Index",
+      "venue": "XXXX",
+      "quoteUnit": "Points",
+      "provider": "MSCI",
+      "id": "01a25b0f-27a4-7557-bc40-52f810850f07"
+    },
+    {
+      "type": "Index",
+      "code": "MSCI_EUROPE_GROWTH",
+      "description": "MSCI Europe Growth Index",
+      "venue": "XXXX",
+      "quoteUnit": "Points",
+      "provider": "MSCI",
+      "id": "01a25b0f-27a5-7260-89fc-f7f91edf993c"
+    },
+    {
+      "type": "Index",
+      "code": "MSCI_EUROPE_HC_NTR_EUR",
+      "description": "MSCI Europe Health Care NTR EUR Index",
+      "venue": "XXXX",
+      "quoteUnit": "Points",
+      "provider": "MSCI",
+      "id": "01a25b0f-27a6-733b-8ba5-6c2abc33b7a2"
+    },
+    {
+      "type": "Index",
+      "code": "MSCI_EUROPE_IND_NTR_EUR",
+      "description": "MSCI Europe Industrials NTR EUR Index",
+      "venue": "XXXX",
+      "quoteUnit": "Points",
+      "provider": "MSCI",
+      "id": "01a25b0f-27a7-7694-a739-6300769b7024"
+    },
+    {
+      "type": "Index",
+      "code": "MSCI_EUROPE_IT_NTR_EUR",
+      "description": "MSCI Europe IT NTR EUR Index",
+      "venue": "XXXX",
+      "quoteUnit": "Points",
+      "provider": "MSCI",
+      "id": "01a25b0f-27a8-74e8-8845-c145aedae27d"
+    },
+    {
+      "type": "Index",
+      "code": "MSCI_EUROPE_MAT_NTR_EUR",
+      "description": "MSCI Europe Materials NTR EUR Index",
+      "venue": "XXXX",
+      "quoteUnit": "Points",
+      "provider": "MSCI",
+      "id": "01a25b0f-27a9-7b62-aba8-a291bbb31ff1"
+    },
+    {
+      "type": "Index",
+      "code": "MSCI_EUROPE_MINVOL_NTR_EUR",
+      "description": "MSCI Europe Minimum Volatility NTR (EUR) Index",
+      "venue": "XXXX",
+      "quoteUnit": "Points",
+      "provider": "MSCI",
+      "id": "01a25b0f-27aa-783f-bf7e-23236c9f4377"
+    },
+    {
+      "type": "Index",
+      "code": "MSCI_EUROPE_NTR",
+      "description": "MSCI Europe NTR Index",
+      "venue": "XXXX",
+      "quoteUnit": "Points",
+      "provider": "MSCI",
+      "id": "01a25b0f-27ab-72d5-bb35-535f8a00d2c0"
+    },
+    {
+      "type": "Index",
+      "code": "MSCI_EUROPE_NTR_EUR",
+      "description": "MSCI Europe NTR (EUR) Index",
+      "venue": "XXXX",
+      "quoteUnit": "Points",
+      "provider": "MSCI",
+      "id": "01a25b0f-27ac-736f-8057-608c158fcc88"
+    },
+    {
+      "type": "Index",
+      "code": "MSCI_EUROPE_NTR_USD",
+      "description": "MSCI Europe NTR (USD) Index",
+      "venue": "XXXX",
+      "quoteUnit": "Points",
+      "provider": "MSCI",
+      "id": "01a25b0f-27ad-7e39-9474-c9032e9cba6a"
+    },
+    {
+      "type": "Index",
+      "code": "MSCI_EUROPE_PAB_NTR",
+      "description": "MSCI Europe Climate Paris Aligned PAB NTR Index",
+      "venue": "XXXX",
+      "quoteUnit": "Points",
+      "provider": "MSCI",
+      "id": "01a25b0f-27ae-7a70-a73d-55b03fe31b8b"
+    },
+    {
+      "type": "Index",
+      "code": "MSCI_EUROPE_SEL_NTR",
+      "description": "MSCI Europe Selection NTR Index",
+      "venue": "XXXX",
+      "quoteUnit": "Points",
+      "provider": "MSCI",
+      "id": "01a25b0f-27af-79ed-9297-ecaf021aa9ee"
+    },
+    {
+      "type": "Index",
+      "code": "MSCI_EUROPE_SEL_NTR_USD",
+      "description": "MSCI Europe Selection NTR USD Index",
+      "venue": "XXXX",
+      "quoteUnit": "Points",
+      "provider": "MSCI",
+      "id": "01a25b0f-27b0-7ff9-a1e0-1f310758fa58"
+    },
+    {
+      "type": "Index",
+      "code": "MSCI_EUROPE_UTIL_NTR_EUR",
+      "description": "MSCI Europe Utilities NTR EUR Index",
+      "venue": "XXXX",
+      "quoteUnit": "Points",
+      "provider": "MSCI",
+      "id": "01a25b0f-27b1-758e-94e1-6b755d70f3af"
+    },
+    {
+      "type": "Index",
+      "code": "MSCI_EUROPE_VALUE",
+      "description": "MSCI Europe Value Index",
+      "venue": "XXXX",
+      "quoteUnit": "Points",
+      "provider": "MSCI",
+      "id": "01a25b0f-27b2-79ad-84df-956303001596"
+    },
+    {
+      "type": "Index",
+      "code": "MSCI_FRANCE_NTR_EUR",
+      "description": "MSCI France NTR EUR Index",
+      "venue": "XXXX",
+      "quoteUnit": "Points",
+      "provider": "MSCI",
+      "id": "01a25b0f-27b3-7e15-a54f-f93a58e72de1"
+    },
+    {
+      "type": "Index",
+      "code": "MSCI_GERMANY_NTR",
+      "description": "MSCI Germany NTR Index",
+      "venue": "XXXX",
+      "quoteUnit": "Points",
+      "provider": "MSCI",
+      "id": "01a25b0f-27b4-74e5-b2fb-15b27c95659b"
+    },
+    {
+      "type": "Index",
+      "code": "MSCI_INDIA_NTR",
+      "description": "MSCI India NTR Index",
+      "venue": "XXXX",
+      "quoteUnit": "Points",
+      "provider": "MSCI",
+      "id": "01a25b0f-27b5-7a1f-ba9b-ca1e1b8473e0"
+    },
+    {
+      "type": "Index",
+      "code": "MSCI_INDONESIA_NTR",
+      "description": "MSCI Indonesia NTR Index",
+      "venue": "XXXX",
+      "quoteUnit": "Points",
+      "provider": "MSCI",
+      "id": "01a25b0f-27b6-7ef0-8b66-83433e6618d6"
+    },
+    {
+      "type": "Index",
+      "code": "MSCI_JAPAN_NTR",
+      "description": "MSCI Japan NTR Index",
+      "venue": "XXXX",
+      "quoteUnit": "Points",
+      "provider": "MSCI",
+      "id": "01a25b0f-27b7-79f5-a032-b4722c083587"
+    },
+    {
+      "type": "Index",
+      "code": "MSCI_JAPAN_NTR_USD",
+      "description": "MSCI Japan NTR USD Index",
+      "venue": "XXXX",
+      "quoteUnit": "Points",
+      "provider": "MSCI",
+      "id": "01a25b0f-27b8-7e9c-8b27-1ee8fbc39ff4"
+    },
+    {
+      "type": "Index",
+      "code": "MSCI_JAPAN_PAB_NTR",
+      "description": "MSCI Japan Climate Paris Aligned PAB NTR Index",
+      "venue": "XXXX",
+      "quoteUnit": "Points",
+      "provider": "MSCI",
+      "id": "01a25b0f-27b9-76f1-84c4-2f105e0ea49c"
+    },
+    {
+      "type": "Index",
+      "code": "MSCI_KOKUSAI_GTR",
+      "description": "MSCI KOKUSAI GTR Index",
+      "venue": "XXXX",
+      "quoteUnit": "Points",
+      "provider": "MSCI",
+      "id": "01a25b0f-27ba-765d-b121-670952f154e6"
+    },
+    {
+      "type": "Index",
+      "code": "MSCI_MALAYSIA_NTR",
+      "description": "MSCI Malaysia NTR Index",
+      "venue": "XXXX",
+      "quoteUnit": "Points",
+      "provider": "MSCI",
+      "id": "01a25b0f-27bb-7fb5-b6a7-204dce83ee81"
+    },
+    {
+      "type": "Index",
+      "code": "MSCI_MARKETAXESS_EUR_HY_CORP",
+      "description": "MSCI MarketAxess EUR HY Tradable Corporate Bond Index",
+      "venue": "XXXX",
+      "quoteUnit": "Points",
+      "provider": "MSCI",
+      "id": "01a25b0f-27bc-7451-b1fc-a533b91e5a2c"
+    },
+    {
+      "type": "Index",
+      "code": "MSCI_MARKETAXESS_EUR_IG_CORP",
+      "description": "MSCI MarketAxess EUR IG Tradable Corporate Bond Index",
+      "venue": "XXXX",
+      "quoteUnit": "Points",
+      "provider": "MSCI",
+      "id": "01a25b0f-27bd-728e-a154-1db0f248e0aa"
+    },
+    {
+      "type": "Index",
+      "code": "MSCI_MARKETAXESS_USD_HY_CORP",
+      "description": "MSCI MarketAxess USD HY Tradable Corporate Bond Index",
+      "venue": "XXXX",
+      "quoteUnit": "Points",
+      "provider": "MSCI",
+      "id": "01a25b0f-27be-7a14-888e-e3b826707bc3"
+    },
+    {
+      "type": "Index",
+      "code": "MSCI_MARKETAXESS_USD_IG_CORP",
+      "description": "MSCI MarketAxess USD IG Tradable Corporate Bond Index",
+      "venue": "XXXX",
+      "quoteUnit": "Points",
+      "provider": "MSCI",
+      "id": "01a25b0f-27bf-72d8-ab9f-8211b655ae1c"
+    },
+    {
+      "type": "Index",
+      "code": "MSCI_MEXICO_NTR",
+      "description": "MSCI Mexico NTR Index",
+      "venue": "XXXX",
+      "quoteUnit": "Points",
+      "provider": "MSCI",
+      "id": "01a25b0f-27c0-7cc9-a46b-05177cfc5654"
+    },
+    {
+      "type": "Index",
+      "code": "MSCI_NEW_ZEALAND_NTR",
+      "description": "MSCI New Zealand NTR Index",
+      "venue": "XXXX",
+      "quoteUnit": "Points",
+      "provider": "MSCI",
+      "id": "01a25b0f-27c1-76a8-8d04-1dfc77f47376"
+    },
+    {
+      "type": "Index",
+      "code": "MSCI_NORTH_AMERICA_NTR",
+      "description": "MSCI North America NTR Index",
+      "venue": "XXXX",
+      "quoteUnit": "Points",
+      "provider": "MSCI",
+      "id": "01a25b0f-27c2-796a-ba51-ea2382e89ced"
+    },
+    {
+      "type": "Index",
+      "code": "MSCI_PACIFIC_EX_JAPAN_NTR",
+      "description": "MSCI Pacific ex Japan NTR Index",
+      "venue": "XXXX",
+      "quoteUnit": "Points",
+      "provider": "MSCI",
+      "id": "01a25b0f-27c3-7aa1-8564-1c9da9dada10"
+    },
+    {
+      "type": "Index",
+      "code": "MSCI_PACIFIC_NTR",
+      "description": "MSCI Pacific NTR Index",
+      "venue": "XXXX",
+      "quoteUnit": "Points",
+      "provider": "MSCI",
+      "id": "01a25b0f-27c4-7e42-b98f-ac13aa908d5f"
+    },
+    {
+      "type": "Index",
+      "code": "MSCI_PAN_EURO",
+      "description": "MSCI Pan-Euro Index",
+      "venue": "XXXX",
+      "quoteUnit": "Points",
+      "provider": "MSCI",
+      "id": "01a25b0f-27c5-78ae-b1b8-198fe5611f7c"
+    },
+    {
+      "type": "Index",
+      "code": "MSCI_PERU_NTR",
+      "description": "MSCI Peru NTR Index",
+      "venue": "XXXX",
+      "quoteUnit": "Points",
+      "provider": "MSCI",
+      "id": "01a25b0f-27c6-7f80-bb2f-abdbfb212f3d"
+    },
+    {
+      "type": "Index",
+      "code": "MSCI_PHILIPPINES_NTR_USD",
+      "description": "MSCI Philippines NTR (USD) Index",
+      "venue": "XXXX",
+      "quoteUnit": "Points",
+      "provider": "MSCI",
+      "id": "01a25b0f-27c7-7840-9eab-e23ce2419e2f"
+    },
+    {
+      "type": "Index",
+      "code": "MSCI_SOUTH_AFRICA_NTR_USD",
+      "description": "MSCI South Africa NTR USD Index",
+      "venue": "XXXX",
+      "quoteUnit": "Points",
+      "provider": "MSCI",
+      "id": "01a25b0f-27c8-7401-8fa8-f177d8e97011"
+    },
+    {
+      "type": "Index",
+      "code": "MSCI_SWITZERLAND_CHF_NTR",
+      "description": "MSCI Switzerland CHF NTR Index",
+      "venue": "XXXX",
+      "quoteUnit": "Points",
+      "provider": "MSCI",
+      "id": "01a25b0f-27c9-7629-9ebf-ee15e4c0118e"
+    },
+    {
+      "type": "Index",
+      "code": "MSCI_TAIWAN_NTR_USD",
+      "description": "MSCI Taiwan NTR USD Index",
+      "venue": "XXXX",
+      "quoteUnit": "Points",
+      "provider": "MSCI",
+      "id": "01a25b0f-27ca-798a-8e3d-8fd3d5619171"
+    },
+    {
+      "type": "Index",
+      "code": "MSCI_THAILAND_NTR",
+      "description": "MSCI Thailand NTR Index",
+      "venue": "XXXX",
+      "quoteUnit": "Points",
+      "provider": "MSCI",
+      "id": "01a25b0f-27cb-7ac6-bc50-1067b27845aa"
+    },
+    {
+      "type": "Index",
+      "code": "MSCI_USA",
+      "description": "MSCI USA Index",
+      "venue": "XXXX",
+      "quoteUnit": "Points",
+      "provider": "MSCI",
+      "id": "01a25b0f-27cc-714e-8b03-c8f724eec8ae"
+    },
+    {
+      "type": "Index",
+      "code": "MSCI_USA_CTB_NTR",
+      "description": "MSCI USA Climate Change CTB NTR Index",
+      "venue": "XXXX",
+      "quoteUnit": "Points",
+      "provider": "MSCI",
+      "id": "01a25b0f-27cd-76d7-b193-cb0273dfd3c0"
+    },
+    {
+      "type": "Index",
+      "code": "MSCI_USA_EW_NTR",
+      "description": "MSCI USA Equal Weighted NTR Index",
+      "venue": "XXXX",
+      "quoteUnit": "Points",
+      "provider": "MSCI",
+      "id": "01a25b0f-27ce-733d-87d0-dc4937d7f7c4"
+    },
+    {
+      "type": "Index",
+      "code": "MSCI_USA_GROWTH",
+      "description": "MSCI USA Growth Index",
+      "venue": "XXXX",
+      "quoteUnit": "Points",
+      "provider": "MSCI",
+      "id": "01a25b0f-27cf-78d7-ace3-707421fa0f90"
+    },
+    {
+      "type": "Index",
+      "code": "MSCI_USA_GTR",
+      "description": "MSCI USA GTR Index",
+      "venue": "XXXX",
+      "quoteUnit": "Points",
+      "provider": "MSCI",
+      "id": "01a25b0f-27d0-7fa0-b55c-6ad24a67a52c"
+    },
+    {
+      "type": "Index",
+      "code": "MSCI_USA_LCTC_GTR",
+      "description": "MSCI USA Low Carbon Target Core GTR Index",
+      "venue": "XXXX",
+      "quoteUnit": "Points",
+      "provider": "MSCI",
+      "id": "01a25b0f-27d1-759e-883b-ac55725f3487"
+    },
+    {
+      "type": "Index",
+      "code": "MSCI_USA_LC_GTR",
+      "description": "MSCI USA Large Cap GTR Index",
+      "venue": "XXXX",
+      "quoteUnit": "Points",
+      "provider": "MSCI",
+      "id": "01a25b0f-27d2-7401-96d8-1dc73920abc4"
+    },
+    {
+      "type": "Index",
+      "code": "MSCI_USA_MC_GTR",
+      "description": "MSCI USA Mid Cap GTR Index",
+      "venue": "XXXX",
+      "quoteUnit": "Points",
+      "provider": "MSCI",
+      "id": "01a25b0f-27d3-7202-991e-c47187e40f5d"
+    },
+    {
+      "type": "Index",
+      "code": "MSCI_USA_MINVOL_GTR",
+      "description": "MSCI USA Minimum Volatility GTR Index",
+      "venue": "XXXX",
+      "quoteUnit": "Points",
+      "provider": "MSCI",
+      "id": "01a25b0f-27d4-78c2-9184-d9682cf1db54"
+    },
+    {
+      "type": "Index",
+      "code": "MSCI_USA_PAB_GTR",
+      "description": "MSCI USA Climate Paris Aligned PAB GTR Index",
+      "venue": "XXXX",
+      "quoteUnit": "Points",
+      "provider": "MSCI",
+      "id": "01a25b0f-27d5-7eb7-8f44-4d5ce3e2bd88"
+    },
+    {
+      "type": "Index",
+      "code": "MSCI_USA_SC",
+      "description": "MSCI USA Small Cap Index",
+      "venue": "XXXX",
+      "quoteUnit": "Points",
+      "provider": "MSCI",
+      "id": "01a25b0f-27d6-7b63-b090-bc623d94fb87"
+    },
+    {
+      "type": "Index",
+      "code": "MSCI_USA_SC_GTR",
+      "description": "MSCI USA Small Cap GTR Index",
+      "venue": "XXXX",
+      "quoteUnit": "Points",
+      "provider": "MSCI",
+      "id": "01a25b0f-27d7-7bec-9022-bbc95883b10e"
+    },
+    {
+      "type": "Index",
+      "code": "MSCI_USA_SEL_GTR",
+      "description": "MSCI USA Selection GTR Index",
+      "venue": "XXXX",
+      "quoteUnit": "Points",
+      "provider": "MSCI",
+      "id": "01a25b0f-27d8-7ca6-a627-636ba57be72e"
+    },
+    {
+      "type": "Index",
+      "code": "MSCI_USA_TRF",
+      "description": "MSCI USA Total Return (TRF) Index",
+      "venue": "XXXX",
+      "quoteUnit": "Points",
+      "provider": "MSCI",
+      "id": "01a25b0f-27d9-70c5-9990-c2ea43bb1e7d"
+    },
+    {
+      "type": "Index",
+      "code": "MSCI_USA_VALUE",
+      "description": "MSCI USA Value Index",
+      "venue": "XXXX",
+      "quoteUnit": "Points",
+      "provider": "MSCI",
+      "id": "01a25b0f-27da-73fe-af5b-d08f3be232fc"
+    },
+    {
+      "type": "Index",
+      "code": "MSCI_WORLD",
+      "description": "MSCI World Index",
+      "venue": "XXXX",
+      "quoteUnit": "Points",
+      "provider": "MSCI",
+      "id": "01a25b0f-27db-720a-8091-dee0c6a56a1a"
+    },
+    {
+      "type": "Index",
+      "code": "MSCI_WORLD_CDISC_NTR",
+      "description": "MSCI World Consumer Discretionary NTR Index",
+      "venue": "XXXX",
+      "quoteUnit": "Points",
+      "provider": "MSCI",
+      "id": "01a25b0f-27dc-74ef-8f3f-d1462aa41a72"
+    },
+    {
+      "type": "Index",
+      "code": "MSCI_WORLD_COMM_NTR",
+      "description": "MSCI World Communication Services NTR Index",
+      "venue": "XXXX",
+      "quoteUnit": "Points",
+      "provider": "MSCI",
+      "id": "01a25b0f-27dd-7350-89b4-3c0f235c07d8"
+    },
+    {
+      "type": "Index",
+      "code": "MSCI_WORLD_CSTAP_NTR",
+      "description": "MSCI World Consumer Staples NTR Index",
+      "venue": "XXXX",
+      "quoteUnit": "Points",
+      "provider": "MSCI",
+      "id": "01a25b0f-27de-7a28-be8b-593ca29cbb99"
+    },
+    {
+      "type": "Index",
+      "code": "MSCI_WORLD_CTB_NTR",
+      "description": "MSCI World Climate Change CTB NTR Index",
+      "venue": "XXXX",
+      "quoteUnit": "Points",
+      "provider": "MSCI",
+      "id": "01a25b0f-27df-7462-aab7-3265cd437521"
+    },
+    {
+      "type": "Index",
+      "code": "MSCI_WORLD_ENERGY_NTR",
+      "description": "MSCI World Energy NTR Index",
+      "venue": "XXXX",
+      "quoteUnit": "Points",
+      "provider": "MSCI",
+      "id": "01a25b0f-27e0-7351-bf3c-8a4d373f716a"
+    },
+    {
+      "type": "Index",
+      "code": "MSCI_WORLD_EW_NTR",
+      "description": "MSCI World Equal Weighted NTR Index",
+      "venue": "XXXX",
+      "quoteUnit": "Points",
+      "provider": "MSCI",
+      "id": "01a25b0f-27e1-72e8-a6ab-0d99be6db08e"
+    },
+    {
+      "type": "Index",
+      "code": "MSCI_WORLD_EX_AUSTRALIA_NTR",
+      "description": "MSCI World Ex Australia NTR Index",
+      "venue": "XXXX",
+      "quoteUnit": "Points",
+      "provider": "MSCI",
+      "id": "01a25b0f-27e2-763e-a83c-6d3739412fa9"
+    },
+    {
+      "type": "Index",
+      "code": "MSCI_WORLD_EX_USA_LCTC_NTR",
+      "description": "MSCI World ex USA Low Carbon Target Core NTR Index",
+      "venue": "XXXX",
+      "quoteUnit": "Points",
+      "provider": "MSCI",
+      "id": "01a25b0f-27e3-72c8-96f7-9812eec9c29d"
+    },
+    {
+      "type": "Index",
+      "code": "MSCI_WORLD_EX_USA_NTR",
+      "description": "MSCI World ex USA NTR Index",
+      "venue": "XXXX",
+      "quoteUnit": "Points",
+      "provider": "MSCI",
+      "id": "01a25b0f-27e4-7469-9aeb-975e35286890"
+    },
+    {
+      "type": "Index",
+      "code": "MSCI_WORLD_FIN_NTR",
+      "description": "MSCI World Financials NTR Index",
+      "venue": "XXXX",
+      "quoteUnit": "Points",
+      "provider": "MSCI",
+      "id": "01a25b0f-27e5-7fe8-b14f-fccf68b4ccd1"
+    },
+    {
+      "type": "Index",
+      "code": "MSCI_WORLD_HC_NTR",
+      "description": "MSCI World Health Care NTR Index",
+      "venue": "XXXX",
+      "quoteUnit": "Points",
+      "provider": "MSCI",
+      "id": "01a25b0f-27e6-72bc-b1d3-070d42020a22"
+    },
+    {
+      "type": "Index",
+      "code": "MSCI_WORLD_IND_NTR",
+      "description": "MSCI World Industrials NTR Index",
+      "venue": "XXXX",
+      "quoteUnit": "Points",
+      "provider": "MSCI",
+      "id": "01a25b0f-27e7-7fe7-91a6-35763d77f5b1"
+    },
+    {
+      "type": "Index",
+      "code": "MSCI_WORLD_IT_NTR",
+      "description": "MSCI World IT NTR Index",
+      "venue": "XXXX",
+      "quoteUnit": "Points",
+      "provider": "MSCI",
+      "id": "01a25b0f-27e8-7fb0-a5ba-a7cde7c34ace"
+    },
+    {
+      "type": "Index",
+      "code": "MSCI_WORLD_MAT_NTR",
+      "description": "MSCI World Materials NTR Index",
+      "venue": "XXXX",
+      "quoteUnit": "Points",
+      "provider": "MSCI",
+      "id": "01a25b0f-27e9-799a-b0d2-e37b4851fb49"
+    },
+    {
+      "type": "Index",
+      "code": "MSCI_WORLD_MINVOL_NTR",
+      "description": "MSCI World Minimum Volatility NTR Index",
+      "venue": "XXXX",
+      "quoteUnit": "Points",
+      "provider": "MSCI",
+      "id": "01a25b0f-27ea-72ed-9d62-f58a2589ae2a"
+    },
+    {
+      "type": "Index",
+      "code": "MSCI_WORLD_NTR",
+      "description": "MSCI World NTR Index",
+      "venue": "XXXX",
+      "quoteUnit": "Points",
+      "provider": "MSCI",
+      "id": "01a25b0f-27eb-7a79-9ac6-0748cc22f5e5"
+    },
+    {
+      "type": "Index",
+      "code": "MSCI_WORLD_NTR_EUR",
+      "description": "MSCI World NTR (EUR) Index",
+      "venue": "XXXX",
+      "quoteUnit": "Points",
+      "provider": "MSCI",
+      "id": "01a25b0f-27ec-706b-8d30-9163d8b28f7a"
+    },
+    {
+      "type": "Index",
+      "code": "MSCI_WORLD_NTR_USD",
+      "description": "MSCI World NTR USD Index",
+      "venue": "XXXX",
+      "quoteUnit": "Points",
+      "provider": "MSCI",
+      "id": "01a25b0f-27ed-7e6a-a646-acd5382a7bd9"
+    },
+    {
+      "type": "Index",
+      "code": "MSCI_WORLD_PAB_NTR",
+      "description": "MSCI World Climate Paris Aligned PAB NTR Index",
+      "venue": "XXXX",
+      "quoteUnit": "Points",
+      "provider": "MSCI",
+      "id": "01a25b0f-27ee-70c0-b860-9e93f28fc0d8"
+    },
+    {
+      "type": "Index",
+      "code": "MSCI_WORLD_RE_NTR",
+      "description": "MSCI World Real Estate NTR Index",
+      "venue": "XXXX",
+      "quoteUnit": "Points",
+      "provider": "MSCI",
+      "id": "01a25b0f-27ef-70e9-84e9-f1efd06a4fca"
+    },
+    {
+      "type": "Index",
+      "code": "MSCI_WORLD_SC_NTR",
+      "description": "MSCI World Small Cap NTR Index",
+      "venue": "XXXX",
+      "quoteUnit": "Points",
+      "provider": "MSCI",
+      "id": "01a25b0f-27f0-7799-92c5-6845f0bb687f"
+    },
+    {
+      "type": "Index",
+      "code": "MSCI_WORLD_SEL_NTR",
+      "description": "MSCI World Selection NTR Index",
+      "venue": "XXXX",
+      "quoteUnit": "Points",
+      "provider": "MSCI",
+      "id": "01a25b0f-27f1-7b07-9d10-0dfefe0b7411"
+    },
+    {
+      "type": "Index",
+      "code": "MSCI_WORLD_TRF",
+      "description": "MSCI World Total Return (TRF) Index",
+      "venue": "XXXX",
+      "quoteUnit": "Points",
+      "provider": "MSCI",
+      "id": "01a25b0f-27f2-786a-8003-abcbc2d7563a"
+    },
+    {
+      "type": "Index",
+      "code": "MSCI_WORLD_UTIL_NTR",
+      "description": "MSCI World Utilities NTR Index",
+      "venue": "XXXX",
+      "quoteUnit": "Points",
+      "provider": "MSCI",
+      "id": "01a25b0f-27f3-754e-bd62-4c0f8a353fbe"
+    },
+    {
+      "type": "Synthetic",
+      "code": "NAPHTHA_CF_JP_BRENT_CRACK",
+      "description": "Naphtha C+F Japan vs Brent",
+      "venue": "IFEU",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-27f4-7b13-a4b8-6b1741b120ed"
+    },
+    {
+      "type": "Synthetic",
+      "code": "NAPHTHA_CF_JP_VS_NAPHTHA_CIF_NWE",
+      "description": "Naphtha C+F Japan Cargoes vs Naphtha CIF NWE Cargoes",
+      "venue": "IFEU",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-27f5-75b3-aa04-50c121fc71e8"
+    },
+    {
+      "type": "Synthetic",
+      "code": "NAPHTHA_CIF_NWE_BRENT_CRACK",
+      "description": "Naphtha CIF NWE Cargoes vs Brent",
+      "venue": "IFEU",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-27f6-7a98-9ff3-c8c63b670282"
+    },
+    {
+      "type": "Synthetic",
+      "code": "NAPHTHA_FOB_AG_VS_NAPHTHA_CF_JP",
+      "description": "Middle East Naphtha FOB Arab Gulf vs Naphtha C+F Japan Cargoes",
+      "venue": "IFEU",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-27f7-7208-8c60-8c5468d30044"
+    },
+    {
+      "type": "Synthetic",
+      "code": "NAPHTHA_FOB_MED_VS_NAPHTHA_CIF_NWE",
+      "description": "Naphtha FOB Med Cargoes vs Naphtha CIF NWE Cargoes",
+      "venue": "IFEU",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-27f8-747e-849a-2fb407b663bd"
+    },
+    {
+      "type": "Synthetic",
+      "code": "NATGASOLINE_MB_VS_NAPHTHA_CIF_NWE",
+      "description": "Natural Gasoline, Mt. Belvieu Non-TET vs Naphtha CIF NWE Cargoes",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-27f9-77cc-ba62-69dd9f670c12"
+    },
+    {
+      "type": "Synthetic",
+      "code": "NATGASOLINE_MB_WTI_CRACK",
+      "description": "Natural Gasoline, Mt. Belvieu Non-TET vs WTI",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-27fa-7c6a-b860-36596c3fe294"
+    },
+    {
+      "type": "Synthetic",
+      "code": "NG_AECO_BASIS",
+      "description": "Natural Gas AECO (AB NIT) Basis vs Henry Hub",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-27fb-7edd-97be-337e3c534104"
+    },
+    {
+      "type": "Synthetic",
+      "code": "NG_AECO_INDEX",
+      "description": "Natural Gas AECO (AB NIT) Daily Index vs Monthly Index",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-27fc-7594-85ff-f8358a7b0c92"
+    },
+    {
+      "type": "Synthetic",
+      "code": "NG_ALGONQUIN_BASIS",
+      "description": "Natural Gas Algonquin Citygates Basis vs Henry Hub",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-27fd-7b2b-b32e-f187f413c25d"
+    },
+    {
+      "type": "Synthetic",
+      "code": "NG_ALGONQUIN_INDEX",
+      "description": "Natural Gas Algonquin Citygates Daily Index vs Monthly Index",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-27fe-7313-83db-8079937b7571"
+    },
+    {
+      "type": "Synthetic",
+      "code": "NG_ANR_SE_BASIS",
+      "description": "Natural Gas ANR SE Louisiana Basis vs Henry Hub",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-27ff-7d0d-8eb6-eaf557da58fd"
+    },
+    {
+      "type": "Synthetic",
+      "code": "NG_ANR_SE_INDEX",
+      "description": "Natural Gas ANR SE Louisiana Daily Index vs Monthly Index",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-2800-7400-91ce-6fa0633ddaae"
+    },
+    {
+      "type": "Synthetic",
+      "code": "NG_ANR_SW_BASIS",
+      "description": "Natural Gas ANR SW Oklahoma Basis vs Henry Hub",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-2801-7d55-877a-a415f4051003"
+    },
+    {
+      "type": "Synthetic",
+      "code": "NG_ANR_SW_INDEX",
+      "description": "Natural Gas ANR SW Oklahoma Daily Index vs Monthly Index",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-2802-719b-8edf-ff653d34de87"
+    },
+    {
+      "type": "Synthetic",
+      "code": "NG_CG_MAINLINE_BASIS",
+      "description": "Natural Gas Columbia Gulf Mainline Basis vs Henry Hub",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-2803-7439-b4cb-07fa190b57e9"
+    },
+    {
+      "type": "Synthetic",
+      "code": "NG_CG_MAINLINE_INDEX",
+      "description": "Natural Gas Columbia Gulf Mainline Daily Index vs Monthly Index",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-2804-7397-a0a4-cf9c57cdeb56"
+    },
+    {
+      "type": "Synthetic",
+      "code": "NG_CG_ONSHORE_BASIS",
+      "description": "Natural Gas Columbia Gulf Onshore Basis vs Henry Hub",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-2805-7af0-9f6e-073e4e194651"
+    },
+    {
+      "type": "Synthetic",
+      "code": "NG_CG_ONSHORE_INDEX",
+      "description": "Natural Gas Columbia Gulf Onshore Daily Index vs Monthly Index",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-2806-7b02-affb-217f8d18409e"
+    },
+    {
+      "type": "Synthetic",
+      "code": "NG_CHICAGO_BASIS",
+      "description": "Natural Gas Chicago Citygates Basis vs Henry Hub",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-2807-7597-b279-2c8545ebfea4"
+    },
+    {
+      "type": "Synthetic",
+      "code": "NG_CHICAGO_INDEX",
+      "description": "Natural Gas Chicago Citygates Daily Index vs Monthly Index",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-2808-776c-b230-35022375cc6f"
+    },
+    {
+      "type": "Synthetic",
+      "code": "NG_CIG_ROCKIES_BASIS",
+      "description": "Natural Gas CIG Rockies Basis vs Henry Hub",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-2809-75ab-80f5-2bc0c0fdd100"
+    },
+    {
+      "type": "Synthetic",
+      "code": "NG_CIG_ROCKIES_INDEX",
+      "description": "Natural Gas CIG Rockies Daily Index vs Monthly Index",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-280a-7c70-a627-91b525ca863d"
+    },
+    {
+      "type": "Synthetic",
+      "code": "NG_DAWN_BASIS",
+      "description": "Natural Gas Dawn Hub Basis vs Henry Hub",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-280b-74a6-b53e-caa01653e6ea"
+    },
+    {
+      "type": "Synthetic",
+      "code": "NG_DAWN_INDEX",
+      "description": "Natural Gas Dawn Hub Daily Index vs Monthly Index",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-280c-7f1c-8bb5-e003f752ee72"
+    },
+    {
+      "type": "Synthetic",
+      "code": "NG_EGTS_SOUTH_BASIS",
+      "description": "Natural Gas Eastern Gas South Basis vs Henry Hub",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-280d-7f57-9911-3dfcd4d8936c"
+    },
+    {
+      "type": "Synthetic",
+      "code": "NG_EGTS_SOUTH_INDEX",
+      "description": "Natural Gas Eastern Gas South Daily Index vs Monthly Index",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-280e-7aa5-a177-ae08b1ef8feb"
+    },
+    {
+      "type": "Synthetic",
+      "code": "NG_ENABLE_BASIS",
+      "description": "Natural Gas Enable Gas Transmission Basis vs Henry Hub",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-280f-7064-a583-458df151dbcc"
+    },
+    {
+      "type": "Synthetic",
+      "code": "NG_ENABLE_INDEX",
+      "description": "Natural Gas Enable Gas Transmission Daily Index vs Monthly Index",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-2810-7215-972e-7366065f7a12"
+    },
+    {
+      "type": "Synthetic",
+      "code": "NG_EP_PERMIAN_BASIS",
+      "description": "Natural Gas El Paso Permian Basis vs Henry Hub",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-2811-73cc-9fb5-be440d132ff5"
+    },
+    {
+      "type": "Synthetic",
+      "code": "NG_EP_PERMIAN_INDEX",
+      "description": "Natural Gas El Paso Permian Daily Index vs Monthly Index",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-2812-7ba3-aba5-68cc070bf9ec"
+    },
+    {
+      "type": "Synthetic",
+      "code": "NG_EP_SANJUAN_BASIS",
+      "description": "Natural Gas El Paso San Juan Basis vs Henry Hub",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-2813-701f-b937-414e8389705c"
+    },
+    {
+      "type": "Synthetic",
+      "code": "NG_EP_SANJUAN_INDEX",
+      "description": "Natural Gas El Paso San Juan Daily Index vs Monthly Index",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-2814-7f2c-b8d8-aa8fd35ce401"
+    },
+    {
+      "type": "Synthetic",
+      "code": "NG_EP_WTX_BASIS",
+      "description": "Natural Gas El Paso West Texas Basis vs Henry Hub",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-2815-78d5-88ce-8493209e4747"
+    },
+    {
+      "type": "Synthetic",
+      "code": "NG_EP_WTX_INDEX",
+      "description": "Natural Gas El Paso West Texas Daily Index vs Monthly Index",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-2816-79f9-9a3e-e6d735f0b7a1"
+    },
+    {
+      "type": "Synthetic",
+      "code": "NG_FGT_Z3_BASIS",
+      "description": "Natural Gas Florida Gas Zone 3 Basis vs Henry Hub",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-2817-72d6-83f3-97ea6577396c"
+    },
+    {
+      "type": "Synthetic",
+      "code": "NG_FGT_Z3_INDEX",
+      "description": "Natural Gas Florida Gas Zone 3 Daily Index vs Monthly Index",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-2818-76ec-9c4d-a81d44337488"
+    },
+    {
+      "type": "Synthetic",
+      "code": "NG_HSC_BASIS",
+      "description": "Natural Gas Houston Ship Channel Basis vs Henry Hub",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-2819-72d9-8822-141fb3873cb3"
+    },
+    {
+      "type": "Synthetic",
+      "code": "NG_HSC_INDEX",
+      "description": "Natural Gas Houston Ship Channel Daily Index vs Monthly Index",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-281a-7b6b-ad3a-160aa3114eeb"
+    },
+    {
+      "type": "Synthetic",
+      "code": "NG_IROQUOIS_BASIS",
+      "description": "Natural Gas Iroquois Receipts Basis vs Henry Hub",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-281b-7dc5-97d3-7f16cf8e40d2"
+    },
+    {
+      "type": "Synthetic",
+      "code": "NG_IROQUOIS_INDEX",
+      "description": "Natural Gas Iroquois Receipts Daily Index vs Monthly Index",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-281c-7048-8186-66dbae2820a5"
+    },
+    {
+      "type": "Synthetic",
+      "code": "NG_IROQUOIS_Z2_BASIS",
+      "description": "Natural Gas Iroquois Zone 2 Basis vs Henry Hub",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-281d-7884-814a-f037707bfc77"
+    },
+    {
+      "type": "Synthetic",
+      "code": "NG_IROQUOIS_Z2_INDEX",
+      "description": "Natural Gas Iroquois Zone 2 Daily Index vs Monthly Index",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-281e-7197-9aea-8f0d553a1266"
+    },
+    {
+      "type": "Synthetic",
+      "code": "NG_KATY_BASIS",
+      "description": "Natural Gas Katy Basis vs Henry Hub",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-281f-7e98-8b8e-91b1529ac1a2"
+    },
+    {
+      "type": "Synthetic",
+      "code": "NG_KATY_INDEX",
+      "description": "Natural Gas Katy Daily Index vs Monthly Index",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-2820-7602-97ce-6b5d916e0004"
+    },
+    {
+      "type": "Synthetic",
+      "code": "NG_MALIN_BASIS",
+      "description": "Natural Gas Malin Basis vs Henry Hub",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-2821-7b55-97ce-a9d93547c241"
+    },
+    {
+      "type": "Synthetic",
+      "code": "NG_MALIN_INDEX",
+      "description": "Natural Gas Malin Daily Index vs Monthly Index",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-2822-719d-9f66-15b1175b3fcc"
+    },
+    {
+      "type": "Synthetic",
+      "code": "NG_MICHCON_BASIS",
+      "description": "Natural Gas Michcon Citygate Basis vs Henry Hub",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-2823-7d8c-b1a0-8bf5c3a88496"
+    },
+    {
+      "type": "Synthetic",
+      "code": "NG_MICHCON_INDEX",
+      "description": "Natural Gas Michcon Citygate Daily Index vs Monthly Index",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-2824-783f-99b1-e38bd9927d42"
+    },
+    {
+      "type": "Synthetic",
+      "code": "NG_MILLENNIUM_BASIS",
+      "description": "Natural Gas Millennium East Pool Basis vs Henry Hub",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-2825-7742-b593-c6c890419b07"
+    },
+    {
+      "type": "Synthetic",
+      "code": "NG_MILLENNIUM_INDEX",
+      "description": "Natural Gas Millennium East Pool Daily Index vs Monthly Index",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-2826-7607-8ec2-4c84967f2f3f"
+    },
+    {
+      "type": "Synthetic",
+      "code": "NG_NGPL_MIDCON_BASIS",
+      "description": "Natural Gas NGPL Midcontinent Basis vs Henry Hub",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-2827-7040-8c2b-18d95eabe7fd"
+    },
+    {
+      "type": "Synthetic",
+      "code": "NG_NGPL_MIDCON_INDEX",
+      "description": "Natural Gas NGPL Midcontinent Daily Index vs Monthly Index",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-2828-7ca8-9bed-fd0c994e2542"
+    },
+    {
+      "type": "Synthetic",
+      "code": "NG_NGPL_STX_BASIS",
+      "description": "Natural Gas NGPL South Texas Basis vs Henry Hub",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-2829-7e6f-b076-984bddbcc690"
+    },
+    {
+      "type": "Synthetic",
+      "code": "NG_NGPL_STX_INDEX",
+      "description": "Natural Gas NGPL South Texas Daily Index vs Monthly Index",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-282a-7f2d-8f38-7a888b045307"
+    },
+    {
+      "type": "Synthetic",
+      "code": "NG_NGPL_TXOK_BASIS",
+      "description": "Natural Gas NGPL TexOk Basis vs Henry Hub",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-282b-7990-a94c-c36c48bc318b"
+    },
+    {
+      "type": "Synthetic",
+      "code": "NG_NGPL_TXOK_INDEX",
+      "description": "Natural Gas NGPL TexOk Daily Index vs Monthly Index",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-282c-779f-83d4-c4ba8daeafa8"
+    },
+    {
+      "type": "Synthetic",
+      "code": "NG_NNG_DEMARC_BASIS",
+      "description": "Natural Gas NNG Demarc Basis vs Henry Hub",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-282d-7951-afd9-f6e921e52590"
+    },
+    {
+      "type": "Synthetic",
+      "code": "NG_NNG_DEMARC_INDEX",
+      "description": "Natural Gas NNG Demarc Daily Index vs Monthly Index",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-282e-79b7-8f10-d7fdb83ca4e6"
+    },
+    {
+      "type": "Synthetic",
+      "code": "NG_NNG_VENTURA_BASIS",
+      "description": "Natural Gas NNG Ventura Basis vs Henry Hub",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-282f-7f03-8849-b665bb67ee74"
+    },
+    {
+      "type": "Synthetic",
+      "code": "NG_NNG_VENTURA_INDEX",
+      "description": "Natural Gas NNG Ventura Daily Index vs Monthly Index",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-2830-7176-93ab-65da6547a778"
+    },
+    {
+      "type": "Synthetic",
+      "code": "NG_NWP_ROCKIES_BASIS",
+      "description": "Natural Gas NWP Rockies Basis vs Henry Hub",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-2831-7e1a-affa-85843ac7e531"
+    },
+    {
+      "type": "Synthetic",
+      "code": "NG_NWP_ROCKIES_INDEX",
+      "description": "Natural Gas NWP Rockies Daily Index vs Monthly Index",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-2832-796c-b303-1ed0ab9e2cbd"
+    },
+    {
+      "type": "Synthetic",
+      "code": "NG_ONEOK_BASIS",
+      "description": "Natural Gas ONEOK Gas Transportation Basis vs Henry Hub",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-2833-7005-9a06-b32d6cae2125"
+    },
+    {
+      "type": "Synthetic",
+      "code": "NG_ONEOK_INDEX",
+      "description": "Natural Gas ONEOK Gas Transportation Daily Index vs Monthly Index",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-2834-7d43-8fbb-75d5165bfc1a"
+    },
+    {
+      "type": "Synthetic",
+      "code": "NG_PANHANDLE_BASIS",
+      "description": "Natural Gas Panhandle Eastern Basis vs Henry Hub",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-2835-7830-a6a1-309572ec780b"
+    },
+    {
+      "type": "Synthetic",
+      "code": "NG_PANHANDLE_INDEX",
+      "description": "Natural Gas Panhandle Eastern Daily Index vs Monthly Index",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-2836-7e0b-a831-efa56e59c77f"
+    },
+    {
+      "type": "Synthetic",
+      "code": "NG_PGE_CITYGATE_BASIS",
+      "description": "Natural Gas PG&E Citygate Basis vs Henry Hub",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-2837-74c9-b74e-952d37883b16"
+    },
+    {
+      "type": "Synthetic",
+      "code": "NG_PGE_CITYGATE_INDEX",
+      "description": "Natural Gas PG&E Citygate Daily Index vs Monthly Index",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-2838-725b-b0c7-222b24c162ed"
+    },
+    {
+      "type": "Synthetic",
+      "code": "NG_PINE_PRAIRIE_BASIS",
+      "description": "Natural Gas Pine Prairie Basis vs Henry Hub",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-2839-7db2-9240-4f828fcaa8cf"
+    },
+    {
+      "type": "Synthetic",
+      "code": "NG_PINE_PRAIRIE_INDEX",
+      "description": "Natural Gas Pine Prairie Daily Index vs Monthly Index",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-283a-7b69-aa6d-0e91c5a7ddfd"
+    },
+    {
+      "type": "Synthetic",
+      "code": "NG_REX_Z3_BASIS",
+      "description": "Natural Gas Rockies Express Zone 3 Basis vs Henry Hub",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-283b-713a-9c69-1352e6f21d49"
+    },
+    {
+      "type": "Synthetic",
+      "code": "NG_REX_Z3_INDEX",
+      "description": "Natural Gas Rockies Express Zone 3 Daily Index vs Monthly Index",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-283c-7320-95c2-50c323cbda5d"
+    },
+    {
+      "type": "Synthetic",
+      "code": "NG_SOCAL_BORDER_BASIS",
+      "description": "Natural Gas SoCal Border Basis vs Henry Hub",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-283d-7a0c-b461-4b4299aece7b"
+    },
+    {
+      "type": "Synthetic",
+      "code": "NG_SOCAL_BORDER_INDEX",
+      "description": "Natural Gas SoCal Border Daily Index vs Monthly Index",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-283e-73e0-a25b-3b1cdf573ea9"
+    },
+    {
+      "type": "Synthetic",
+      "code": "NG_SOCAL_CITYGT_BASIS",
+      "description": "Natural Gas SoCal Citygate Basis vs Henry Hub",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-283f-769a-a965-f89cb2731354"
+    },
+    {
+      "type": "Synthetic",
+      "code": "NG_SOCAL_CITYGT_INDEX",
+      "description": "Natural Gas SoCal Citygate Daily Index vs Monthly Index",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-2840-73cb-9019-1fa7426728ca"
+    },
+    {
+      "type": "Synthetic",
+      "code": "NG_SONAT_BASIS",
+      "description": "Natural Gas Southern Natural (Sonat) Basis vs Henry Hub",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-2841-7240-818f-6ad10e656a34"
+    },
+    {
+      "type": "Synthetic",
+      "code": "NG_SONAT_INDEX",
+      "description": "Natural Gas Southern Natural (Sonat) Daily Index vs Monthly Index",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-2842-7be5-a3a3-b88006453b82"
+    },
+    {
+      "type": "Synthetic",
+      "code": "NG_SOUTHERN_STAR_BASIS",
+      "description": "Natural Gas Southern Star TX OK KS Basis vs Henry Hub",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-2843-7406-a998-8a63f0880f4e"
+    },
+    {
+      "type": "Synthetic",
+      "code": "NG_SOUTHERN_STAR_INDEX",
+      "description": "Natural Gas Southern Star TX OK KS Daily Index vs Monthly Index",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-2844-704d-8f8e-5508ce24d3a6"
+    },
+    {
+      "type": "Synthetic",
+      "code": "NG_STATION2_BASIS",
+      "description": "Natural Gas Enbridge Station 2 Basis vs Henry Hub",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-2845-7d97-b88b-9aa6817f6318"
+    },
+    {
+      "type": "Synthetic",
+      "code": "NG_STATION2_INDEX",
+      "description": "Natural Gas Enbridge Station 2 Daily Index vs Monthly Index",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-2846-781e-bd3a-589fd31b6aa8"
+    },
+    {
+      "type": "Index",
+      "code": "NG_STORAGE_EIA",
+      "description": "EIA Weekly Natural Gas Storage Report",
+      "venue": "IFUS",
+      "quoteUnit": "Points",
+      "provider": "U.S. Energy Information Administration",
+      "id": "01a25b0f-2847-7f18-8f0c-1497a36c8804"
+    },
+    {
+      "type": "Synthetic",
+      "code": "NG_SUMAS_BASIS",
+      "description": "Natural Gas NWP Sumas Basis vs Henry Hub",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-2848-7801-aa6a-a963ad3312e1"
+    },
+    {
+      "type": "Synthetic",
+      "code": "NG_SUMAS_INDEX",
+      "description": "Natural Gas NWP Sumas Daily Index vs Monthly Index",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-2849-7ec8-bac7-a4146fb778ec"
+    },
+    {
+      "type": "Synthetic",
+      "code": "NG_TCO_BASIS",
+      "description": "Natural Gas Columbia Gas (TCO) Basis vs Henry Hub",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-284a-7c66-bc81-d25d8d0e4706"
+    },
+    {
+      "type": "Synthetic",
+      "code": "NG_TCO_INDEX",
+      "description": "Natural Gas Columbia Gas (TCO) Daily Index vs Monthly Index",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-284b-784b-b306-4761a03d467e"
+    },
+    {
+      "type": "Synthetic",
+      "code": "NG_TETCO_ELA_BASIS",
+      "description": "Natural Gas TETCO East Louisiana Basis vs Henry Hub",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-284c-73c0-9c9d-d7d6805c3ffd"
+    },
+    {
+      "type": "Synthetic",
+      "code": "NG_TETCO_ELA_INDEX",
+      "description": "Natural Gas TETCO East Louisiana Daily Index vs Monthly Index",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-284d-7d82-aa42-81125252bd91"
+    },
+    {
+      "type": "Synthetic",
+      "code": "NG_TETCO_M2_BASIS",
+      "description": "Natural Gas TETCO M2 Receipts Basis vs Henry Hub",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-284e-718e-b71d-7e572027be97"
+    },
+    {
+      "type": "Synthetic",
+      "code": "NG_TETCO_M2_INDEX",
+      "description": "Natural Gas TETCO M2 Receipts Daily Index vs Monthly Index",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-284f-7a3e-8caa-b0ab3db66917"
+    },
+    {
+      "type": "Synthetic",
+      "code": "NG_TETCO_M3_BASIS",
+      "description": "Natural Gas TETCO M3 Basis vs Henry Hub",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-2850-768b-bd1d-9f8b041d9cf6"
+    },
+    {
+      "type": "Synthetic",
+      "code": "NG_TETCO_M3_INDEX",
+      "description": "Natural Gas TETCO M3 Daily Index vs Monthly Index",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-2851-74cb-8090-c23d9bfc278d"
+    },
+    {
+      "type": "Synthetic",
+      "code": "NG_TETCO_STX_BASIS",
+      "description": "Natural Gas TETCO South Texas Basis vs Henry Hub",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-2852-71d6-8fb8-3208bb5559c2"
+    },
+    {
+      "type": "Synthetic",
+      "code": "NG_TETCO_STX_INDEX",
+      "description": "Natural Gas TETCO South Texas Daily Index vs Monthly Index",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-2853-72d5-9900-5e6b055b04b2"
+    },
+    {
+      "type": "Synthetic",
+      "code": "NG_TETCO_WLA_BASIS",
+      "description": "Natural Gas TETCO West Louisiana Basis vs Henry Hub",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-2854-7eec-a303-fc5423367b17"
+    },
+    {
+      "type": "Synthetic",
+      "code": "NG_TETCO_WLA_INDEX",
+      "description": "Natural Gas TETCO West Louisiana Daily Index vs Monthly Index",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-2855-77f3-a920-b089525181cb"
+    },
+    {
+      "type": "Synthetic",
+      "code": "NG_TGP_500L_BASIS",
+      "description": "Natural Gas Tennessee 500 Leg Basis vs Henry Hub",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-2856-7815-9b79-7ce90e5a0fce"
+    },
+    {
+      "type": "Synthetic",
+      "code": "NG_TGP_500L_INDEX",
+      "description": "Natural Gas Tennessee 500 Leg Daily Index vs Monthly Index",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-2857-74ab-8fc5-056990fa4dee"
+    },
+    {
+      "type": "Synthetic",
+      "code": "NG_TGP_800L_BASIS",
+      "description": "Natural Gas Tennessee 800 Leg Basis vs Henry Hub",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-2858-7bb6-bdb1-a485b72f190f"
+    },
+    {
+      "type": "Synthetic",
+      "code": "NG_TGP_800L_INDEX",
+      "description": "Natural Gas Tennessee 800 Leg Daily Index vs Monthly Index",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-2859-79ca-9ea1-cb8d89746c9a"
+    },
+    {
+      "type": "Synthetic",
+      "code": "NG_TGP_Z0_BASIS",
+      "description": "Natural Gas Tennessee Zone 0 Basis vs Henry Hub",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-285a-7061-ac8c-0a0d9dd3bd4b"
+    },
+    {
+      "type": "Synthetic",
+      "code": "NG_TGP_Z0_INDEX",
+      "description": "Natural Gas Tennessee Zone 0 Daily Index vs Monthly Index",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-285b-7474-98f2-b6c08ec65241"
+    },
+    {
+      "type": "Synthetic",
+      "code": "NG_TGP_Z1_BASIS",
+      "description": "Natural Gas Tennessee Zone 1 Basis vs Henry Hub",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-285c-7cb6-a429-eebfcf8fe3df"
+    },
+    {
+      "type": "Synthetic",
+      "code": "NG_TGP_Z1_INDEX",
+      "description": "Natural Gas Tennessee Zone 1 Daily Index vs Monthly Index",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-285d-7641-b6cb-33c870de30f5"
+    },
+    {
+      "type": "Synthetic",
+      "code": "NG_TGP_Z4_200L_BASIS",
+      "description": "Natural Gas Tennessee Zone 4 200 Leg Basis vs Henry Hub",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-285e-7a98-81cb-5aecf5c20779"
+    },
+    {
+      "type": "Synthetic",
+      "code": "NG_TGP_Z4_200L_INDEX",
+      "description": "Natural Gas Tennessee Zone 4 200 Leg Daily Index vs Monthly Index",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-285f-749f-a993-7b34c99a2941"
+    },
+    {
+      "type": "Synthetic",
+      "code": "NG_TGP_Z4_300L_BASIS",
+      "description": "Natural Gas Tennessee Zone 4 300 Leg Basis vs Henry Hub",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-2860-71f0-ab40-8367952371f8"
+    },
+    {
+      "type": "Synthetic",
+      "code": "NG_TGP_Z4_300L_INDEX",
+      "description": "Natural Gas Tennessee Zone 4 300 Leg Daily Index vs Monthly Index",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-2861-72c6-ae03-72fadf920e30"
+    },
+    {
+      "type": "Synthetic",
+      "code": "NG_TGP_Z6_NORTH_BASIS",
+      "description": "Natural Gas Tennessee Zone 6 200 Leg North Basis vs Henry Hub",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-2862-7995-9b0d-c3f7fca14890"
+    },
+    {
+      "type": "Synthetic",
+      "code": "NG_TGP_Z6_NORTH_INDEX",
+      "description": "Natural Gas Tennessee Zone 6 200 Leg North Daily Index vs Monthly Index",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-2863-7b5f-9509-e73b234ed36b"
+    },
+    {
+      "type": "Synthetic",
+      "code": "NG_TGP_Z6_SOUTH_BASIS",
+      "description": "Natural Gas Tennessee Zone 6 200 Leg South Basis vs Henry Hub",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-2864-764e-af39-1eb7e0ad54d5"
+    },
+    {
+      "type": "Synthetic",
+      "code": "NG_TGP_Z6_SOUTH_INDEX",
+      "description": "Natural Gas Tennessee Zone 6 200 Leg South Daily Index vs Monthly Index",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-2865-7520-87b3-8c5745724618"
+    },
+    {
+      "type": "Synthetic",
+      "code": "NG_TGT_Z1_BASIS",
+      "description": "Natural Gas Texas Gas Zone 1 Basis vs Henry Hub",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-2866-76a3-a871-5ba2edc8d1ed"
+    },
+    {
+      "type": "Synthetic",
+      "code": "NG_TGT_Z1_INDEX",
+      "description": "Natural Gas Texas Gas Zone 1 Daily Index vs Monthly Index",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-2867-7c9d-a7ed-52ec6a00414e"
+    },
+    {
+      "type": "Synthetic",
+      "code": "NG_TRANSCO_165_BASIS",
+      "description": "Natural Gas Transco Station 165 Basis vs Henry Hub",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-2868-750b-be4c-77f70c8a8990"
+    },
+    {
+      "type": "Synthetic",
+      "code": "NG_TRANSCO_165_INDEX",
+      "description": "Natural Gas Transco Station 165 Daily Index vs Monthly Index",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-2869-78df-9fa0-149832840de3"
+    },
+    {
+      "type": "Synthetic",
+      "code": "NG_TRANSCO_30_BASIS",
+      "description": "Natural Gas Transco Station 30 Basis vs Henry Hub",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-286a-7127-8353-5aeeb1a9d859"
+    },
+    {
+      "type": "Synthetic",
+      "code": "NG_TRANSCO_30_INDEX",
+      "description": "Natural Gas Transco Station 30 Daily Index vs Monthly Index",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-286b-7ffe-beba-faf16d701d30"
+    },
+    {
+      "type": "Synthetic",
+      "code": "NG_TRANSCO_45_BASIS",
+      "description": "Natural Gas Transco Station 45 Basis vs Henry Hub",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-286c-784e-ad72-2191c0f78ad0"
+    },
+    {
+      "type": "Synthetic",
+      "code": "NG_TRANSCO_45_INDEX",
+      "description": "Natural Gas Transco Station 45 Daily Index vs Monthly Index",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-286d-74ec-818e-9a3f83b024ed"
+    },
+    {
+      "type": "Synthetic",
+      "code": "NG_TRANSCO_65_BASIS",
+      "description": "Natural Gas Transco Station 65 Basis vs Henry Hub",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-286e-76bc-aacf-49f583d08dbb"
+    },
+    {
+      "type": "Synthetic",
+      "code": "NG_TRANSCO_65_INDEX",
+      "description": "Natural Gas Transco Station 65 Daily Index vs Monthly Index",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-286f-7484-b0a1-95fe3d0b7b74"
+    },
+    {
+      "type": "Synthetic",
+      "code": "NG_TRANSCO_85_BASIS",
+      "description": "Natural Gas Transco Station 85 Basis vs Henry Hub",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-2870-76fd-b9b6-44687d7e22bf"
+    },
+    {
+      "type": "Synthetic",
+      "code": "NG_TRANSCO_85_INDEX",
+      "description": "Natural Gas Transco Station 85 Daily Index vs Monthly Index",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-2871-729b-b103-c0686c44f016"
+    },
+    {
+      "type": "Synthetic",
+      "code": "NG_TRANSCO_LEIDY_BASIS",
+      "description": "Natural Gas Transco Leidy Line Basis vs Henry Hub",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-2872-7b93-9a4d-1ee8435d7f3d"
+    },
+    {
+      "type": "Synthetic",
+      "code": "NG_TRANSCO_LEIDY_INDEX",
+      "description": "Natural Gas Transco Leidy Line Daily Index vs Monthly Index",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-2873-7975-89ff-b5476d7449cd"
+    },
+    {
+      "type": "Synthetic",
+      "code": "NG_TRANSCO_Z3_BASIS",
+      "description": "Natural Gas Transco Zone 3 Basis vs Henry Hub",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-2874-7421-98d3-8696f27771c2"
+    },
+    {
+      "type": "Synthetic",
+      "code": "NG_TRANSCO_Z3_INDEX",
+      "description": "Natural Gas Transco Zone 3 Daily Index vs Monthly Index",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-2875-706b-afda-ac0aaaaa365c"
+    },
+    {
+      "type": "Synthetic",
+      "code": "NG_TRANSCO_Z5S_BASIS",
+      "description": "Natural Gas Transco Zone 5 South Basis vs Henry Hub",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-2876-7a61-b08f-63c3f9d1092e"
+    },
+    {
+      "type": "Synthetic",
+      "code": "NG_TRANSCO_Z5S_INDEX",
+      "description": "Natural Gas Transco Zone 5 South Daily Index vs Monthly Index",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-2877-7e12-a747-03d2c6493309"
+    },
+    {
+      "type": "Synthetic",
+      "code": "NG_TRANSCO_Z5_BASIS",
+      "description": "Natural Gas Transco Zone 5 Basis vs Henry Hub",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-2878-7035-b0c9-6a781848d271"
+    },
+    {
+      "type": "Synthetic",
+      "code": "NG_TRANSCO_Z5_INDEX",
+      "description": "Natural Gas Transco Zone 5 Daily Index vs Monthly Index",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-2879-7f13-b5be-9900655085dd"
+    },
+    {
+      "type": "Synthetic",
+      "code": "NG_TRANSCO_Z6NNY_BASIS",
+      "description": "Natural Gas Transco Zone 6 non-NY Basis vs Henry Hub",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-287a-74bc-a204-6ea3a0ea5a51"
+    },
+    {
+      "type": "Synthetic",
+      "code": "NG_TRANSCO_Z6NNY_INDEX",
+      "description": "Natural Gas Transco Zone 6 non-NY Daily Index vs Monthly Index",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-287b-7563-b022-c314fd4f77ff"
+    },
+    {
+      "type": "Synthetic",
+      "code": "NG_TRANSCO_Z6NY_BASIS",
+      "description": "Natural Gas Transco Zone 6 NY Basis vs Henry Hub",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-287c-7f5c-8ac0-892ef6e51eb4"
+    },
+    {
+      "type": "Synthetic",
+      "code": "NG_TRANSCO_Z6NY_INDEX",
+      "description": "Natural Gas Transco Zone 6 NY Daily Index vs Monthly Index",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-287d-75a7-b48d-dc5784896fd5"
+    },
+    {
+      "type": "Synthetic",
+      "code": "NG_TRUNKLINE_LA_BASIS",
+      "description": "Natural Gas Trunkline Louisiana Basis vs Henry Hub",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-287e-7a90-8b08-e5b8bbb6b25a"
+    },
+    {
+      "type": "Synthetic",
+      "code": "NG_TRUNKLINE_Z1A_BASIS",
+      "description": "Natural Gas Trunkline Zone 1A Basis vs Henry Hub",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-287f-7467-9060-b61b56d4fb84"
+    },
+    {
+      "type": "Synthetic",
+      "code": "NG_TRUNKLINE_Z1A_INDEX",
+      "description": "Natural Gas Trunkline Zone 1A Daily Index vs Monthly Index",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-2880-7858-9a52-2c9a5d0746da"
+    },
+    {
+      "type": "Synthetic",
+      "code": "NG_WAHA_BASIS",
+      "description": "Natural Gas Waha Basis vs Henry Hub",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-2881-7013-917c-74e0f4d17d55"
+    },
+    {
+      "type": "Synthetic",
+      "code": "NG_WAHA_INDEX",
+      "description": "Natural Gas Waha Daily Index vs Monthly Index",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-2882-725d-939f-697a4421f2bf"
+    },
+    {
+      "type": "ReferenceRate",
+      "code": "NIBOR3M",
+      "description": "3-Month NIBOR",
+      "venue": "XXXX",
+      "quoteUnit": "PercentPerAnnum",
+      "provider": "Norwegian Fixed Income Benchmark Administrator",
+      "id": "01a25b0f-2883-706a-91d6-7d14cb45f89a"
+    },
+    {
+      "type": "ReferenceRate",
+      "code": "NOWA",
+      "description": "Norwegian Overnight Weighted Average",
+      "venue": "XXXX",
+      "quoteUnit": "PercentPerAnnum",
+      "provider": "Norges Bank",
+      "id": "01a25b0f-2884-77df-aa71-518cabd047e1"
+    },
+    {
+      "type": "Index",
+      "code": "NYFI_ASIA_NEUR",
+      "description": "NYSHEX Freight Index Asia to North Europe 40GP/HC",
+      "venue": "XXXX",
+      "quoteUnit": "Currency",
+      "provider": "NYSHEX",
+      "id": "01a25b0f-2885-7044-a3f3-e2b2c054499f"
+    },
+    {
+      "type": "Index",
+      "code": "NYFI_ASIA_USEC",
+      "description": "NYSHEX Freight Index Asia to US East Coast 40GP/HC",
+      "venue": "XXXX",
+      "quoteUnit": "Currency",
+      "provider": "NYSHEX",
+      "id": "01a25b0f-2886-7db8-b708-9cdeb1547d33"
+    },
+    {
+      "type": "Index",
+      "code": "NYFI_ASIA_USWC",
+      "description": "NYSHEX Freight Index Asia to US West Coast 40GP/HC",
+      "venue": "XXXX",
+      "quoteUnit": "Currency",
+      "provider": "NYSHEX",
+      "id": "01a25b0f-2887-7f9e-aa05-0195594da26c"
+    },
+    {
+      "type": "Index",
+      "code": "NYFI_NEUR_USEC",
+      "description": "NYSHEX Freight Index North Europe to US East Coast 40GP/HC",
+      "venue": "XXXX",
+      "quoteUnit": "Currency",
+      "provider": "NYSHEX",
+      "id": "01a25b0f-2888-78df-8d28-85693d8b5fb2"
+    },
+    {
+      "type": "Index",
+      "code": "NYSE_100_GTR",
+      "description": "NYSE 100 GTR Index",
+      "venue": "XXXX",
+      "quoteUnit": "Points",
+      "provider": "ICE Data Indices",
+      "id": "01a25b0f-2889-7302-aee9-7a2537d3f8b8"
+    },
+    {
+      "type": "Index",
+      "code": "NYSE_ASIA_TECH_30",
+      "description": "NYSE Asia Tech 30 Index",
+      "venue": "XXXX",
+      "quoteUnit": "Points",
+      "provider": "ICE Data Indices",
+      "id": "01a25b0f-288a-73b1-ad94-608bd2d68a5d"
+    },
+    {
+      "type": "Index",
+      "code": "NYSE_BIOTECHNOLOGY_GTR",
+      "description": "NYSE Biotechnology GTR Index",
+      "venue": "XXXX",
+      "quoteUnit": "Points",
+      "provider": "ICE Data Indices",
+      "id": "01a25b0f-288b-7daa-9cf6-de74e8471cff"
+    },
+    {
+      "type": "Index",
+      "code": "NYSE_FANG",
+      "description": "NYSE FANG+ Index",
+      "venue": "XXXX",
+      "quoteUnit": "Points",
+      "provider": "ICE Data Indices",
+      "id": "01a25b0f-288c-7e4e-baa1-a7cdbbc086d7"
+    },
+    {
+      "type": "Index",
+      "code": "NYSE_MANGOS_GTR",
+      "description": "NYSE MaNGoS+ GTR Index",
+      "venue": "XXXX",
+      "quoteUnit": "Points",
+      "provider": "ICE Data Indices",
+      "id": "01a25b0f-288d-7901-9fce-ed2890d2bf21"
+    },
+    {
+      "type": "Index",
+      "code": "NYSE_SEMICONDUCTOR_GTR",
+      "description": "NYSE Semiconductor GTR Index",
+      "venue": "XXXX",
+      "quoteUnit": "Points",
+      "provider": "ICE Data Indices",
+      "id": "01a25b0f-288e-7979-884d-282ee9bb65df"
+    },
+    {
+      "type": "Basket",
+      "code": "OAT_LONG_DB",
+      "description": "Long French Government Bond Futures Deliverable Basket",
+      "venue": "IFEU",
+      "quoteUnit": "PercentOfFace",
+      "provider": "ICE",
+      "id": "01a25b0f-288f-7957-bcaf-9028ffc38ecc"
+    },
+    {
+      "type": "Basket",
+      "code": "OAT_MEDIUM_DB",
+      "description": "Medium French Government Bond Futures Deliverable Basket",
+      "venue": "IFEU",
+      "quoteUnit": "PercentOfFace",
+      "provider": "ICE",
+      "id": "01a25b0f-2890-7bda-b540-f4929c8863c8"
+    },
+    {
+      "type": "Basket",
+      "code": "OAT_SHORT_DB",
+      "description": "Short French Government Bond Futures Deliverable Basket",
+      "venue": "IFEU",
+      "quoteUnit": "PercentOfFace",
+      "provider": "ICE",
+      "id": "01a25b0f-2891-7fba-b6e8-d75bf9e8deee"
+    },
+    {
+      "type": "Index",
+      "code": "ORNN_OCPI_B200",
+      "description": "Ornn Compute Price Index B200",
+      "venue": "XXXX",
+      "quoteUnit": "Currency",
+      "provider": "Ornn",
+      "id": "01a25b0f-2892-7f9e-8180-992d1073e623"
+    },
+    {
+      "type": "Index",
+      "code": "ORNN_OCPI_H100",
+      "description": "Ornn Compute Price Index H100",
+      "venue": "XXXX",
+      "quoteUnit": "Currency",
+      "provider": "Ornn",
+      "id": "01a25b0f-2893-7aa9-ac83-ccec2be6d6db"
+    },
+    {
+      "type": "Synthetic",
+      "code": "PARAXYLENE_CFR_CN_VS_NAPHTHA_CF_JP",
+      "description": "Paraxylene CFR Taiwan/China vs Naphtha C+F Japan Cargoes",
+      "venue": "IFEU",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-2894-7005-aee8-5aa908c01f47"
+    },
+    {
+      "type": "Index",
+      "code": "PJM_DAILY_LOAD",
+      "description": "PJM Daily Load",
+      "venue": "XXXX",
+      "quoteUnit": "Points",
+      "provider": "PJM Interconnection",
+      "id": "01a25b0f-2895-7d98-92e9-2770938d12d5"
+    },
+    {
+      "type": "Index",
+      "code": "PLATTS_CLEAN_AG_JP",
+      "description": "Platts Clean Freight Arab Gulf to Japan",
+      "venue": "XXXX",
+      "quoteUnit": "Currency",
+      "provider": "S&P Global Platts",
+      "id": "01a25b0f-2896-7702-91f4-0038d388035e"
+    },
+    {
+      "type": "Index",
+      "code": "PLATTS_CLEAN_AG_JP_75KT",
+      "description": "Platts Clean Freight Arab Gulf to Japan 75kt",
+      "venue": "XXXX",
+      "quoteUnit": "Currency",
+      "provider": "S&P Global Platts",
+      "id": "01a25b0f-2897-76e3-a8ae-33942df8d170"
+    },
+    {
+      "type": "Index",
+      "code": "PLATTS_CLEAN_GOO_JP_75KT",
+      "description": "Platts Clean Freight Gulf Of Oman to Japan 75kt",
+      "venue": "XXXX",
+      "quoteUnit": "Currency",
+      "provider": "S&P Global Platts",
+      "id": "01a25b0f-2898-788a-a79b-39035ce51dec"
+    },
+    {
+      "type": "Index",
+      "code": "PLATTS_CLEAN_UKC_USAC",
+      "description": "Platts Clean Freight UK Continent to US Atlantic Coast",
+      "venue": "XXXX",
+      "quoteUnit": "Currency",
+      "provider": "S&P Global Platts",
+      "id": "01a25b0f-2899-70f0-bd21-85cbe21b7713"
+    },
+    {
+      "type": "Index",
+      "code": "PLATTS_CLEAN_USGC_UKC",
+      "description": "Platts Clean Freight US Gulf Coast to UK Continent",
+      "venue": "XXXX",
+      "quoteUnit": "Currency",
+      "provider": "S&P Global Platts",
+      "id": "01a25b0f-289a-7d32-ae4d-bdb513f26c0a"
+    },
+    {
+      "type": "Index",
+      "code": "PLATTS_CLEAN_XMED",
+      "description": "Platts Clean Freight Cross Mediterranean",
+      "venue": "XXXX",
+      "quoteUnit": "Currency",
+      "provider": "S&P Global Platts",
+      "id": "01a25b0f-289b-7da2-b7a0-615565e73eda"
+    },
+    {
+      "type": "Index",
+      "code": "PLATTS_DIRTY_AG_CHN",
+      "description": "Platts Dirty Freight Persian Gulf to China",
+      "venue": "XXXX",
+      "quoteUnit": "Currency",
+      "provider": "S&P Global Platts",
+      "id": "01a25b0f-289c-7ca2-bc74-208789d81845"
+    },
+    {
+      "type": "Index",
+      "code": "PLATTS_DIRTY_BRA_CHN",
+      "description": "Platts Dirty Freight Brazil to China",
+      "venue": "XXXX",
+      "quoteUnit": "Currency",
+      "provider": "S&P Global Platts",
+      "id": "01a25b0f-289d-7778-89d8-3f152910dc20"
+    },
+    {
+      "type": "Index",
+      "code": "PLATTS_DIRTY_GUY_UKC",
+      "description": "Platts Dirty Freight Guyana to UK Continent",
+      "venue": "XXXX",
+      "quoteUnit": "Currency",
+      "provider": "S&P Global Platts",
+      "id": "01a25b0f-289e-791e-a229-67f9d4d29ada"
+    },
+    {
+      "type": "Index",
+      "code": "PLATTS_DIRTY_USGC_UKC_EXCLUDING_EU_ETS_XETS",
+      "description": "Platts Dirty Freight USGC to UK Continent (Excluding EU ETS)",
+      "venue": "XXXX",
+      "quoteUnit": "Currency",
+      "provider": "S&P Global Platts",
+      "id": "01a25b0f-289f-76aa-a750-768a2c12a16d"
+    },
+    {
+      "type": "Index",
+      "code": "PLATTS_DIRTY_USGC_UKC_VLCC",
+      "description": "Platts Dirty Freight USGC to UK Continent VLCC",
+      "venue": "XXXX",
+      "quoteUnit": "Currency",
+      "provider": "S&P Global Platts",
+      "id": "01a25b0f-28a0-7c85-94c1-3dcda29b90c4"
+    },
+    {
+      "type": "Index",
+      "code": "PLATTS_DIRTY_VAN_CHN",
+      "description": "Platts Dirty Freight Vancouver to China",
+      "venue": "XXXX",
+      "quoteUnit": "Currency",
+      "provider": "S&P Global Platts",
+      "id": "01a25b0f-28a1-7b94-af84-e7505d538e79"
+    },
+    {
+      "type": "Index",
+      "code": "PLATTS_DIRTY_VAN_USWC_AFRAMAX",
+      "description": "Platts Dirty Freight Vancouver to US West Coast Aframax",
+      "venue": "XXXX",
+      "quoteUnit": "Currency",
+      "provider": "S&P Global Platts",
+      "id": "01a25b0f-28a2-75e6-b429-01488191d67f"
+    },
+    {
+      "type": "Index",
+      "code": "PLATTS_DIRTY_WAF_UKC",
+      "description": "Platts Dirty Freight West Africa to UK-Continent",
+      "venue": "XXXX",
+      "quoteUnit": "Currency",
+      "provider": "S&P Global Platts",
+      "id": "01a25b0f-28a3-7d52-ae60-07ab50f26158"
+    },
+    {
+      "type": "Index",
+      "code": "PLATTS_DIRTY_XUKC",
+      "description": "Platts Dirty Freight Cross-UKC",
+      "venue": "XXXX",
+      "quoteUnit": "Currency",
+      "provider": "S&P Global Platts",
+      "id": "01a25b0f-28a4-710a-b5a6-ac6c08fbfc08"
+    },
+    {
+      "type": "Synthetic",
+      "code": "PROPANEARA_BRENT_CRACK",
+      "description": "Propane, CIF ARA vs Brent",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-28a5-70a9-b8e1-7e115efdb2b7"
+    },
+    {
+      "type": "Synthetic",
+      "code": "PROPANEARA_VS_NAPHTHA_CIF_NWE",
+      "description": "Propane, CIF ARA vs Naphtha CIF NWE Cargoes",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-28a6-7c37-8109-ffff2263b93e"
+    },
+    {
+      "type": "Synthetic",
+      "code": "PROPANECP_BRENT_CRACK",
+      "description": "Propane, Saudi CP vs Brent",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-28a7-791b-be5d-5e65d1222999"
+    },
+    {
+      "type": "Synthetic",
+      "code": "PROPANEFEI_BRENT_CRACK",
+      "description": "Propane, Far East Index (AFEI) vs Brent",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-28a8-7783-b9de-276db78bab8f"
+    },
+    {
+      "type": "Synthetic",
+      "code": "PROPANEFEI_VS_NAPHTHA_CF_JP",
+      "description": "Propane, Far East Index (AFEI) vs Naphtha C+F Japan Cargoes",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-28a9-70f0-b1de-5968cf11a897"
+    },
+    {
+      "type": "Synthetic",
+      "code": "PROPANEFEI_VS_PROPANEARA",
+      "description": "Propane, Far East Index (AFEI) vs Propane, CIF ARA",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-28aa-7ad4-a880-6be28272b848"
+    },
+    {
+      "type": "Synthetic",
+      "code": "PROPANEFEI_VS_PROPANECP",
+      "description": "Propane, Far East Index (AFEI) vs Propane, Saudi CP",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-28ab-7f6b-a29f-ea8c0f2f63be"
+    },
+    {
+      "type": "Synthetic",
+      "code": "PROPANEMBNTET_VS_PROPANEARA",
+      "description": "Propane, Mt. Belvieu Non-TET vs Propane, CIF ARA",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-28ac-775f-be1b-930401067ff2"
+    },
+    {
+      "type": "Synthetic",
+      "code": "PROPANEMBNTET_VS_PROPANEFEI",
+      "description": "Propane, Mt. Belvieu Non-TET vs Propane, Far East Index (AFEI)",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-28ad-7f01-a87c-8fa33f289168"
+    },
+    {
+      "type": "Synthetic",
+      "code": "PROPANEMBTET_VS_PROPANEARA",
+      "description": "Propane, Mt. Belvieu TET vs Propane, CIF ARA",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-28ae-7dee-ae58-d54250ad5d90"
+    },
+    {
+      "type": "Synthetic",
+      "code": "PROPANEMBTET_VS_PROPANEFEI",
+      "description": "Propane, Mt. Belvieu TET vs Propane, Far East Index (AFEI)",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-28af-7db6-8169-55a6f7f5d009"
+    },
+    {
+      "type": "Synthetic",
+      "code": "PROPANEMBTET_WTI_CRACK",
+      "description": "Propane, Mt. Belvieu TET vs WTI",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-28b0-75d6-9e22-a84d94ae1eee"
+    },
+    {
+      "type": "Synthetic",
+      "code": "PUL10_FOB_MED_VS_EBOBNONOXY_FOB_ARA",
+      "description": "Premium Unleaded Gasoline 10ppm FOB Med Cargoes vs Eurobob Non-Oxy FOB Rotterdam Barges",
+      "venue": "IFEU",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-28b1-7617-b571-02b409f8807a"
+    },
+    {
+      "type": "Synthetic",
+      "code": "PUL10_FOB_MED_VS_EBOBOXY_FOB_ARA",
+      "description": "Premium Unleaded Gasoline 10ppm FOB Med Cargoes vs Eurobob Oxy FOB Rotterdam Barges",
+      "venue": "IFEU",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-28b2-732e-8a86-f607c2b9c1fe"
+    },
+    {
+      "type": "Synthetic",
+      "code": "PUL10_FOB_MED_VS_EBOBOXY_FOB_NWE",
+      "description": "Premium Unleaded Gasoline 10ppm FOB Med Cargoes vs Eurobob Oxy Gasoline NWE FOB Barges",
+      "venue": "IFEU",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-28b3-7f31-94d5-ce36acc5a8ee"
+    },
+    {
+      "type": "Synthetic",
+      "code": "RBOBGC_VS_RBOB",
+      "description": "USGC RBOB vs RBOB Gasoline",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-28b4-703b-86ce-a0a9fad697cb"
+    },
+    {
+      "type": "Synthetic",
+      "code": "RBOB_BRENT_CRACK",
+      "description": "RBOB Gasoline vs Brent",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-28b5-77a1-a8a5-5356b56e7f92"
+    },
+    {
+      "type": "Synthetic",
+      "code": "RBOB_VS_EBOBNONOXY_FOB_ARA",
+      "description": "RBOB Gasoline vs Eurobob Non-Oxy FOB Rotterdam Barges",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-28b6-749a-bd07-70bf7a1e7d2e"
+    },
+    {
+      "type": "Synthetic",
+      "code": "RBOB_VS_EBOBOXY_FOB_ARA",
+      "description": "RBOB Gasoline vs Eurobob Oxy FOB Rotterdam Barge",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-28b7-728b-b36b-419d7440c927"
+    },
+    {
+      "type": "Synthetic",
+      "code": "RBOB_VS_EBOBOXY_FOB_NWE",
+      "description": "RBOB Gasoline vs Eurobob Oxy Gasoline NWE FOB Barges",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-28b8-782b-b3e6-aef7286a8d88"
+    },
+    {
+      "type": "Synthetic",
+      "code": "RBOB_WTI_CRACK",
+      "description": "RBOB Gasoline vs WTI",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-28b9-758f-82a6-20f796843c48"
+    },
+    {
+      "type": "Synthetic",
+      "code": "RD_LA_VS_ULSD",
+      "description": "Los Angeles Renewable Diesel vs Heating Oil",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-28ba-74fc-8db2-590a2942415b"
+    },
+    {
+      "type": "Synthetic",
+      "code": "RIND4_VS_RIND6",
+      "description": "D4 RINs vs D6 RINs",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-28bb-7c39-9634-52ef495399c2"
+    },
+    {
+      "type": "Synthetic",
+      "code": "RME_FOB_ARA_VS_GASOIL",
+      "description": "Biodiesel RME FOB ARA Range (RED Compliant) vs Low Sulphur Gasoil",
+      "venue": "IFEU",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-28bc-7f17-abaf-89768c853b4d"
+    },
+    {
+      "type": "Synthetic",
+      "code": "SAF_FOB_ARA_VS_GASOIL",
+      "description": "SAF FOB ARA Range (RED Compliant) vs Low Sulphur Gasoil",
+      "venue": "IFEU",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-28bd-729c-b9d7-cc07547e815b"
+    },
+    {
+      "type": "Synthetic",
+      "code": "SAF_LA_VS_ULSD",
+      "description": "Los Angeles Sustainable Aviation Fuel vs Heating Oil",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-28be-7257-bb84-38d9986d37ea"
+    },
+    {
+      "type": "ReferenceRate",
+      "code": "SARON",
+      "description": "Swiss Average Rate Overnight",
+      "venue": "XXXX",
+      "quoteUnit": "PercentPerAnnum",
+      "provider": "SIX",
+      "id": "01a25b0f-28bf-7750-bf17-9dd81ef52319"
+    },
+    {
+      "type": "Synthetic",
+      "code": "SGC_VS_WTI",
+      "description": "SGC vs WTI",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-28c0-7844-89d9-2bd1b4ee195d"
+    },
+    {
+      "type": "Synthetic",
+      "code": "SGC_VS_WTIHOU",
+      "description": "SGC vs HOU",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-28c1-763b-8d90-d1e0493a98cb"
+    },
+    {
+      "type": "ReferenceRate",
+      "code": "SONIA",
+      "description": "Sterling Overnight Index Average",
+      "venue": "XXXX",
+      "quoteUnit": "PercentPerAnnum",
+      "provider": "Bank of England",
+      "id": "01a25b0f-28c2-7d9f-974a-d31c54c10054"
+    },
+    {
+      "type": "Index",
+      "code": "SPARK25S",
+      "description": "Spark25S LNG Freight Rate",
+      "venue": "XXXX",
+      "quoteUnit": "Currency",
+      "provider": "Spark Commodities",
+      "id": "01a25b0f-28c3-7776-8d68-ff06f970e561"
+    },
+    {
+      "type": "Index",
+      "code": "SPARK30S",
+      "description": "Spark30S LNG Freight Rate",
+      "venue": "XXXX",
+      "quoteUnit": "Currency",
+      "provider": "Spark Commodities",
+      "id": "01a25b0f-28c4-74e0-80e4-2a69f01f6936"
+    },
+    {
+      "type": "ReferenceRate",
+      "code": "STIBOR3M",
+      "description": "3-Month STIBOR",
+      "venue": "XXXX",
+      "quoteUnit": "PercentPerAnnum",
+      "provider": "Swedish Financial Benchmark Facility",
+      "id": "01a25b0f-28c5-73a4-ba9c-9335df9c0098"
+    },
+    {
+      "type": "ReferenceRate",
+      "code": "TONA",
+      "description": "Tokyo Overnight Average Rate",
+      "venue": "XXXX",
+      "quoteUnit": "PercentPerAnnum",
+      "provider": "Bank of Japan",
+      "id": "01a25b0f-28c6-7b83-80f0-3c0ebaaadecf"
+    },
+    {
+      "type": "Synthetic",
+      "code": "UCOME_FOB_ARA_VS_GASOIL",
+      "description": "UCOME FOB ARA Range (RED Compliant) vs Low Sulphur Gasoil",
+      "venue": "IFEU",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-28c7-79db-aa2f-f62b4c83382d"
+    },
+    {
+      "type": "Synthetic",
+      "code": "ULSD62_VS_ULSD",
+      "description": "62-Grade NYH ULSD vs Heating Oil",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-28c8-74aa-9ffc-08d85f11a77a"
+    },
+    {
+      "type": "Synthetic",
+      "code": "ULSDGC_VS_JET_USGC",
+      "description": "Gulf Coast ULSD vs Gulf Coast Jet Fuel",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-28c9-7769-86db-b42e06c44f0f"
+    },
+    {
+      "type": "Synthetic",
+      "code": "ULSDGC_VS_ULSD",
+      "description": "Gulf Coast ULSD vs Heating Oil",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-28ca-7450-9cd6-014e1aa60f60"
+    },
+    {
+      "type": "Synthetic",
+      "code": "ULSDGRP3_VS_ULSD",
+      "description": "Group 3 ULSD vs Heating Oil",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-28cb-7592-9003-f81c6ffaf75b"
+    },
+    {
+      "type": "Synthetic",
+      "code": "ULSD_BRENT_CRACK",
+      "description": "Heating Oil vs Brent",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-28cc-7c63-b437-9277a1dd0e7a"
+    },
+    {
+      "type": "Synthetic",
+      "code": "ULSD_VS_GASOIL",
+      "description": "Heating Oil vs Low Sulphur Gasoil",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-28cd-7e36-952b-4d062d50adee"
+    },
+    {
+      "type": "Synthetic",
+      "code": "ULSD_VS_WTIAGC",
+      "description": "NYH ULSHO vs Midland WTI American Gulf Coast",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-28ce-7174-9f62-e749f74e8655"
+    },
+    {
+      "type": "Synthetic",
+      "code": "ULSD_WTI_CRACK",
+      "description": "Heating Oil vs WTI",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-28cf-7c54-be1a-e800c4997f94"
+    },
+    {
+      "type": "Synthetic",
+      "code": "UNITYGOLD_VS_DATEDBRENT",
+      "description": "Unity Gold Crude Oil vs Dated Brent",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-28d0-73b0-9339-eb2c93cef8fd"
+    },
+    {
+      "type": "Synthetic",
+      "code": "UNL87GC_VS_RBOB",
+      "description": "Gulf Coast Unl 87 Gasoline Prompt Pipeline vs RBOB Gasoline",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-28d1-7fdc-8f13-fcdb4847dc04"
+    },
+    {
+      "type": "Synthetic",
+      "code": "URALSMED_VS_DATEDBRENT",
+      "description": "Urals Med vs Dated Brent",
+      "venue": "IFEU",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-28d2-7cdb-8196-5a072e6e7e48"
+    },
+    {
+      "type": "Synthetic",
+      "code": "URALSNORTH_VS_DATEDBRENT",
+      "description": "Urals North vs Dated Brent",
+      "venue": "IFEU",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-28d3-76c2-99fe-f2b7495c2291"
+    },
+    {
+      "type": "Synthetic",
+      "code": "USD_SWAPNOTE_10Y",
+      "description": "10-Year USD Swapnote Notional Bond",
+      "venue": "IFEU",
+      "quoteUnit": "PercentOfFace",
+      "provider": "ICE",
+      "id": "01a25b0f-28d4-7007-9295-e39dc1b013f4"
+    },
+    {
+      "type": "Synthetic",
+      "code": "USD_SWAPNOTE_2Y",
+      "description": "2-Year USD Swapnote Notional Bond",
+      "venue": "IFEU",
+      "quoteUnit": "PercentOfFace",
+      "provider": "ICE",
+      "id": "01a25b0f-28d5-7349-bbdd-14e524c40142"
+    },
+    {
+      "type": "Synthetic",
+      "code": "USD_SWAPNOTE_30Y",
+      "description": "30-Year USD Swapnote Notional Bond",
+      "venue": "IFEU",
+      "quoteUnit": "PercentOfFace",
+      "provider": "ICE",
+      "id": "01a25b0f-28d6-763c-b249-bbb5b1283f98"
+    },
+    {
+      "type": "Synthetic",
+      "code": "USD_SWAPNOTE_5Y",
+      "description": "5-Year USD Swapnote Notional Bond",
+      "venue": "IFEU",
+      "quoteUnit": "PercentOfFace",
+      "provider": "ICE",
+      "id": "01a25b0f-28d7-7e5e-9dfb-21c41b4e73d3"
+    },
+    {
+      "type": "Synthetic",
+      "code": "VLSFO_FOB_ARA_BRENT_CRACK",
+      "description": "Marine Fuel 0.5% FOB Rotterdam Barges vs Brent",
+      "venue": "IFEU",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-28d8-7d14-8a85-6514a5b1317c"
+    },
+    {
+      "type": "Synthetic",
+      "code": "VLSFO_FOB_ARA_VS_FO1_FOB_NWE",
+      "description": "Marine Fuel 0.5% FOB Rotterdam Barges vs Fuel Oil 1% FOB NWE Cargoes",
+      "venue": "IFEU",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-28d9-7cb9-b1e8-6cbaa6ba0a67"
+    },
+    {
+      "type": "Synthetic",
+      "code": "VLSFO_FOB_ARA_VS_FO35_FOB_ARA",
+      "description": "Marine Fuel 0.5% FOB Rotterdam Barges vs 3.5% FOB Rotterdam Barges",
+      "venue": "IFEU",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-28da-711c-82ab-4a71683b57d7"
+    },
+    {
+      "type": "Synthetic",
+      "code": "VLSFO_FOB_ARA_VS_GASOIL",
+      "description": "Marine Fuel 0.5% FOB Rotterdam Barges vs Low Sulphur Gasoil",
+      "venue": "IFEU",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-28db-7ca9-88f7-375a47ca9de6"
+    },
+    {
+      "type": "Synthetic",
+      "code": "VLSFO_FOB_MED_VS_VLSFO_FOB_ARA",
+      "description": "Marine Fuel 0.5% FOB Med Cargoes vs Marine Fuel 0.5% FOB Rotterdam Barges",
+      "venue": "IFEU",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-28dc-72d3-b59b-756e36c24425"
+    },
+    {
+      "type": "Synthetic",
+      "code": "VLSFO_FOB_SG_BRENT_CRACK",
+      "description": "Marine Fuel 0.5% FOB Singapore vs Brent",
+      "venue": "IFEU",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-28dd-70ba-9ba1-4fb6948f720a"
+    },
+    {
+      "type": "Synthetic",
+      "code": "VLSFO_FOB_SG_VS_FO380_SG",
+      "description": "Marine Fuel 0.5% FOB Singapore vs 380 CST Singapore",
+      "venue": "IFEU",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-28de-72bf-bd83-c4f1771c3b83"
+    },
+    {
+      "type": "Synthetic",
+      "code": "VLSFO_FOB_SG_VS_GASOIL10_SG",
+      "description": "Marine Fuel 0.5% FOB Singapore vs Singapore Gasoil",
+      "venue": "IFEU",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-28df-77c3-bf82-74236b692106"
+    },
+    {
+      "type": "Synthetic",
+      "code": "VLSFO_FOB_SG_VS_VLSFO_FOB_ARA",
+      "description": "Marine Fuel 0.5% FOB Singapore vs Marine Fuel 0.5% FOB Rotterdam Barges",
+      "venue": "IFEU",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-28e0-7106-b424-bb448d5e9e2e"
+    },
+    {
+      "type": "Synthetic",
+      "code": "VLSFO_FOB_USGC_BRENT_CRACK",
+      "description": "Marine Fuel 0.5% FOB USGC Barges vs Brent Crude",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-28e1-70b2-95b9-dd1523917c8c"
+    },
+    {
+      "type": "Synthetic",
+      "code": "VLSFO_FOB_USGC_VS_GASOIL",
+      "description": "Marine Fuel 0.5% FOB USGC vs Low Sulphur Gasoil",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-28e2-7d9a-a634-1f7afba56ec1"
+    },
+    {
+      "type": "Synthetic",
+      "code": "VLSFO_FOB_USGC_VS_HSFO_USGC",
+      "description": "Marine Fuel 0.5% FOB USGC Barges vs USGC HSFO",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-28e3-71f8-af55-144238f278ab"
+    },
+    {
+      "type": "Synthetic",
+      "code": "VLSFO_FOB_USGC_VS_VLSFO_FOB_ARA",
+      "description": "Marine Fuel 0.5% FOB USGC Barges vs Marine Fuel 0.5% FOB Rotterdam Barges",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-28e4-71a8-83f7-f9c3a4b7319e"
+    },
+    {
+      "type": "Synthetic",
+      "code": "VLSFO_USAC_VS_VLSFO_FOB_USGC",
+      "description": "Marine Fuel 0.5% Delivered US Atlantic Coast Barges vs Marine Fuel 0.5% FOB USGC Barges",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-28e5-7712-afeb-c75de04a75f9"
+    },
+    {
+      "type": "Synthetic",
+      "code": "VLSFO_USGC_BRENT_CRACK",
+      "description": "Marine Fuel 0.5% USGC Barges vs Brent Crude",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-28e6-7692-b20d-4fbb70de0c41"
+    },
+    {
+      "type": "Synthetic",
+      "code": "VLSFO_USGC_VS_VLSFO_FOB_ARA",
+      "description": "Marine Fuel 0.5% USGC Barges vs Marine Fuel 0.5% FOB Rotterdam Barges",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-28e7-7b02-aa71-0a49418485e1"
+    },
+    {
+      "type": "Synthetic",
+      "code": "WCSCUSHING_DIFF",
+      "description": "WCS (Cushing) Crude Oil",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-28e8-738f-9c86-9ead7dec71c9"
+    },
+    {
+      "type": "Synthetic",
+      "code": "WCSHOUSTON_DIFF",
+      "description": "WCS (Houston) Crude Oil",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-28e9-7903-bbf9-e650ece8a391"
+    },
+    {
+      "type": "Synthetic",
+      "code": "WTIAGC_VS_BRENT",
+      "description": "Midland WTI American Gulf Coast vs Brent",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-28ea-734b-8bc4-968c50a1bb11"
+    },
+    {
+      "type": "Synthetic",
+      "code": "WTIAGC_VS_DUBAI",
+      "description": "Midland WTI American Gulf Coast vs Dubai",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-28eb-7fa5-90d8-9a6ea25ecd98"
+    },
+    {
+      "type": "Synthetic",
+      "code": "WTIAGC_VS_WTI",
+      "description": "ICE Midland WTI American Gulf Coast vs WTI",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-28ec-7fdd-838b-1b7a6135c62d"
+    },
+    {
+      "type": "Synthetic",
+      "code": "WTICC_VS_WTIHOU",
+      "description": "Midland del Corpus Christi vs HOU",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-28ed-7585-b11a-d09d89d25d54"
+    },
+    {
+      "type": "Synthetic",
+      "code": "WTICMA_DIFF",
+      "description": "WTI CMA",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-28ee-7952-a2e7-225f7a5d8ad3"
+    },
+    {
+      "type": "Synthetic",
+      "code": "WTIEXBASIN_VS_WTIHOU",
+      "description": "WTI ex-Basin vs HOU",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-28ef-7ea4-9b8f-4a9fd01effa9"
+    },
+    {
+      "type": "Synthetic",
+      "code": "WTIHOU_VS_DATEDBRENT",
+      "description": "WTI Houston vs Dated Brent",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-28f0-72d6-960b-92b0a1f80ba9"
+    },
+    {
+      "type": "Synthetic",
+      "code": "WTIHOU_VS_WTI",
+      "description": "WTI Houston vs WTI",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-28f1-76d9-a8eb-894c417d2190"
+    },
+    {
+      "type": "Synthetic",
+      "code": "WTIHOU_VS_WTIMID",
+      "description": "WTI Houston vs WTI Midland",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-28f2-7d2e-b220-2c2031b4c0a1"
+    },
+    {
+      "type": "Synthetic",
+      "code": "WTIMIDVWA_VS_WTIHOU",
+      "description": "WTI Midland VWA vs HOU",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-28f3-74b6-a5bb-5a0ee5fb0837"
+    },
+    {
+      "type": "Synthetic",
+      "code": "WTIMID_VS_DATEDBRENT",
+      "description": "WTI Midland (DAP Augusta) vs Dated Brent",
+      "venue": "IFEU",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-28f4-7827-a66a-036e0c655459"
+    },
+    {
+      "type": "Synthetic",
+      "code": "WTIMID_VS_DATEDBRENT",
+      "description": "Midland WTI vs Dated Brent",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-28f5-7603-b2b7-128531b3dff5"
+    },
+    {
+      "type": "Synthetic",
+      "code": "WTIMID_VS_WTI",
+      "description": "WTI Midland vs WTI",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-28f6-7892-b716-2003809db892"
+    },
+    {
+      "type": "Synthetic",
+      "code": "WTIMID_VS_WTIHOU",
+      "description": "Midland WTI vs HOU",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-28f7-7a10-966f-55fd12d1bb00"
+    },
+    {
+      "type": "Synthetic",
+      "code": "WTINED_VS_WTIHOU",
+      "description": "WTI Nederland vs HOU",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-28f8-71ed-ac62-67d72d70218a"
+    },
+    {
+      "type": "Synthetic",
+      "code": "WTISTJAMES_VS_WTIHOU",
+      "description": "WTI St. James vs HOU",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-28f9-7126-97cf-91be71ccd1ca"
+    },
+    {
+      "type": "Synthetic",
+      "code": "WTIXPIPE_VS_WTI",
+      "description": "X-Pipe Midland WTI vs WTI",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-28fa-7fe0-be8d-3a6a2a500305"
+    },
+    {
+      "type": "Synthetic",
+      "code": "WTI_VS_BRENT",
+      "description": "WTI vs Brent",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-28fb-7fc8-96cd-0f81b86b12dd"
+    },
+    {
+      "type": "Synthetic",
+      "code": "WTL_VS_WTI",
+      "description": "WTL Midland vs WTI",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-28fc-77e6-ab3e-3ef775911df3"
+    },
+    {
+      "type": "Synthetic",
+      "code": "WTL_VS_WTIHOU",
+      "description": "Midland WTL vs HOU",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-28fd-75c0-b370-ad87ef85df56"
+    },
+    {
+      "type": "Synthetic",
+      "code": "WTS_VS_WTI",
+      "description": "WTS vs WTI",
+      "venue": "IFUS",
+      "quoteUnit": "Currency",
+      "provider": "ICE",
+      "id": "01a25b0f-28fe-7f73-970b-e9b30919ed3b"
+    },
+    {
+      "type": "ReferenceRate",
+      "code": "ZARONIA",
+      "description": "South African Rand Overnight Index Average",
+      "venue": "XXXX",
+      "quoteUnit": "PercentPerAnnum",
+      "provider": "South African Reserve Bank",
+      "id": "01a25b0f-28ff-7584-9fc9-fca523028cdc"
     }
   ]
 }

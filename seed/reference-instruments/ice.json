@@ -1,0 +1,23 @@
+{
+  "$schema": "../../schema/reference-instruments.schema.json",
+  "instruments": [
+    {
+      "id": "01a25a47-e372-720a-8515-0e73b98db2bc",
+      "type": "Index",
+      "code": "MCX",
+      "description": "FTSE 250 Index",
+      "venue": "XXXX",
+      "quoteUnit": "Points",
+      "provider": "FTSE Russell"
+    },
+    {
+      "id": "01a25a47-e372-7a00-9fb6-534c243b5fac",
+      "type": "Index",
+      "code": "UKX",
+      "description": "FTSE 100 Index",
+      "venue": "XXXX",
+      "quoteUnit": "Points",
+      "provider": "FTSE Russell"
+    }
+  ]
+}
