@@ -1559,6 +1559,51 @@
       }
     },
     {
+      "id": "01a25fec-3981-7108-b37d-a59003855b9a",
+      "code": "AS7",
+      "name": "MSCI Australia NTR Index Future",
+      "venue": "IFUS",
+      "quoteUnit": "Points",
+      "quoteAsset": "USD",
+      "settlementMethod": "Cash",
+      "underlying": {
+        "reference": {
+          "code": "MSCI_AUSTRALIA_NTR",
+          "venue": "XXXX"
+        }
+      }
+    },
+    {
+      "id": "01a25fec-3981-733d-ac8c-79c1fd2b5435",
+      "code": "ASI",
+      "name": "MSCI AC Asia ex Japan NTR  Index Future",
+      "venue": "IFUS",
+      "quoteUnit": "Points",
+      "quoteAsset": "USD",
+      "settlementMethod": "Cash",
+      "underlying": {
+        "reference": {
+          "code": "MSCI_ACWI_ASIA_EX_JAPAN_NTR",
+          "venue": "XXXX"
+        }
+      }
+    },
+    {
+      "id": "01a25fec-3982-705f-b7c9-7dc0535f20ca",
+      "code": "ASN",
+      "name": "MSCI Emerging Markets Asia (NTR) Index Futures",
+      "venue": "IFUS",
+      "quoteUnit": "Points",
+      "quoteAsset": "USD",
+      "settlementMethod": "Cash",
+      "underlying": {
+        "reference": {
+          "code": "MSCI_EM_ASIA_NTR",
+          "venue": "XXXX"
+        }
+      }
+    },
+    {
       "id": "01a25b10-433b-763d-90fa-abe803cde80c",
       "code": "ASS",
       "name": "AB NIT Swing Future",
@@ -1660,6 +1705,21 @@
         "reference": {
           "code": "WTS_VS_WTI",
           "venue": "IFUS"
+        }
+      }
+    },
+    {
+      "id": "01a25fec-3982-7634-b1ca-edce688f3728",
+      "code": "AWN",
+      "name": "MSCI All Country World Ex-US Net Total Return (NTR) Index Future",
+      "venue": "IFUS",
+      "quoteUnit": "Points",
+      "quoteAsset": "USD",
+      "settlementMethod": "Cash",
+      "underlying": {
+        "reference": {
+          "code": "MSCI_ACWI_EX_US_NTR",
+          "venue": "XXXX"
         }
       }
     },
@@ -3722,6 +3782,21 @@
       }
     },
     {
+      "id": "01a25fec-3982-7d2b-9f1f-c35b554d529f",
+      "code": "CHH",
+      "name": "MSCI China NTR Index Future",
+      "venue": "IFUS",
+      "quoteUnit": "Points",
+      "quoteAsset": "USD",
+      "settlementMethod": "Cash",
+      "underlying": {
+        "reference": {
+          "code": "MSCI_CHINA_NTR",
+          "venue": "XXXX"
+        }
+      }
+    },
+    {
       "id": "01a25b10-4346-7ffa-9264-44d1c10bbacc",
       "code": "CHI",
       "name": "MSCI Chile NTR Index Future",
@@ -5693,6 +5768,81 @@
       }
     },
     {
+      "id": "01a25fec-3982-79da-b656-b53354e7f910",
+      "code": "DM2",
+      "name": "MSCI EAFE Selection NTR Index Daily Future",
+      "venue": "IFUS",
+      "quoteUnit": "Points",
+      "quoteAsset": "USD",
+      "settlementMethod": "Cash",
+      "underlying": {
+        "reference": {
+          "code": "MSCI_EAFE_SEL_NTR",
+          "venue": "XXXX"
+        }
+      }
+    },
+    {
+      "id": "01a25fec-3982-7d80-ad6d-2f0b50f4b3e6",
+      "code": "DM3",
+      "name": "MSCI Europe Selection NTR USD Index Daily Future",
+      "venue": "IFUS",
+      "quoteUnit": "Points",
+      "quoteAsset": "USD",
+      "settlementMethod": "Cash",
+      "underlying": {
+        "reference": {
+          "code": "MSCI_EUROPE_SEL_NTR_USD",
+          "venue": "XXXX"
+        }
+      }
+    },
+    {
+      "id": "01a25fec-3982-7a95-9722-a8501f23170d",
+      "code": "DM4",
+      "name": "MSCI USA Selection GTR Index Daily Future",
+      "venue": "IFUS",
+      "quoteUnit": "Points",
+      "quoteAsset": "USD",
+      "settlementMethod": "Cash",
+      "underlying": {
+        "reference": {
+          "code": "MSCI_USA_SEL_GTR",
+          "venue": "XXXX"
+        }
+      }
+    },
+    {
+      "id": "01a25fec-3982-7d99-833c-b3eb989a46e2",
+      "code": "DM5",
+      "name": "MSCI World Selection NTR Index Daily Future",
+      "venue": "IFUS",
+      "quoteUnit": "Points",
+      "quoteAsset": "USD",
+      "settlementMethod": "Cash",
+      "underlying": {
+        "reference": {
+          "code": "MSCI_WORLD_SEL_NTR",
+          "venue": "XXXX"
+        }
+      }
+    },
+    {
+      "id": "01a25fec-3982-7bc5-ae11-636f466c72e9",
+      "code": "DM6",
+      "name": "MSCI Emerging Market EMEA NTR Index Daily Future",
+      "venue": "IFUS",
+      "quoteUnit": "Points",
+      "quoteAsset": "USD",
+      "settlementMethod": "Cash",
+      "underlying": {
+        "reference": {
+          "code": "MSCI_EM_EMEA_NTR",
+          "venue": "XXXX"
+        }
+      }
+    },
+    {
       "id": "01a25b10-433c-74ce-8107-a664bc71ea86",
       "code": "DM9",
       "name": "Tennessee Zone 4 300L Fixed Price Future",
@@ -5702,6 +5852,141 @@
       "settlementMethod": "Cash",
       "underlying": {
         "asset": "NG_TGP_Z4_300L"
+      }
+    },
+    {
+      "id": "01a25fec-3982-75d2-8506-3b75dd905c03",
+      "code": "DMI",
+      "name": "MSCI Emerging Market Selection NTR Index Daily Future",
+      "venue": "IFUS",
+      "quoteUnit": "Points",
+      "quoteAsset": "USD",
+      "settlementMethod": "Cash",
+      "underlying": {
+        "reference": {
+          "code": "MSCI_EM_SEL_NTR",
+          "venue": "XXXX"
+        }
+      }
+    },
+    {
+      "id": "01a25fec-3982-711e-a38b-07f086b79a24",
+      "code": "DMJ",
+      "name": "MSCI World NTR USD Index Daily Future",
+      "venue": "IFUS",
+      "quoteUnit": "Points",
+      "quoteAsset": "USD",
+      "settlementMethod": "Cash",
+      "underlying": {
+        "reference": {
+          "code": "MSCI_WORLD_NTR_USD",
+          "venue": "XXXX"
+        }
+      }
+    },
+    {
+      "id": "01a25fec-3982-7b06-99d7-f87fa446b597",
+      "code": "DML",
+      "name": "MSCI ACWI NTR USD Index Daily Future",
+      "venue": "IFUS",
+      "quoteUnit": "Points",
+      "quoteAsset": "USD",
+      "settlementMethod": "Cash",
+      "underlying": {
+        "reference": {
+          "code": "MSCI_ACWI_NTR_USD",
+          "venue": "XXXX"
+        }
+      }
+    },
+    {
+      "id": "01a25fec-3982-751d-aeec-e2fc57a1c412",
+      "code": "DMO",
+      "name": "MSCI USA GTR Index Daily Future",
+      "venue": "IFUS",
+      "quoteUnit": "Points",
+      "quoteAsset": "USD",
+      "settlementMethod": "Cash",
+      "underlying": {
+        "reference": {
+          "code": "MSCI_USA_GTR",
+          "venue": "XXXX"
+        }
+      }
+    },
+    {
+      "id": "01a25fec-3982-7daa-96a4-c93f0b73ca81",
+      "code": "DMU",
+      "name": "MSCI Emerging Market Index Daily Future",
+      "venue": "IFUS",
+      "quoteUnit": "Points",
+      "quoteAsset": "USD",
+      "settlementMethod": "Cash",
+      "underlying": {
+        "reference": {
+          "code": "MSCI_EM",
+          "venue": "XXXX"
+        }
+      }
+    },
+    {
+      "id": "01a25fec-3982-7cbd-9914-479a6431badb",
+      "code": "DMV",
+      "name": "MSCI Pacific NTR Index Daily Future",
+      "venue": "IFUS",
+      "quoteUnit": "Points",
+      "quoteAsset": "USD",
+      "settlementMethod": "Cash",
+      "underlying": {
+        "reference": {
+          "code": "MSCI_PACIFIC_NTR",
+          "venue": "XXXX"
+        }
+      }
+    },
+    {
+      "id": "01a25fec-3982-745f-8c7c-a38d0010ec8c",
+      "code": "DMW",
+      "name": "MSCI Emerging Market Latin America NTR Index Daily Future",
+      "venue": "IFUS",
+      "quoteUnit": "Points",
+      "quoteAsset": "USD",
+      "settlementMethod": "Cash",
+      "underlying": {
+        "reference": {
+          "code": "MSCI_EM_LATAM_NTR",
+          "venue": "XXXX"
+        }
+      }
+    },
+    {
+      "id": "01a25fec-3982-7c98-b565-4612dc687fe8",
+      "code": "DMX",
+      "name": "MSCI Emerging Market (EM) Asia NTR USD Index Daily Future",
+      "venue": "IFUS",
+      "quoteUnit": "Points",
+      "quoteAsset": "USD",
+      "settlementMethod": "Cash",
+      "underlying": {
+        "reference": {
+          "code": "MSCI_EM_ASIA_NTR_USD",
+          "venue": "XXXX"
+        }
+      }
+    },
+    {
+      "id": "01a25fec-3982-7e67-937c-d7da6545d5f7",
+      "code": "DMY",
+      "name": "MSCI Emerging Market NTR USD Index Daily Future",
+      "venue": "IFUS",
+      "quoteUnit": "Points",
+      "quoteAsset": "USD",
+      "settlementMethod": "Cash",
+      "underlying": {
+        "reference": {
+          "code": "MSCI_EM_NTR_USD",
+          "venue": "XXXX"
+        }
       }
     },
     {
@@ -6620,6 +6905,36 @@
       }
     },
     {
+      "id": "01a25fec-3982-77b2-820e-03ba32621eee",
+      "code": "EHY",
+      "name": "MSCI MarketAxess EUR HY Tradable Corporate Bond Index Futures",
+      "venue": "IFUS",
+      "quoteUnit": "Points",
+      "quoteAsset": "EUR",
+      "settlementMethod": "Cash",
+      "underlying": {
+        "reference": {
+          "code": "MSCI_MARKETAXESS_EUR_HY_CORP",
+          "venue": "XXXX"
+        }
+      }
+    },
+    {
+      "id": "01a25fec-3982-7abd-99f0-8997c5e140ad",
+      "code": "EIG",
+      "name": "MSCI MarketAxess EUR IG Tradable Corporate Bond Index",
+      "venue": "IFUS",
+      "quoteUnit": "Points",
+      "quoteAsset": "EUR",
+      "settlementMethod": "Cash",
+      "underlying": {
+        "reference": {
+          "code": "MSCI_MARKETAXESS_EUR_IG_CORP",
+          "venue": "XXXX"
+        }
+      }
+    },
+    {
       "id": "01a25b10-433c-7e08-8356-af1414484f6e",
       "code": "EIO",
       "name": "EIA End of Storage Index",
@@ -6897,6 +7212,21 @@
       "underlying": {
         "reference": {
           "code": "MSCI_EMU_UTIL_NTR_EUR",
+          "venue": "XXXX"
+        }
+      }
+    },
+    {
+      "id": "01a25fec-3982-7a45-8f13-4adfb8ef62fb",
+      "code": "EMV",
+      "name": "MSCI Europe Minimum Volatility NTR Index Futures (EUR)",
+      "venue": "IFUS",
+      "quoteUnit": "Points",
+      "quoteAsset": "EUR",
+      "settlementMethod": "Cash",
+      "underlying": {
+        "reference": {
+          "code": "MSCI_EUROPE_MINVOL_NTR_EUR",
           "venue": "XXXX"
         }
       }
@@ -7457,6 +7787,36 @@
       }
     },
     {
+      "id": "01a25fec-3982-7699-baaf-021535612d26",
+      "code": "ESH",
+      "name": "MSCI EAFE Climate Paris Aligned PAB NTR Index Futures",
+      "venue": "IFUS",
+      "quoteUnit": "Points",
+      "quoteAsset": "USD",
+      "settlementMethod": "Cash",
+      "underlying": {
+        "reference": {
+          "code": "MSCI_EAFE_PAB_NTR",
+          "venue": "XXXX"
+        }
+      }
+    },
+    {
+      "id": "01a25fec-3982-779b-bfe8-7358489ad712",
+      "code": "ESI",
+      "name": "MSCI World NTR (EUR) Index Futures",
+      "venue": "IFUS",
+      "quoteUnit": "Points",
+      "quoteAsset": "EUR",
+      "settlementMethod": "Cash",
+      "underlying": {
+        "reference": {
+          "code": "MSCI_WORLD_NTR_EUR",
+          "venue": "XXXX"
+        }
+      }
+    },
+    {
       "id": "01a25b10-433d-7450-8a4a-95d3a62b1147",
       "code": "ETC",
       "name": "Chicago Ethanol Future",
@@ -7553,6 +7913,21 @@
       }
     },
     {
+      "id": "01a25fec-3982-7fee-856d-9f5dab80ecdc",
+      "code": "EU1",
+      "name": "MSCI Europe Climate Change CTB NTR Index Future",
+      "venue": "IFUS",
+      "quoteUnit": "Points",
+      "quoteAsset": "EUR",
+      "settlementMethod": "Cash",
+      "underlying": {
+        "reference": {
+          "code": "MSCI_EUROPE_CTB_NTR",
+          "venue": "XXXX"
+        }
+      }
+    },
+    {
       "id": "01a25b10-4346-78c0-af66-01169d70d0af",
       "code": "EU3",
       "name": "THIRTY YEAR € SWAPNOTE® FUTURE",
@@ -7564,6 +7939,21 @@
         "reference": {
           "code": "EUR_SWAPNOTE_30Y",
           "venue": "IFEU"
+        }
+      }
+    },
+    {
+      "id": "01a25fec-3982-73c8-b5ca-fab8ea2b1118",
+      "code": "EU9",
+      "name": "MSCI Europe NTR Index Futures (USD)",
+      "venue": "IFUS",
+      "quoteUnit": "Points",
+      "quoteAsset": "USD",
+      "settlementMethod": "Cash",
+      "underlying": {
+        "reference": {
+          "code": "MSCI_EUROPE_NTR_USD",
+          "venue": "XXXX"
         }
       }
     },
@@ -7622,6 +8012,21 @@
       }
     },
     {
+      "id": "01a25fec-3982-7bee-9ea4-ccc4be6c1595",
+      "code": "EWE",
+      "name": "MSCI Europe Equal Weighted NTR Index Futures (EUR)",
+      "venue": "IFUS",
+      "quoteUnit": "Points",
+      "quoteAsset": "EUR",
+      "settlementMethod": "Cash",
+      "underlying": {
+        "reference": {
+          "code": "MSCI_EUROPE_EW_NTR_EUR",
+          "venue": "XXXX"
+        }
+      }
+    },
+    {
       "id": "01a25b10-433d-785b-8a5d-38040b729165",
       "code": "EWI",
       "name": "EP West Texas Index Future",
@@ -7637,6 +8042,21 @@
       }
     },
     {
+      "id": "01a25fec-3982-70f3-9569-b9649b2ff6f0",
+      "code": "EWM",
+      "name": "MSCI Emerging Markets Equal Weighted NTR Index Futures",
+      "venue": "IFUS",
+      "quoteUnit": "Points",
+      "quoteAsset": "USD",
+      "settlementMethod": "Cash",
+      "underlying": {
+        "reference": {
+          "code": "MSCI_EM_EW_NTR",
+          "venue": "XXXX"
+        }
+      }
+    },
+    {
       "id": "01a25b10-433d-71fd-ae66-54a2402b57ee",
       "code": "EWS",
       "name": "EP West Texas Swing Future",
@@ -7646,6 +8066,21 @@
       "settlementMethod": "Cash",
       "underlying": {
         "asset": "NG_EP_WTX"
+      }
+    },
+    {
+      "id": "01a25fec-3982-730a-98a9-e0bd926a1725",
+      "code": "EWW",
+      "name": "MSCI World Equal Weighted NTR Index Futures",
+      "venue": "IFUS",
+      "quoteUnit": "Points",
+      "quoteAsset": "USD",
+      "settlementMethod": "Cash",
+      "underlying": {
+        "reference": {
+          "code": "MSCI_WORLD_EW_NTR",
+          "venue": "XXXX"
+        }
       }
     },
     {
@@ -8007,6 +8442,21 @@
       "underlying": {
         "reference": {
           "code": "NYFI_NEUR_USEC",
+          "venue": "XXXX"
+        }
+      }
+    },
+    {
+      "id": "01a25fec-3982-7ea3-b099-d0be68ff7317",
+      "code": "FNG",
+      "name": "MICRO NYSE FANG+™ Index Futures",
+      "venue": "IFUS",
+      "quoteUnit": "Points",
+      "quoteAsset": "USD",
+      "settlementMethod": "Cash",
+      "underlying": {
+        "reference": {
+          "code": "NYSE_FANG",
           "venue": "XXXX"
         }
       }
@@ -9427,6 +9877,21 @@
         "reference": {
           "code": "GASOIL10_FOB_AG_VS_GASOIL10_SG",
           "venue": "IFEU"
+        }
+      }
+    },
+    {
+      "id": "01a25fec-3982-7d4f-a274-1cd7633e548b",
+      "code": "GEA",
+      "name": "MSCI Germany NTR Index Future",
+      "venue": "IFUS",
+      "quoteUnit": "Points",
+      "quoteAsset": "EUR",
+      "settlementMethod": "Cash",
+      "underlying": {
+        "reference": {
+          "code": "MSCI_GERMANY_NTR",
+          "venue": "XXXX"
         }
       }
     },
@@ -11093,6 +11558,36 @@
       }
     },
     {
+      "id": "01a25fec-3982-7e09-ab80-401ef4d790b6",
+      "code": "IUS",
+      "name": "NYSE Semiconductor GTR Index Future",
+      "venue": "IFUS",
+      "quoteUnit": "Points",
+      "quoteAsset": "USD",
+      "settlementMethod": "Cash",
+      "underlying": {
+        "reference": {
+          "code": "NYSE_SEMICONDUCTOR_GTR",
+          "venue": "XXXX"
+        }
+      }
+    },
+    {
+      "id": "01a25fec-3982-7f58-80bc-414be0cd1177",
+      "code": "IUT",
+      "name": "NYSE Biotechnology GTR Index Future",
+      "venue": "IFUS",
+      "quoteUnit": "Points",
+      "quoteAsset": "USD",
+      "settlementMethod": "Cash",
+      "underlying": {
+        "reference": {
+          "code": "NYSE_BIOTECHNOLOGY_GTR",
+          "venue": "XXXX"
+        }
+      }
+    },
+    {
       "id": "01a25b10-433d-7832-b75e-d99f4109e2c8",
       "code": "IWB",
       "name": "ISO New England West Central Massachusetts Day-Ahead Peak Fixed Price Future",
@@ -11888,6 +12383,21 @@
       }
     },
     {
+      "id": "01a25fec-3982-7e36-94d8-23f488cf9b2b",
+      "code": "JPP",
+      "name": "MSCI Japan NTR Index Futures",
+      "venue": "IFUS",
+      "quoteUnit": "Points",
+      "quoteAsset": "USD",
+      "settlementMethod": "Cash",
+      "underlying": {
+        "reference": {
+          "code": "MSCI_JAPAN_NTR",
+          "venue": "XXXX"
+        }
+      }
+    },
+    {
       "id": "01a25b10-4344-703f-9fdc-b1a34353b9c0",
       "code": "JRJ",
       "name": "Jet Fuel Diff - Jet FOB Rotterdam Barges vs Jet CIF NWE Cargoes Future",
@@ -12101,6 +12611,21 @@
       "settlementMethod": "Physical",
       "underlying": {
         "asset": "SEK"
+      }
+    },
+    {
+      "id": "01a25fec-3982-74a1-b488-ed60537272d5",
+      "code": "KKS",
+      "name": "MSCI KOKUSAI GTR Index Future",
+      "venue": "IFUS",
+      "quoteUnit": "Points",
+      "quoteAsset": "USD",
+      "settlementMethod": "Cash",
+      "underlying": {
+        "reference": {
+          "code": "MSCI_KOKUSAI_GTR",
+          "venue": "XXXX"
+        }
       }
     },
     {
@@ -12374,6 +12899,21 @@
       }
     },
     {
+      "id": "01a25fec-3982-7b69-a531-aa34ed0d347a",
+      "code": "LFA",
+      "name": "MSCI USA Selection GTR Index Future",
+      "venue": "IFUS",
+      "quoteUnit": "Points",
+      "quoteAsset": "USD",
+      "settlementMethod": "Cash",
+      "underlying": {
+        "reference": {
+          "code": "MSCI_USA_SEL_GTR",
+          "venue": "XXXX"
+        }
+      }
+    },
+    {
       "id": "01a25b10-433e-766d-aa3f-f6365bb744f8",
       "code": "LFF",
       "name": "California Low Carbon Fuel Standard Credit (OPIS) Balmo Future",
@@ -12383,6 +12923,21 @@
       "settlementMethod": "Cash",
       "underlying": {
         "asset": "LCFS"
+      }
+    },
+    {
+      "id": "01a25fec-3982-7733-82d9-041e91007635",
+      "code": "LFG",
+      "name": "MSCI EAFE Selection NTR Index Future",
+      "venue": "IFUS",
+      "quoteUnit": "Points",
+      "quoteAsset": "USD",
+      "settlementMethod": "Cash",
+      "underlying": {
+        "reference": {
+          "code": "MSCI_EAFE_SEL_NTR",
+          "venue": "XXXX"
+        }
       }
     },
     {
@@ -12411,6 +12966,21 @@
       "underlying": {
         "reference": {
           "code": "SPARK30S",
+          "venue": "XXXX"
+        }
+      }
+    },
+    {
+      "id": "01a25fec-3982-77a6-8c47-14277eb3da5d",
+      "code": "LFM",
+      "name": "MSCI Emerging Markets Selection NTR Index Future",
+      "venue": "IFUS",
+      "quoteUnit": "Points",
+      "quoteAsset": "USD",
+      "settlementMethod": "Cash",
+      "underlying": {
+        "reference": {
+          "code": "MSCI_EM_SEL_NTR",
           "venue": "XXXX"
         }
       }
@@ -12449,6 +13019,36 @@
       "settlementMethod": "Cash",
       "underlying": {
         "asset": "LCFS"
+      }
+    },
+    {
+      "id": "01a25fec-3982-7daa-83ee-cf1e5de67f40",
+      "code": "LFU",
+      "name": "MSCI Europe Selection NTR Index Future",
+      "venue": "IFUS",
+      "quoteUnit": "Points",
+      "quoteAsset": "USD",
+      "settlementMethod": "Cash",
+      "underlying": {
+        "reference": {
+          "code": "MSCI_EUROPE_SEL_NTR",
+          "venue": "XXXX"
+        }
+      }
+    },
+    {
+      "id": "01a25fec-3982-7e5c-80f5-463f3cf28631",
+      "code": "LFW",
+      "name": "MSCI World Selection NTR Index Future",
+      "venue": "IFUS",
+      "quoteUnit": "Points",
+      "quoteAsset": "USD",
+      "settlementMethod": "Cash",
+      "underlying": {
+        "reference": {
+          "code": "MSCI_WORLD_SEL_NTR",
+          "venue": "XXXX"
+        }
       }
     },
     {
@@ -12575,6 +13175,21 @@
       }
     },
     {
+      "id": "01a25fec-3982-77ea-a00f-a472fbf692f6",
+      "code": "M10",
+      "name": "ICE Municipal AAA 10-Year Futures",
+      "venue": "IFUS",
+      "quoteUnit": "Points",
+      "quoteAsset": "USD",
+      "settlementMethod": "Cash",
+      "underlying": {
+        "reference": {
+          "code": "ICE_MUNI_AAA_10Y",
+          "venue": "XXXX"
+        }
+      }
+    },
+    {
       "id": "01a25b10-433e-71a6-a312-3c2de02b2a30",
       "code": "MAA",
       "name": "MISO AMIL.BGS6 Day-Ahead Peak Daily Fixed Price Future",
@@ -12596,6 +13211,21 @@
       "settlementMethod": "Cash",
       "underlying": {
         "asset": "MISO_AMIL_BGS6"
+      }
+    },
+    {
+      "id": "01a25fec-3982-7065-85e9-6225c12f8608",
+      "code": "MAC",
+      "name": "MSCI All Country World Total Return Future (GTR)",
+      "venue": "IFUS",
+      "quoteUnit": "Points",
+      "quoteAsset": "USD",
+      "settlementMethod": "Cash",
+      "underlying": {
+        "reference": {
+          "code": "MSCI_ACWI_GTR",
+          "venue": "XXXX"
+        }
       }
     },
     {
@@ -12621,6 +13251,21 @@
       "underlying": {
         "reference": {
           "code": "MSCI_ACWI_APAC_EX_JAPAN_NTR",
+          "venue": "XXXX"
+        }
+      }
+    },
+    {
+      "id": "01a25fec-3982-7c88-8c3c-a23e5b01658f",
+      "code": "MAT",
+      "name": "Micro NYSE Asia Tech 30 Index Futures",
+      "venue": "IFUS",
+      "quoteUnit": "Points",
+      "quoteAsset": "USD",
+      "settlementMethod": "Cash",
+      "underlying": {
+        "reference": {
+          "code": "NYSE_ASIA_TECH_30",
           "venue": "XXXX"
         }
       }
@@ -12686,6 +13331,21 @@
       "settlementMethod": "Cash",
       "underlying": {
         "asset": "MISO_IN_HUB"
+      }
+    },
+    {
+      "id": "01a25fec-3982-759e-b3f7-7fc71a38949f",
+      "code": "MCE",
+      "name": "MSCI Europe Index Futures",
+      "venue": "IFUS",
+      "quoteUnit": "Points",
+      "quoteAsset": "EUR",
+      "settlementMethod": "Cash",
+      "underlying": {
+        "reference": {
+          "code": "MSCI_EUROPE",
+          "venue": "XXXX"
+        }
       }
     },
     {
@@ -12772,6 +13432,21 @@
         "reference": {
           "code": "NG_NGPL_MIDCON_BASIS",
           "venue": "IFUS"
+        }
+      }
+    },
+    {
+      "id": "01a25fec-3982-7077-be40-a9a9294a9789",
+      "code": "MCU",
+      "name": "MSCI USA Value Index Future",
+      "venue": "IFUS",
+      "quoteUnit": "Points",
+      "quoteAsset": "USD",
+      "settlementMethod": "Cash",
+      "underlying": {
+        "reference": {
+          "code": "MSCI_USA_VALUE",
+          "venue": "XXXX"
         }
       }
     },
@@ -13097,6 +13772,21 @@
       }
     },
     {
+      "id": "01a25fec-3982-79a4-8679-98193b3ae81e",
+      "code": "MEU",
+      "name": "MSCI Euro Index Futures",
+      "venue": "IFUS",
+      "quoteUnit": "Points",
+      "quoteAsset": "EUR",
+      "settlementMethod": "Cash",
+      "underlying": {
+        "reference": {
+          "code": "MSCI_EURO",
+          "venue": "XXXX"
+        }
+      }
+    },
+    {
       "id": "01a25b10-433e-7090-8dbd-ce2069609759",
       "code": "MF1",
       "name": "Fuel Oil Outright - Marine Fuel 0.5% FOB USGC Barges (Platts) Future",
@@ -13283,6 +13973,21 @@
       }
     },
     {
+      "id": "01a25fec-3982-7763-b9d1-c96fcff4a830",
+      "code": "MFS",
+      "name": "MSCI EAFE Index Future",
+      "venue": "IFUS",
+      "quoteUnit": "Points",
+      "quoteAsset": "USD",
+      "settlementMethod": "Cash",
+      "underlying": {
+        "reference": {
+          "code": "MSCI_EAFE",
+          "venue": "XXXX"
+        }
+      }
+    },
+    {
       "id": "01a25b10-4344-7137-abdd-f0312eae6ad1",
       "code": "MFT",
       "name": "Fuel Oil Crack - Marine Fuel 0.5% FOB Singapore (Platts) vs Brent 1st Line Future (in Bbls)",
@@ -13307,6 +14012,21 @@
       "settlementMethod": "Cash",
       "underlying": {
         "asset": "VLSFO"
+      }
+    },
+    {
+      "id": "01a25fec-3982-7d21-9e3c-8fdeedf38f41",
+      "code": "MFU",
+      "name": "MSCI EAFE Net Total Return (NTR) Index Future",
+      "venue": "IFUS",
+      "quoteUnit": "Points",
+      "quoteAsset": "USD",
+      "settlementMethod": "Cash",
+      "underlying": {
+        "reference": {
+          "code": "MSCI_EAFE_NTR",
+          "venue": "XXXX"
+        }
       }
     },
     {
@@ -13357,6 +14077,21 @@
         "reference": {
           "code": "VLSFO_FOB_USGC_VS_VLSFO_FOB_ARA",
           "venue": "IFUS"
+        }
+      }
+    },
+    {
+      "id": "01a25fec-3982-7903-a8ff-d9d0f6f847a9",
+      "code": "MGE",
+      "name": "MSCI Europe Growth Index Future",
+      "venue": "IFUS",
+      "quoteUnit": "Points",
+      "quoteAsset": "EUR",
+      "settlementMethod": "Cash",
+      "underlying": {
+        "reference": {
+          "code": "MSCI_EUROPE_GROWTH",
+          "venue": "XXXX"
         }
       }
     },
@@ -13772,6 +14507,51 @@
       }
     },
     {
+      "id": "01a25fec-3982-7c7c-becf-09e7e3bdf2a5",
+      "code": "MHY",
+      "name": "MSCI MarketAxess USD HY Tradable Corporate Bond Index Futures",
+      "venue": "IFUS",
+      "quoteUnit": "Points",
+      "quoteAsset": "USD",
+      "settlementMethod": "Cash",
+      "underlying": {
+        "reference": {
+          "code": "MSCI_MARKETAXESS_USD_HY_CORP",
+          "venue": "XXXX"
+        }
+      }
+    },
+    {
+      "id": "01a25fec-3982-7a6c-96ae-f5db61e3376c",
+      "code": "MIE",
+      "name": "MSCI EAFE Climate Change CTB NTR Index Futures",
+      "venue": "IFUS",
+      "quoteUnit": "Points",
+      "quoteAsset": "USD",
+      "settlementMethod": "Cash",
+      "underlying": {
+        "reference": {
+          "code": "MSCI_EAFE_CTB_NTR",
+          "venue": "XXXX"
+        }
+      }
+    },
+    {
+      "id": "01a25fec-3982-736e-b4e2-346acf9fdaee",
+      "code": "MIH",
+      "name": "MSCI MarketAxess USD IG Tradable Corporate Bond Index Futures",
+      "venue": "IFUS",
+      "quoteUnit": "Points",
+      "quoteAsset": "USD",
+      "settlementMethod": "Cash",
+      "underlying": {
+        "reference": {
+          "code": "MSCI_MARKETAXESS_USD_IG_CORP",
+          "venue": "XXXX"
+        }
+      }
+    },
+    {
       "id": "01a25b10-433e-7ee2-9d45-294b5538cdaa",
       "code": "MIL",
       "name": "MISO Michigan Hub Day-Ahead Peak Daily Fixed Price Future",
@@ -13796,6 +14576,21 @@
       }
     },
     {
+      "id": "01a25fec-3982-7069-8aa2-6fc5471774e8",
+      "code": "MIN",
+      "name": "MSCI India NTR Index Future",
+      "venue": "IFUS",
+      "quoteUnit": "Points",
+      "quoteAsset": "USD",
+      "settlementMethod": "Cash",
+      "underlying": {
+        "reference": {
+          "code": "MSCI_INDIA_NTR",
+          "venue": "XXXX"
+        }
+      }
+    },
+    {
       "id": "01a25b10-433e-7294-aa65-332d9b0d38ca",
       "code": "MIS",
       "name": "Malin Index Future",
@@ -13807,6 +14602,21 @@
         "reference": {
           "code": "NG_MALIN_INDEX",
           "venue": "IFUS"
+        }
+      }
+    },
+    {
+      "id": "01a25fec-3982-745d-9d88-0bab435298d6",
+      "code": "MIU",
+      "name": "MSCI USA Equal Weighted NTR Index Futures",
+      "venue": "IFUS",
+      "quoteUnit": "Points",
+      "quoteAsset": "USD",
+      "settlementMethod": "Cash",
+      "underlying": {
+        "reference": {
+          "code": "MSCI_USA_EW_NTR",
+          "venue": "XXXX"
         }
       }
     },
@@ -13859,6 +14669,21 @@
       "settlementMethod": "Cash",
       "underlying": {
         "asset": "MISO_IL_HUB"
+      }
+    },
+    {
+      "id": "01a25fec-3982-7d1d-95d8-3f3565305f30",
+      "code": "MLE",
+      "name": "MSCI Emerging Markets Latin America Index Future",
+      "venue": "IFUS",
+      "quoteUnit": "Points",
+      "quoteAsset": "USD",
+      "settlementMethod": "Cash",
+      "underlying": {
+        "reference": {
+          "code": "MSCI_EM_LATAM",
+          "venue": "XXXX"
+        }
       }
     },
     {
@@ -13931,6 +14756,21 @@
       }
     },
     {
+      "id": "01a25fec-3982-7f2f-b70e-e71a2f5ae5e8",
+      "code": "MMA",
+      "name": "MSCI All Country World Total Return (TRF) Futures",
+      "venue": "IFUS",
+      "quoteUnit": "Points",
+      "quoteAsset": "USD",
+      "settlementMethod": "Cash",
+      "underlying": {
+        "reference": {
+          "code": "MSCI_ACWI_TRF",
+          "venue": "XXXX"
+        }
+      }
+    },
+    {
       "id": "01a25b10-4344-796c-8be0-72aee651e0be",
       "code": "MMB",
       "name": "Fuel Oil Outright - Marine Fuel 0.1% FOB Rotterdam Barges (Platts) Balmo Future",
@@ -13940,6 +14780,21 @@
       "settlementMethod": "Cash",
       "underlying": {
         "asset": "MF_01"
+      }
+    },
+    {
+      "id": "01a25fec-3982-7443-a498-f152df5c18dd",
+      "code": "MMC",
+      "name": "MSCI Emerging Market ex China NTR Index Future",
+      "venue": "IFUS",
+      "quoteUnit": "Points",
+      "quoteAsset": "USD",
+      "settlementMethod": "Cash",
+      "underlying": {
+        "reference": {
+          "code": "MSCI_EM_EX_CHINA_NTR",
+          "venue": "XXXX"
+        }
       }
     },
     {
@@ -13955,6 +14810,66 @@
       }
     },
     {
+      "id": "01a25fec-3982-7ea3-8caf-a4f289886025",
+      "code": "MME",
+      "name": "MSCI Emerging Markets Index Futures",
+      "venue": "IFUS",
+      "quoteUnit": "Points",
+      "quoteAsset": "USD",
+      "settlementMethod": "Cash",
+      "underlying": {
+        "reference": {
+          "code": "MSCI_EM",
+          "venue": "XXXX"
+        }
+      }
+    },
+    {
+      "id": "01a25fec-3982-7ec4-a885-a88a29cf1c77",
+      "code": "MML",
+      "name": "MSCI Emerging Markets LatAm NTR Index Future",
+      "venue": "IFUS",
+      "quoteUnit": "Points",
+      "quoteAsset": "USD",
+      "settlementMethod": "Cash",
+      "underlying": {
+        "reference": {
+          "code": "MSCI_EM_LATAM_NTR",
+          "venue": "XXXX"
+        }
+      }
+    },
+    {
+      "id": "01a25fec-3982-7756-8f83-bb4ed673843a",
+      "code": "MMM",
+      "name": "MSCI Emerging Markets EMEA NTR Index Futures",
+      "venue": "IFUS",
+      "quoteUnit": "Points",
+      "quoteAsset": "USD",
+      "settlementMethod": "Cash",
+      "underlying": {
+        "reference": {
+          "code": "MSCI_EM_EMEA_NTR",
+          "venue": "XXXX"
+        }
+      }
+    },
+    {
+      "id": "01a25fec-3982-7acb-b368-e7f26fac6432",
+      "code": "MMN",
+      "name": "MSCI Emerging Markets Net Total Return (NTR) Index Futures",
+      "venue": "IFUS",
+      "quoteUnit": "Points",
+      "quoteAsset": "USD",
+      "settlementMethod": "Cash",
+      "underlying": {
+        "reference": {
+          "code": "MSCI_EM_NTR",
+          "venue": "XXXX"
+        }
+      }
+    },
+    {
       "id": "01a25b10-4344-7a22-bee7-ab0ea836d067",
       "code": "MMR",
       "name": "Fuel Oil Diff - Marine Fuel 0.1% FOB Rotterdam Barges (Platts) vs Marine Fuel 0.5% FOB Rotterdam Barges (Platts) Future",
@@ -13966,6 +14881,66 @@
         "reference": {
           "code": "MF01_FOB_ARA_VS_VLSFO_FOB_ARA",
           "venue": "IFEU"
+        }
+      }
+    },
+    {
+      "id": "01a25fec-3982-7677-8c30-dbfa81a7b422",
+      "code": "MMR",
+      "name": "MSCI Emerging Markets NTR (EUR) Index Future",
+      "venue": "IFUS",
+      "quoteUnit": "Points",
+      "quoteAsset": "EUR",
+      "settlementMethod": "Cash",
+      "underlying": {
+        "reference": {
+          "code": "MSCI_EM_NTR_EUR",
+          "venue": "XXXX"
+        }
+      }
+    },
+    {
+      "id": "01a25fec-3982-7e48-b26c-b8f75014320a",
+      "code": "MMW",
+      "name": "MSCI ACWI NTR Index Future",
+      "venue": "IFUS",
+      "quoteUnit": "Points",
+      "quoteAsset": "USD",
+      "settlementMethod": "Cash",
+      "underlying": {
+        "reference": {
+          "code": "MSCI_ACWI_NTR",
+          "venue": "XXXX"
+        }
+      }
+    },
+    {
+      "id": "01a25fec-3982-7664-92e0-c607332690be",
+      "code": "MNG",
+      "name": "Micro NYSE MaNGoS+ GTR Index Futures",
+      "venue": "IFUS",
+      "quoteUnit": "Points",
+      "quoteAsset": "USD",
+      "settlementMethod": "Cash",
+      "underlying": {
+        "reference": {
+          "code": "NYSE_MANGOS_GTR",
+          "venue": "XXXX"
+        }
+      }
+    },
+    {
+      "id": "01a25fec-3982-7599-aac0-50c7288d6b5c",
+      "code": "MNQ",
+      "name": "Micro NYSE 100 GTR Index Futures",
+      "venue": "IFUS",
+      "quoteUnit": "Points",
+      "quoteAsset": "USD",
+      "settlementMethod": "Cash",
+      "underlying": {
+        "reference": {
+          "code": "NYSE_100_GTR",
+          "venue": "XXXX"
         }
       }
     },
@@ -14003,6 +14978,21 @@
       "settlementMethod": "Physical",
       "underlying": {
         "asset": "GBP"
+      }
+    },
+    {
+      "id": "01a25fec-3982-7c39-9764-da99009d9f7f",
+      "code": "MPA",
+      "name": "MSCI Pacific NTR Index Future",
+      "venue": "IFUS",
+      "quoteUnit": "Points",
+      "quoteAsset": "USD",
+      "settlementMethod": "Cash",
+      "underlying": {
+        "reference": {
+          "code": "MSCI_PACIFIC_NTR",
+          "venue": "XXXX"
+        }
       }
     },
     {
@@ -14063,6 +15053,21 @@
       }
     },
     {
+      "id": "01a25fec-3982-7495-890d-3ea9b974576f",
+      "code": "MPP",
+      "name": "MSCI Pan-Euro Index Future",
+      "venue": "IFUS",
+      "quoteUnit": "Points",
+      "quoteAsset": "EUR",
+      "settlementMethod": "Cash",
+      "underlying": {
+        "reference": {
+          "code": "MSCI_PAN_EURO",
+          "venue": "XXXX"
+        }
+      }
+    },
+    {
       "id": "01a25b10-4346-7249-815c-d03e14a728f8",
       "code": "MPU",
       "name": "MSCI Peru NTR Index Future",
@@ -14073,6 +15078,21 @@
       "underlying": {
         "reference": {
           "code": "MSCI_PERU_NTR",
+          "venue": "XXXX"
+        }
+      }
+    },
+    {
+      "id": "01a25fec-3982-7c15-8481-bb9e02cad6ad",
+      "code": "MPU",
+      "name": "MSCI Europe Value Index Future",
+      "venue": "IFUS",
+      "quoteUnit": "Points",
+      "quoteAsset": "EUR",
+      "settlementMethod": "Cash",
+      "underlying": {
+        "reference": {
+          "code": "MSCI_EUROPE_VALUE",
           "venue": "XXXX"
         }
       }
@@ -14153,6 +15173,21 @@
       "settlementMethod": "Cash",
       "underlying": {
         "asset": "MISO_ARK_HUB"
+      }
+    },
+    {
+      "id": "01a25fec-3982-721a-abff-b61bfd1d9e2e",
+      "code": "MRG",
+      "name": "MSCI USA Growth Index Future",
+      "venue": "IFUS",
+      "quoteUnit": "Points",
+      "quoteAsset": "USD",
+      "settlementMethod": "Cash",
+      "underlying": {
+        "reference": {
+          "code": "MSCI_USA_GROWTH",
+          "venue": "XXXX"
+        }
       }
     },
     {
@@ -14252,6 +15287,21 @@
       }
     },
     {
+      "id": "01a25fec-3982-75bd-b6ec-b3fd150dfa87",
+      "code": "MSU",
+      "name": "MSCI ACWI ex Australia NTR Index Futures",
+      "venue": "IFUS",
+      "quoteUnit": "Points",
+      "quoteAsset": "USD",
+      "settlementMethod": "Cash",
+      "underlying": {
+        "reference": {
+          "code": "MSCI_ACWI_EX_AUSTRALIA_NTR",
+          "venue": "XXXX"
+        }
+      }
+    },
+    {
       "id": "01a25b10-433e-74d2-bffa-179e0e336a37",
       "code": "MSV",
       "name": "Crude Diff - Argus WTI Midland vs WTI Trade Month Future",
@@ -14297,6 +15347,126 @@
       }
     },
     {
+      "id": "01a25fec-3982-7bbd-a8c2-84f0f3341a2c",
+      "code": "MTJ",
+      "name": "MSCI ACWI NTR Index Futures (EUR)",
+      "venue": "IFUS",
+      "quoteUnit": "Points",
+      "quoteAsset": "EUR",
+      "settlementMethod": "Cash",
+      "underlying": {
+        "reference": {
+          "code": "MSCI_ACWI_NTR_EUR",
+          "venue": "XXXX"
+        }
+      }
+    },
+    {
+      "id": "01a25fec-3982-7c53-986c-f4bf97991311",
+      "code": "MTK",
+      "name": "MSCI USA Low Carbon Target Core GTR Index Futures",
+      "venue": "IFUS",
+      "quoteUnit": "Points",
+      "quoteAsset": "USD",
+      "settlementMethod": "Cash",
+      "underlying": {
+        "reference": {
+          "code": "MSCI_USA_LCTC_GTR",
+          "venue": "XXXX"
+        }
+      }
+    },
+    {
+      "id": "01a25fec-3982-777e-b7a3-7481ed96a971",
+      "code": "MTL",
+      "name": "MSCI EM Low Carbon Target Core NTR Index Futures",
+      "venue": "IFUS",
+      "quoteUnit": "Points",
+      "quoteAsset": "USD",
+      "settlementMethod": "Cash",
+      "underlying": {
+        "reference": {
+          "code": "MSCI_EM_LCTC_NTR",
+          "venue": "XXXX"
+        }
+      }
+    },
+    {
+      "id": "01a25fec-3982-72be-ac0b-dbe8054c2a7c",
+      "code": "MTM",
+      "name": "MSCI World ex USA Low Carbon Target Core NTR Index Futures",
+      "venue": "IFUS",
+      "quoteUnit": "Points",
+      "quoteAsset": "USD",
+      "settlementMethod": "Cash",
+      "underlying": {
+        "reference": {
+          "code": "MSCI_WORLD_EX_USA_LCTC_NTR",
+          "venue": "XXXX"
+        }
+      }
+    },
+    {
+      "id": "01a25fec-3982-7bfd-aa53-f9a6dd10c6b5",
+      "code": "MTN",
+      "name": "MSCI EAFE Low Carbon Target Core NTR Index Futures",
+      "venue": "IFUS",
+      "quoteUnit": "Points",
+      "quoteAsset": "USD",
+      "settlementMethod": "Cash",
+      "underlying": {
+        "reference": {
+          "code": "MSCI_EAFE_LCTC_NTR",
+          "venue": "XXXX"
+        }
+      }
+    },
+    {
+      "id": "01a25fec-3982-7545-8b3d-da22f7d97b87",
+      "code": "MTO",
+      "name": "MSCI ACWI Low Carbon Target Core NTR Index Futures",
+      "venue": "IFUS",
+      "quoteUnit": "Points",
+      "quoteAsset": "USD",
+      "settlementMethod": "Cash",
+      "underlying": {
+        "reference": {
+          "code": "MSCI_ACWI_LCTC_NTR",
+          "venue": "XXXX"
+        }
+      }
+    },
+    {
+      "id": "01a25fec-3982-7451-8185-c4f1478856aa",
+      "code": "MTP",
+      "name": "MSCI EM ex China ex Taiwan NTR Index Futures",
+      "venue": "IFUS",
+      "quoteUnit": "Points",
+      "quoteAsset": "USD",
+      "settlementMethod": "Cash",
+      "underlying": {
+        "reference": {
+          "code": "MSCI_EM_EX_CHINA_EX_TAIWAN_NTR",
+          "venue": "XXXX"
+        }
+      }
+    },
+    {
+      "id": "01a25fec-3982-7ab7-99b2-660e58b40b74",
+      "code": "MTQ",
+      "name": "MSCI EM ex China ex Taiwan Price Index Futures",
+      "venue": "IFUS",
+      "quoteUnit": "Points",
+      "quoteAsset": "USD",
+      "settlementMethod": "Cash",
+      "underlying": {
+        "reference": {
+          "code": "MSCI_EM_EX_CHINA_EX_TAIWAN_PRICE",
+          "venue": "XXXX"
+        }
+      }
+    },
+    {
       "id": "01a25b10-433e-7aee-b0fa-a56de43e7663",
       "code": "MTS",
       "name": "NGPL Midcont Swing Future",
@@ -14306,6 +15476,306 @@
       "settlementMethod": "Cash",
       "underlying": {
         "asset": "NG_NGPL_MIDCON"
+      }
+    },
+    {
+      "id": "01a25fec-3982-70ac-a9d6-b8cfe8ffeca1",
+      "code": "MUC",
+      "name": "MSCI USA Climate Change CTB NTR Index Future",
+      "venue": "IFUS",
+      "quoteUnit": "Points",
+      "quoteAsset": "USD",
+      "settlementMethod": "Cash",
+      "underlying": {
+        "reference": {
+          "code": "MSCI_USA_CTB_NTR",
+          "venue": "XXXX"
+        }
+      }
+    },
+    {
+      "id": "01a25fec-3982-7fdc-9c24-132346876d41",
+      "code": "MUJ",
+      "name": "MSCI USA Large Cap GTR Index Futures.",
+      "venue": "IFUS",
+      "quoteUnit": "Points",
+      "quoteAsset": "USD",
+      "settlementMethod": "Cash",
+      "underlying": {
+        "reference": {
+          "code": "MSCI_USA_LC_GTR",
+          "venue": "XXXX"
+        }
+      }
+    },
+    {
+      "id": "01a25fec-3982-7fcf-84b5-5646c1b879a1",
+      "code": "MUK",
+      "name": "MSCI USA Mid Cap GTR Index Futures.",
+      "venue": "IFUS",
+      "quoteUnit": "Points",
+      "quoteAsset": "USD",
+      "settlementMethod": "Cash",
+      "underlying": {
+        "reference": {
+          "code": "MSCI_USA_MC_GTR",
+          "venue": "XXXX"
+        }
+      }
+    },
+    {
+      "id": "01a25fec-3982-7803-b08f-9ff545038edd",
+      "code": "MUL",
+      "name": "MSCI World ex USA NTR Index Futures",
+      "venue": "IFUS",
+      "quoteUnit": "Points",
+      "quoteAsset": "USD",
+      "settlementMethod": "Cash",
+      "underlying": {
+        "reference": {
+          "code": "MSCI_WORLD_EX_USA_NTR",
+          "venue": "XXXX"
+        }
+      }
+    },
+    {
+      "id": "01a25fec-3982-7e77-a7bb-e787c988310e",
+      "code": "MUN",
+      "name": "MSCI USA Index Future",
+      "venue": "IFUS",
+      "quoteUnit": "Points",
+      "quoteAsset": "USD",
+      "settlementMethod": "Cash",
+      "underlying": {
+        "reference": {
+          "code": "MSCI_USA",
+          "venue": "XXXX"
+        }
+      }
+    },
+    {
+      "id": "01a25fec-3982-7c12-871b-1e7f23dbbfab",
+      "code": "MUO",
+      "name": "MSCI World Small Cap NTR Index Futures",
+      "venue": "IFUS",
+      "quoteUnit": "Points",
+      "quoteAsset": "USD",
+      "settlementMethod": "Cash",
+      "underlying": {
+        "reference": {
+          "code": "MSCI_WORLD_SC_NTR",
+          "venue": "XXXX"
+        }
+      }
+    },
+    {
+      "id": "01a25fec-3982-75ba-abbb-b1d7d2531b15",
+      "code": "MUP",
+      "name": "MSCI EM Asia ex China NTR Index Futures",
+      "venue": "IFUS",
+      "quoteUnit": "Points",
+      "quoteAsset": "USD",
+      "settlementMethod": "Cash",
+      "underlying": {
+        "reference": {
+          "code": "MSCI_EM_ASIA_EX_CHINA_NTR",
+          "venue": "XXXX"
+        }
+      }
+    },
+    {
+      "id": "01a25fec-3982-72aa-b7f7-7821edf3ca5b",
+      "code": "MUS",
+      "name": "MSCI USA Small Cap Index Future",
+      "venue": "IFUS",
+      "quoteUnit": "Points",
+      "quoteAsset": "USD",
+      "settlementMethod": "Cash",
+      "underlying": {
+        "reference": {
+          "code": "MSCI_USA_SC",
+          "venue": "XXXX"
+        }
+      }
+    },
+    {
+      "id": "01a25fec-3982-7d7b-9709-9143c26781cd",
+      "code": "MUV",
+      "name": "MSCI USA Minimum Volatility GTR Index Futures",
+      "venue": "IFUS",
+      "quoteUnit": "Points",
+      "quoteAsset": "USD",
+      "settlementMethod": "Cash",
+      "underlying": {
+        "reference": {
+          "code": "MSCI_USA_MINVOL_GTR",
+          "venue": "XXXX"
+        }
+      }
+    },
+    {
+      "id": "01a25fec-3982-723f-abb6-2a50d6216943",
+      "code": "MVA",
+      "name": "MSCI USA Total Return (TRF) Futures",
+      "venue": "IFUS",
+      "quoteUnit": "Points",
+      "quoteAsset": "USD",
+      "settlementMethod": "Cash",
+      "underlying": {
+        "reference": {
+          "code": "MSCI_USA_TRF",
+          "venue": "XXXX"
+        }
+      }
+    },
+    {
+      "id": "01a25fec-3982-7124-90da-01b2134f1c73",
+      "code": "MVE",
+      "name": "MSCI Emerging Markets Total Return (TRF) Futures",
+      "venue": "IFUS",
+      "quoteUnit": "Points",
+      "quoteAsset": "USD",
+      "settlementMethod": "Cash",
+      "underlying": {
+        "reference": {
+          "code": "MSCI_EM_TRF",
+          "venue": "XXXX"
+        }
+      }
+    },
+    {
+      "id": "01a25fec-3982-7a70-9338-d132f358b62b",
+      "code": "MVH",
+      "name": "MSCI EAFE Total Return (TRF) Futures",
+      "venue": "IFUS",
+      "quoteUnit": "Points",
+      "quoteAsset": "USD",
+      "settlementMethod": "Cash",
+      "underlying": {
+        "reference": {
+          "code": "MSCI_EAFE_TRF",
+          "venue": "XXXX"
+        }
+      }
+    },
+    {
+      "id": "01a25fec-3982-7c30-a656-719954ab4930",
+      "code": "MVM",
+      "name": "MSCI Emerging Markets Minimum Volatility NTR Index Futures",
+      "venue": "IFUS",
+      "quoteUnit": "Points",
+      "quoteAsset": "USD",
+      "settlementMethod": "Cash",
+      "underlying": {
+        "reference": {
+          "code": "MSCI_EM_MINVOL_NTR",
+          "venue": "XXXX"
+        }
+      }
+    },
+    {
+      "id": "01a25fec-3982-7361-997a-4080b76ce1d0",
+      "code": "MVR",
+      "name": "MSCI World Climate Paris Aligned PAB NTR Index Future",
+      "venue": "IFUS",
+      "quoteUnit": "Points",
+      "quoteAsset": "USD",
+      "settlementMethod": "Cash",
+      "underlying": {
+        "reference": {
+          "code": "MSCI_WORLD_PAB_NTR",
+          "venue": "XXXX"
+        }
+      }
+    },
+    {
+      "id": "01a25fec-3982-7076-8572-cbf02cbc894b",
+      "code": "MVS",
+      "name": "MSCI USA Climate Paris Aligned PAB GTR Index Future",
+      "venue": "IFUS",
+      "quoteUnit": "Points",
+      "quoteAsset": "USD",
+      "settlementMethod": "Cash",
+      "underlying": {
+        "reference": {
+          "code": "MSCI_USA_PAB_GTR",
+          "venue": "XXXX"
+        }
+      }
+    },
+    {
+      "id": "01a25fec-3982-7226-a8d9-10ae4dee1c52",
+      "code": "MVT",
+      "name": "MSCI Europe Climate Paris Aligned PAB NTR Index Future",
+      "venue": "IFUS",
+      "quoteUnit": "Points",
+      "quoteAsset": "EUR",
+      "settlementMethod": "Cash",
+      "underlying": {
+        "reference": {
+          "code": "MSCI_EUROPE_PAB_NTR",
+          "venue": "XXXX"
+        }
+      }
+    },
+    {
+      "id": "01a25fec-3982-73c1-b119-1c678e3cd7a3",
+      "code": "MVU",
+      "name": "MSCI EM Climate Paris Aligned PAB NTR Index Future",
+      "venue": "IFUS",
+      "quoteUnit": "Points",
+      "quoteAsset": "USD",
+      "settlementMethod": "Cash",
+      "underlying": {
+        "reference": {
+          "code": "MSCI_EM_PAB_NTR",
+          "venue": "XXXX"
+        }
+      }
+    },
+    {
+      "id": "01a25fec-3982-76c9-9f85-5ea8221a34c0",
+      "code": "MVV",
+      "name": "MSCI Europe NTR Index Future (EUR)",
+      "venue": "IFUS",
+      "quoteUnit": "Points",
+      "quoteAsset": "EUR",
+      "settlementMethod": "Cash",
+      "underlying": {
+        "reference": {
+          "code": "MSCI_EUROPE_NTR_EUR",
+          "venue": "XXXX"
+        }
+      }
+    },
+    {
+      "id": "01a25fec-3982-7e5d-bc81-3acd298f5cea",
+      "code": "MVW",
+      "name": "MSCI World Minimum Volatility NTR Index Futures.",
+      "venue": "IFUS",
+      "quoteUnit": "Points",
+      "quoteAsset": "USD",
+      "settlementMethod": "Cash",
+      "underlying": {
+        "reference": {
+          "code": "MSCI_WORLD_MINVOL_NTR",
+          "venue": "XXXX"
+        }
+      }
+    },
+    {
+      "id": "01a25fec-3982-72a4-ac69-ac604c75507b",
+      "code": "MWA",
+      "name": "MSCI World Total Return (TRF) Futures",
+      "venue": "IFUS",
+      "quoteUnit": "Points",
+      "quoteAsset": "USD",
+      "settlementMethod": "Cash",
+      "underlying": {
+        "reference": {
+          "code": "MSCI_WORLD_TRF",
+          "venue": "XXXX"
+        }
       }
     },
     {
@@ -14384,6 +15854,21 @@
       }
     },
     {
+      "id": "01a25fec-3982-7a9d-a32c-60e6d75c58d8",
+      "code": "MWL",
+      "name": "MSCI World Index Future",
+      "venue": "IFUS",
+      "quoteUnit": "Points",
+      "quoteAsset": "USD",
+      "settlementMethod": "Cash",
+      "underlying": {
+        "reference": {
+          "code": "MSCI_WORLD",
+          "venue": "XXXX"
+        }
+      }
+    },
+    {
       "id": "01a25b10-4346-75ed-ab0b-ad23eb4fe518",
       "code": "MWM",
       "name": "MSCI World Materials NTR  Index Future",
@@ -14441,6 +15926,21 @@
       }
     },
     {
+      "id": "01a25fec-3982-7b08-8105-de3320f93385",
+      "code": "MWS",
+      "name": "MSCI World NTR  Index Future",
+      "venue": "IFUS",
+      "quoteUnit": "Points",
+      "quoteAsset": "USD",
+      "settlementMethod": "Cash",
+      "underlying": {
+        "reference": {
+          "code": "MSCI_WORLD_NTR",
+          "venue": "XXXX"
+        }
+      }
+    },
+    {
       "id": "01a25b10-4346-7143-8956-16e4ec2457aa",
       "code": "MWT",
       "name": "MSCI World Communication Services NTR  Index Future",
@@ -14486,6 +15986,81 @@
       }
     },
     {
+      "id": "01a25fec-3982-794f-84af-5a2ade7fc4b6",
+      "code": "MXA",
+      "name": "MSCI World Ex Australia NTR Index Futures",
+      "venue": "IFUS",
+      "quoteUnit": "Points",
+      "quoteAsset": "USD",
+      "settlementMethod": "Cash",
+      "underlying": {
+        "reference": {
+          "code": "MSCI_WORLD_EX_AUSTRALIA_NTR",
+          "venue": "XXXX"
+        }
+      }
+    },
+    {
+      "id": "01a25fec-3982-704f-9ac9-cb1a4d0b2577",
+      "code": "MXC",
+      "name": "MSCI ACWI ex China ex HK NTR Index Future",
+      "venue": "IFUS",
+      "quoteUnit": "Points",
+      "quoteAsset": "USD",
+      "settlementMethod": "Cash",
+      "underlying": {
+        "reference": {
+          "code": "MSCI_ACWI_EX_CHINA_EX_HK_NTR",
+          "venue": "XXXX"
+        }
+      }
+    },
+    {
+      "id": "01a25fec-3982-7107-9e51-921fb22b3a43",
+      "code": "MXE",
+      "name": "MSCI EMU NTR Index Futures (EUR)",
+      "venue": "IFUS",
+      "quoteUnit": "Points",
+      "quoteAsset": "EUR",
+      "settlementMethod": "Cash",
+      "underlying": {
+        "reference": {
+          "code": "MSCI_EMU_NTR_EUR",
+          "venue": "XXXX"
+        }
+      }
+    },
+    {
+      "id": "01a25fec-3982-73de-81ac-72c99c205157",
+      "code": "MXJ",
+      "name": "MSCI Japan Climate Paris Aligned PAB NTR Index Futures",
+      "venue": "IFUS",
+      "quoteUnit": "Points",
+      "quoteAsset": "USD",
+      "settlementMethod": "Cash",
+      "underlying": {
+        "reference": {
+          "code": "MSCI_JAPAN_PAB_NTR",
+          "venue": "XXXX"
+        }
+      }
+    },
+    {
+      "id": "01a25fec-3982-7f54-9ab1-48cf116075bf",
+      "code": "MXK",
+      "name": "MSCI EAFE ex HK NTR Future",
+      "venue": "IFUS",
+      "quoteUnit": "Points",
+      "quoteAsset": "USD",
+      "settlementMethod": "Cash",
+      "underlying": {
+        "reference": {
+          "code": "MSCI_EAFE_EX_HK_NTR",
+          "venue": "XXXX"
+        }
+      }
+    },
+    {
       "id": "01a25b10-433e-7671-8c39-2c333d7faf05",
       "code": "MXO",
       "name": "Mid-Columbia Day-Ahead Off-Peak Daily Fixed Price Future",
@@ -14498,6 +16073,21 @@
       }
     },
     {
+      "id": "01a25fec-3982-729a-9207-be800acf2b81",
+      "code": "MYY",
+      "name": "MSCI Malaysia NTR Index Future",
+      "venue": "IFUS",
+      "quoteUnit": "Points",
+      "quoteAsset": "USD",
+      "settlementMethod": "Cash",
+      "underlying": {
+        "reference": {
+          "code": "MSCI_MALAYSIA_NTR",
+          "venue": "XXXX"
+        }
+      }
+    },
+    {
       "id": "01a25b10-4344-7390-ba39-af0e61394c48",
       "code": "N",
       "name": "NYH (RBOB) Gasoline Futures",
@@ -14507,6 +16097,21 @@
       "settlementMethod": "Cash",
       "underlying": {
         "asset": "RBOB"
+      }
+    },
+    {
+      "id": "01a25fec-3982-7849-b0c1-861978f076bf",
+      "code": "NAA",
+      "name": "MSCI North America NTR Index Future",
+      "venue": "IFUS",
+      "quoteUnit": "Points",
+      "quoteAsset": "USD",
+      "settlementMethod": "Cash",
+      "underlying": {
+        "reference": {
+          "code": "MSCI_NORTH_AMERICA_NTR",
+          "venue": "XXXX"
+        }
       }
     },
     {
@@ -17029,6 +18634,21 @@
         "reference": {
           "code": "BAKKENPATOKA_DIFF",
           "venue": "IFUS"
+        }
+      }
+    },
+    {
+      "id": "01a25fec-3982-7639-9465-6ead89c4afdb",
+      "code": "PAC",
+      "name": "MSCI Pacific ex Japan NTR Index Future",
+      "venue": "IFUS",
+      "quoteUnit": "Points",
+      "quoteAsset": "USD",
+      "settlementMethod": "Cash",
+      "underlying": {
+        "reference": {
+          "code": "MSCI_PACIFIC_EX_JAPAN_NTR",
+          "venue": "XXXX"
         }
       }
     },
@@ -20171,6 +21791,21 @@
       }
     },
     {
+      "id": "01a25fec-3982-76ab-8766-457b89199497",
+      "code": "SKO",
+      "name": "FTSE South Korea RIC Capped Net Tax Index Future (USD)",
+      "venue": "IFUS",
+      "quoteUnit": "Points",
+      "quoteAsset": "USD",
+      "settlementMethod": "Cash",
+      "underlying": {
+        "reference": {
+          "code": "FTSE_SOUTH_KOREA_RIC_CAPPED_NET_TAX_USD",
+          "venue": "XXXX"
+        }
+      }
+    },
+    {
       "id": "01a25b10-4344-7b43-8889-062afd19f3ff",
       "code": "SKS",
       "name": "Fuel Oil Diff - Fuel Oil 380 cst Singapore vs 3.5% FOB Rotterdam Barges Balmo Future",
@@ -20780,6 +22415,36 @@
       "settlementMethod": "Cash",
       "underlying": {
         "asset": "CAISO_SP15"
+      }
+    },
+    {
+      "id": "01a25fec-3982-71d4-87e1-a69373985ff8",
+      "code": "SR1",
+      "name": "ICE One-Month SOFR Index Future",
+      "venue": "IFUS",
+      "quoteUnit": "PercentOfFace",
+      "quoteAsset": "USD",
+      "settlementMethod": "Cash",
+      "underlying": {
+        "reference": {
+          "code": "SOFR",
+          "venue": "XXXX"
+        }
+      }
+    },
+    {
+      "id": "01a25fec-3982-76b6-892d-973ef36ce666",
+      "code": "SR3",
+      "name": "ICE Three-Month SOFR Index Future",
+      "venue": "IFUS",
+      "quoteUnit": "PercentOfFace",
+      "quoteAsset": "USD",
+      "settlementMethod": "Cash",
+      "underlying": {
+        "reference": {
+          "code": "SOFR",
+          "venue": "XXXX"
+        }
       }
     },
     {
@@ -22361,6 +24026,21 @@
       "settlementMethod": "Cash",
       "underlying": {
         "asset": "NG_THE"
+      }
+    },
+    {
+      "id": "01a25fec-3982-7e89-bab9-c6165cb7c2b3",
+      "code": "THG",
+      "name": "MSCI Thailand NTR Index Future",
+      "venue": "IFUS",
+      "quoteUnit": "Points",
+      "quoteAsset": "USD",
+      "settlementMethod": "Cash",
+      "underlying": {
+        "reference": {
+          "code": "MSCI_THAILAND_NTR",
+          "venue": "XXXX"
+        }
       }
     },
     {
@@ -24158,6 +25838,21 @@
       }
     },
     {
+      "id": "01a25fec-3982-7047-a3da-1faf1b5183bc",
+      "code": "USC",
+      "name": "MSCI USA Small Cap GTR Index Future",
+      "venue": "IFUS",
+      "quoteUnit": "Points",
+      "quoteAsset": "USD",
+      "settlementMethod": "Cash",
+      "underlying": {
+        "reference": {
+          "code": "MSCI_USA_SC_GTR",
+          "venue": "XXXX"
+        }
+      }
+    },
+    {
       "id": "01a25b10-4346-72a0-af2b-ee18d1f72fc2",
       "code": "USO",
       "name": "Five-Year SOFR Swapnote Future",
@@ -24184,6 +25879,21 @@
         "reference": {
           "code": "USD_SWAPNOTE_10Y",
           "venue": "IFEU"
+        }
+      }
+    },
+    {
+      "id": "01a25fec-3982-7bfa-9dff-8e26d228b96d",
+      "code": "USS",
+      "name": "MSCI USA GTR Index Futures",
+      "venue": "IFUS",
+      "quoteUnit": "Points",
+      "quoteAsset": "USD",
+      "settlementMethod": "Cash",
+      "underlying": {
+        "reference": {
+          "code": "MSCI_USA_GTR",
+          "venue": "XXXX"
         }
       }
     },
@@ -25221,6 +26931,21 @@
       "underlying": {
         "reference": {
           "code": "BALTIC_TC6",
+          "venue": "XXXX"
+        }
+      }
+    },
+    {
+      "id": "01a25fec-3982-7987-ba71-8fcce488f7b7",
+      "code": "WOW",
+      "name": "MSCI World Climate Change CTB NTR Index Future",
+      "venue": "IFUS",
+      "quoteUnit": "Points",
+      "quoteAsset": "USD",
+      "settlementMethod": "Cash",
+      "underlying": {
+        "reference": {
+          "code": "MSCI_WORLD_CTB_NTR",
           "venue": "XXXX"
         }
       }

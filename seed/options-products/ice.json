@@ -2,6 +2,132 @@
   "$schema": "../../schema/options-products.schema.json",
   "products": [
     {
+      "id": "01a25fec-3a72-75b7-86d7-5c4d8eac94a5",
+      "code": "8BG",
+      "name": "BT Group plc Mini",
+      "venue": "IFEU",
+      "quoteUnit": "Currency",
+      "quoteAsset": "GBP",
+      "exerciseStyle": "American",
+      "settlementMethod": "Physical",
+      "premiumStyle": "Upfront",
+      "underlying": {
+        "security": "GB0030913577"
+      }
+    },
+    {
+      "id": "01a25fec-3a72-7b3b-823d-885f7f7a931f",
+      "code": "8BL",
+      "name": "Barclays plc Mini",
+      "venue": "IFEU",
+      "quoteUnit": "Currency",
+      "quoteAsset": "GBP",
+      "exerciseStyle": "American",
+      "settlementMethod": "Physical",
+      "premiumStyle": "Upfront",
+      "underlying": {
+        "security": "GB0031348658"
+      }
+    },
+    {
+      "id": "01a25fec-3a72-7166-8b4a-4a770999153d",
+      "code": "8EJ",
+      "name": "EasyJet plc Mini",
+      "venue": "IFEU",
+      "quoteUnit": "Currency",
+      "quoteAsset": "GBP",
+      "exerciseStyle": "American",
+      "settlementMethod": "Physical",
+      "premiumStyle": "Upfront",
+      "underlying": {
+        "security": "GB00B7KR2P84"
+      }
+    },
+    {
+      "id": "01a25fec-3a72-7d33-9c37-83630e8cd63f",
+      "code": "8ER",
+      "name": "BAE Systems plc Mini",
+      "venue": "IFEU",
+      "quoteUnit": "Currency",
+      "quoteAsset": "GBP",
+      "exerciseStyle": "American",
+      "settlementMethod": "Physical",
+      "premiumStyle": "Upfront",
+      "underlying": {
+        "security": "GB0002634946"
+      }
+    },
+    {
+      "id": "01a25fec-3a72-7588-841e-67ee784c7a84",
+      "code": "8GK",
+      "name": "GSK plc Mini",
+      "venue": "IFEU",
+      "quoteUnit": "Currency",
+      "quoteAsset": "GBP",
+      "exerciseStyle": "American",
+      "settlementMethod": "Physical",
+      "premiumStyle": "Upfront",
+      "underlying": {
+        "security": "GB00BN7SWP63"
+      }
+    },
+    {
+      "id": "01a25fec-3a72-755d-8147-51d0acfcde37",
+      "code": "8GL",
+      "name": "Glencore plc Mini",
+      "venue": "IFEU",
+      "quoteUnit": "Currency",
+      "quoteAsset": "GBP",
+      "exerciseStyle": "American",
+      "settlementMethod": "Physical",
+      "premiumStyle": "Upfront",
+      "underlying": {
+        "security": "JE00B4T3BW64"
+      }
+    },
+    {
+      "id": "01a25fec-3a72-7ce9-ae94-ceb88d91c93d",
+      "code": "8GS",
+      "name": "Diageo plc Mini",
+      "venue": "IFEU",
+      "quoteUnit": "Currency",
+      "quoteAsset": "GBP",
+      "exerciseStyle": "American",
+      "settlementMethod": "Physical",
+      "premiumStyle": "Upfront",
+      "underlying": {
+        "security": "GB0002374006"
+      }
+    },
+    {
+      "id": "01a25fec-3a72-70f8-8e70-a380391bcefb",
+      "code": "8HC",
+      "name": "HSBC Holdings plc Mini",
+      "venue": "IFEU",
+      "quoteUnit": "Currency",
+      "quoteAsset": "GBP",
+      "exerciseStyle": "American",
+      "settlementMethod": "Physical",
+      "premiumStyle": "Upfront",
+      "underlying": {
+        "security": "GB0005405286"
+      }
+    },
+    {
+      "id": "01a25fec-3a72-7318-9e93-a75be4b77a4a",
+      "code": "8LS",
+      "name": "London Stock Exchange Group plc Mini",
+      "venue": "IFEU",
+      "quoteUnit": "Currency",
+      "quoteAsset": "GBP",
+      "exerciseStyle": "American",
+      "settlementMethod": "Physical",
+      "premiumStyle": "Upfront",
+      "underlying": {
+        "security": "GB00B0SWJX34"
+      }
+    },
+    {
       "id": "01a25b10-44a0-7ca2-a4ef-609b824e9c6a",
       "code": "8LX",
       "name": "Mini FTSE 100 Index Daily Options",
@@ -16,6 +142,174 @@
           "code": "UKX",
           "venue": "XXXX"
         }
+      }
+    },
+    {
+      "id": "01a25fec-3a72-7ed0-b6b7-52c60752583f",
+      "code": "8MZ",
+      "name": "Marks & Spencer Group plc Mini",
+      "venue": "IFEU",
+      "quoteUnit": "Currency",
+      "quoteAsset": "GBP",
+      "exerciseStyle": "American",
+      "settlementMethod": "Physical",
+      "premiumStyle": "Upfront",
+      "underlying": {
+        "security": "GB0031274896"
+      }
+    },
+    {
+      "id": "01a25fec-3a72-7ec4-b739-633447267d03",
+      "code": "8RR",
+      "name": "Rolls-Royce Group plc Mini",
+      "venue": "IFEU",
+      "quoteUnit": "Currency",
+      "quoteAsset": "GBP",
+      "exerciseStyle": "American",
+      "settlementMethod": "Physical",
+      "premiumStyle": "Upfront",
+      "underlying": {
+        "security": "GB00B63H8491"
+      }
+    },
+    {
+      "id": "01a25fec-3a72-71cb-96b0-222d597e80bc",
+      "code": "8RZ",
+      "name": "Rio Tinto plc Mini",
+      "venue": "IFEU",
+      "quoteUnit": "Currency",
+      "quoteAsset": "GBP",
+      "exerciseStyle": "American",
+      "settlementMethod": "Physical",
+      "premiumStyle": "Upfront",
+      "underlying": {
+        "security": "GB0007188757"
+      }
+    },
+    {
+      "id": "01a25fec-3a72-7fe0-8952-2157236616b3",
+      "code": "8SQ",
+      "name": "Shell plc Mini",
+      "venue": "IFEU",
+      "quoteUnit": "Currency",
+      "quoteAsset": "GBP",
+      "exerciseStyle": "American",
+      "settlementMethod": "Physical",
+      "premiumStyle": "Upfront",
+      "underlying": {
+        "security": "GB00BP6MXD84"
+      }
+    },
+    {
+      "id": "01a25fec-3a72-75cd-993d-2547525c445d",
+      "code": "8ST",
+      "name": "Standard Chartered plc Mini",
+      "venue": "IFEU",
+      "quoteUnit": "Currency",
+      "quoteAsset": "GBP",
+      "exerciseStyle": "American",
+      "settlementMethod": "Physical",
+      "premiumStyle": "Upfront",
+      "underlying": {
+        "security": "GB0004082847"
+      }
+    },
+    {
+      "id": "01a25fec-3a72-7bc5-93ad-9fefc5dab0ea",
+      "code": "8TB",
+      "name": "British American Tobacco plc Mini",
+      "venue": "IFEU",
+      "quoteUnit": "Currency",
+      "quoteAsset": "GBP",
+      "exerciseStyle": "American",
+      "settlementMethod": "Physical",
+      "premiumStyle": "Upfront",
+      "underlying": {
+        "security": "GB0002875804"
+      }
+    },
+    {
+      "id": "01a25fec-3a72-7280-9c18-6a129b3bbf1a",
+      "code": "8TC",
+      "name": "Tesco plc Mini",
+      "venue": "IFEU",
+      "quoteUnit": "Currency",
+      "quoteAsset": "GBP",
+      "exerciseStyle": "American",
+      "settlementMethod": "Physical",
+      "premiumStyle": "Upfront",
+      "underlying": {
+        "security": "GB00BLGZ9862"
+      }
+    },
+    {
+      "id": "01a25fec-3a72-7511-8939-0d57debdd54b",
+      "code": "8UL",
+      "name": "Unilever plc Mini",
+      "venue": "IFEU",
+      "quoteUnit": "Currency",
+      "quoteAsset": "GBP",
+      "exerciseStyle": "American",
+      "settlementMethod": "Physical",
+      "premiumStyle": "Upfront",
+      "underlying": {
+        "security": "GB00BVZK7T90"
+      }
+    },
+    {
+      "id": "01a25fec-3a72-7b3d-ac9d-f5a270798ed7",
+      "code": "8VO",
+      "name": "Vodafone Group plc Mini",
+      "venue": "IFEU",
+      "quoteUnit": "Currency",
+      "quoteAsset": "GBP",
+      "exerciseStyle": "American",
+      "settlementMethod": "Physical",
+      "premiumStyle": "Upfront",
+      "underlying": {
+        "security": "GB00BH4HKS39"
+      }
+    },
+    {
+      "id": "01a25fec-3a72-7667-9a11-c65bd2ffae11",
+      "code": "8WS",
+      "name": "International Consolidated Airlines SA Mini",
+      "venue": "IFEU",
+      "quoteUnit": "Currency",
+      "quoteAsset": "GBP",
+      "exerciseStyle": "American",
+      "settlementMethod": "Physical",
+      "premiumStyle": "Upfront",
+      "underlying": {
+        "security": "ES0177542018"
+      }
+    },
+    {
+      "id": "01a25fec-3a72-7cbb-b4fa-f40602efb6f0",
+      "code": "8ZA",
+      "name": "AstraZeneca plc Mini",
+      "venue": "IFEU",
+      "quoteUnit": "Currency",
+      "quoteAsset": "GBP",
+      "exerciseStyle": "American",
+      "settlementMethod": "Physical",
+      "premiumStyle": "Upfront",
+      "underlying": {
+        "security": "GB0009895292"
+      }
+    },
+    {
+      "id": "01a25fec-3a72-7a1a-a9d7-f1166420a923",
+      "code": "8ZF",
+      "name": "Anglo American plc Mini",
+      "venue": "IFEU",
+      "quoteUnit": "Currency",
+      "quoteAsset": "GBP",
+      "exerciseStyle": "American",
+      "settlementMethod": "Physical",
+      "premiumStyle": "Upfront",
+      "underlying": {
+        "security": "GB00BTK05J60"
       }
     },
     {
