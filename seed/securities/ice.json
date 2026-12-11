@@ -1,0 +1,810 @@
+{
+  "$schema": "../../schema/securities.schema.json",
+  "securities": [
+    {
+      "id": "01a25a47-e295-70d7-8123-4c950fe79115",
+      "key": "AU000000BHP4",
+      "isin": "AU000000BHP4",
+      "kind": "Equity",
+      "name": "BHP GROUP LIMITED ORD NPV (DI)"
+    },
+    {
+      "id": "01a25a47-e295-79e3-861f-29849f5ab2bf",
+      "key": "AU000000S320",
+      "isin": "AU000000S320",
+      "kind": "Equity",
+      "name": "SOUTH32 LIMITED ORD NPV (DI)"
+    },
+    {
+      "id": "01a25a47-e295-72b6-9278-18066488b9fc",
+      "key": "CH0198251305",
+      "isin": "CH0198251305",
+      "kind": "Equity",
+      "name": "COCA-COLA HBC AG ORD CHF6.70 (CDI)"
+    },
+    {
+      "id": "01a25a47-e295-70df-9372-a77fdb379e71",
+      "key": "ES0177542018",
+      "isin": "ES0177542018",
+      "kind": "Equity",
+      "name": "INTL CONSOLIDATED AIRLINES GROUP SA ORD EUR0.10 (CDI)"
+    },
+    {
+      "id": "01a25a47-e295-71c8-8097-6d26c7e844e3",
+      "key": "FR001400T0D6",
+      "isin": "FR001400T0D6",
+      "kind": "Equity",
+      "name": "CANAL+ S.A ORD EUR 0.25 (CDI)"
+    },
+    {
+      "id": "01a25a47-e295-7177-b43d-f9cb874eb25e",
+      "key": "GB0000456144",
+      "isin": "GB0000456144",
+      "kind": "Equity",
+      "name": "ANTOFAGASTA PLC ORD 5P"
+    },
+    {
+      "id": "01a25a47-e295-732f-b970-91994c42eb46",
+      "key": "GB0000811801",
+      "isin": "GB0000811801",
+      "kind": "Equity",
+      "name": "BARRATT REDROW PLC ORD 10P"
+    },
+    {
+      "id": "01a25a47-e295-7ff0-b7c8-bf2d178c3892",
+      "key": "GB0001367019",
+      "isin": "GB0001367019",
+      "kind": "Equity",
+      "name": "BRITISH LAND CO PLC ORD 25P"
+    },
+    {
+      "id": "01a25a47-e295-7119-83f4-bc457c16f00c",
+      "key": "GB0001500809",
+      "isin": "GB0001500809",
+      "kind": "Equity",
+      "name": "TULLOW OIL PLC ORD 10P"
+    },
+    {
+      "id": "01a25a47-e295-78bf-9bd4-a9980681be0b",
+      "key": "GB0002374006",
+      "isin": "GB0002374006",
+      "kind": "Equity",
+      "name": "DIAGEO PLC ORD 28 101/108P"
+    },
+    {
+      "id": "01a25a47-e295-7a16-95be-25b5ee97be87",
+      "key": "GB0002634946",
+      "isin": "GB0002634946",
+      "kind": "Equity",
+      "name": "BAE SYSTEMS PLC ORD 2.5P"
+    },
+    {
+      "id": "01a25a47-e295-7dbd-b42d-7ecd0627e2ac",
+      "key": "GB0002875804",
+      "isin": "GB0002875804",
+      "kind": "Equity",
+      "name": "BRITISH AMERICAN TOBACCO PLC ORD 25P"
+    },
+    {
+      "id": "01a25a47-e295-7d67-ae0d-b8367ea1d3a3",
+      "key": "GB0004052071",
+      "isin": "GB0004052071",
+      "kind": "Equity",
+      "name": "HALMA PLC ORD 10P"
+    },
+    {
+      "id": "01a25a47-e295-74a7-9661-b1c26f1acbfe",
+      "key": "GB0004082847",
+      "isin": "GB0004082847",
+      "kind": "Equity",
+      "name": "STANDARD CHARTERED PLC ORD USD0.50"
+    },
+    {
+      "id": "01a25a47-e295-73f6-b4b9-6a9b2b9607d0",
+      "key": "GB0004544929",
+      "isin": "GB0004544929",
+      "kind": "Equity",
+      "name": "IMPERIAL BRANDS PLC ORD 10P"
+    },
+    {
+      "id": "01a25a47-e295-78c7-8089-e16a8dd8c8bc",
+      "key": "GB0005405286",
+      "isin": "GB0005405286",
+      "kind": "Equity",
+      "name": "HSBC HLDGS PLC ORD $0.50 (UK REG)"
+    },
+    {
+      "id": "01a25a47-e295-7026-8291-ee6fe5c27b9d",
+      "key": "GB0005603997",
+      "isin": "GB0005603997",
+      "kind": "Equity",
+      "name": "LEGAL & GENERAL GROUP PLC ORD 2 1/2P"
+    },
+    {
+      "id": "01a25a47-e295-756a-b3bd-0dc47c3e550b",
+      "key": "GB0006731235",
+      "isin": "GB0006731235",
+      "kind": "Equity",
+      "name": "ASSOCIATED BRITISH FOODS PLC ORD 5 15/22P"
+    },
+    {
+      "id": "01a25a47-e295-7470-99f1-92f2826e31e3",
+      "key": "GB0006776081",
+      "isin": "GB0006776081",
+      "kind": "Equity",
+      "name": "PEARSON PLC ORD 25P"
+    },
+    {
+      "id": "01a25a47-e295-7109-bfe7-e5195d3e6e2f",
+      "key": "GB0006825383",
+      "isin": "GB0006825383",
+      "kind": "Equity",
+      "name": "PERSIMMON PLC ORD 10P"
+    },
+    {
+      "id": "01a25a47-e295-7916-bd5b-b155d77ba575",
+      "key": "GB0006928617",
+      "isin": "GB0006928617",
+      "kind": "Equity",
+      "name": "UNITE GROUP PLC ORD 25P"
+    },
+    {
+      "id": "01a25a47-e295-7574-9604-181ff48d4b3d",
+      "key": "GB0007099541",
+      "isin": "GB0007099541",
+      "kind": "Equity",
+      "name": "PRUDENTIAL PLC ORD 5P"
+    },
+    {
+      "id": "01a25a47-e295-744b-9db0-041f365af189",
+      "key": "GB0007188757",
+      "isin": "GB0007188757",
+      "kind": "Equity",
+      "name": "RIO TINTO PLC ORD 10P"
+    },
+    {
+      "id": "01a25a47-e295-7118-9206-307b6fcaef86",
+      "key": "GB0007668071",
+      "isin": "GB0007668071",
+      "kind": "Equity",
+      "name": "CLOSE BROS GROUP PLC ORD 25P"
+    },
+    {
+      "id": "01a25a47-e295-7f76-be6d-4515dd132af3",
+      "key": "GB0007669376",
+      "isin": "GB0007669376",
+      "kind": "Equity",
+      "name": "ST.JAMES'S PLACE PLC ORD 15P"
+    },
+    {
+      "id": "01a25a47-e295-73ea-9ba0-7ee4f3026fe2",
+      "key": "GB0007908733",
+      "isin": "GB0007908733",
+      "kind": "Equity",
+      "name": "SSE PLC ORD 50P"
+    },
+    {
+      "id": "01a25a47-e295-7748-8057-1a75061e7f19",
+      "key": "GB0007973794",
+      "isin": "GB0007973794",
+      "kind": "Equity",
+      "name": "SERCO GROUP PLC ORD 2P"
+    },
+    {
+      "id": "01a25a47-e295-7023-9766-07e06b4b4628",
+      "key": "GB0007980591",
+      "isin": "GB0007980591",
+      "kind": "Equity",
+      "name": "BP PLC $0.25"
+    },
+    {
+      "id": "01a25a47-e295-7106-abf5-ddc4d85c4ba5",
+      "key": "GB0008706128",
+      "isin": "GB0008706128",
+      "kind": "Equity",
+      "name": "LLOYDS BANKING GROUP PLC ORD 10P"
+    },
+    {
+      "id": "01a25a47-e295-78a7-bd82-6403d9ab9ce7",
+      "key": "GB0008782301",
+      "isin": "GB0008782301",
+      "kind": "Equity",
+      "name": "TAYLOR WIMPEY PLC ORD 1P"
+    },
+    {
+      "id": "01a25a47-e295-7cb4-9d6c-f1813c9f3d5a",
+      "key": "GB0009223206",
+      "isin": "GB0009223206",
+      "kind": "Equity",
+      "name": "SMITH & NEPHEW PLC ORD USD0.20"
+    },
+    {
+      "id": "01a25a47-e295-7f44-a91c-cc4860879077",
+      "key": "GB0009465807",
+      "isin": "GB0009465807",
+      "kind": "Equity",
+      "name": "WEIR PLC ORD 12.5P"
+    },
+    {
+      "id": "01a25a47-e295-741c-9080-a7eb86f16db9",
+      "key": "GB0009697037",
+      "isin": "GB0009697037",
+      "kind": "Equity",
+      "name": "BABCOCK INTERNATIONAL GROUP PLC ORD 60P"
+    },
+    {
+      "id": "01a25a47-e295-7710-86cf-ccb9c190c135",
+      "key": "GB0030913577",
+      "isin": "GB0030913577",
+      "kind": "Equity",
+      "name": "BT GROUP PLC ORD 5P"
+    },
+    {
+      "id": "01a25a47-e295-738d-9b6f-52af4b50ba09",
+      "key": "GB0030927254",
+      "isin": "GB0030927254",
+      "kind": "Equity",
+      "name": "ASOS PLC ORD 3.5P"
+    },
+    {
+      "id": "01a25a48-e025-7c92-8293-c29cda891f3e",
+      "key": "GB0031274896",
+      "isin": "GB0031274896",
+      "kind": "Equity",
+      "name": "MARKS & SPENCER GROUP PLC ORD 1P"
+    },
+    {
+      "id": "01a25a47-e295-7c7f-aad3-a740576c0d41",
+      "key": "GB0031348658",
+      "isin": "GB0031348658",
+      "kind": "Equity",
+      "name": "BARCLAYS PLC ORD 25P"
+    },
+    {
+      "id": "01a25a47-e295-76a5-8211-2aa000a0f629",
+      "key": "GB0031638363",
+      "isin": "GB0031638363",
+      "kind": "Equity",
+      "name": "INTERTEK GROUP PLC ORD 1P"
+    },
+    {
+      "id": "01a25a47-e295-746f-8af2-c9da554a2459",
+      "key": "GB0031743007",
+      "isin": "GB0031743007",
+      "kind": "Equity",
+      "name": "BURBERRY GROUP PLC ORD 0.05P"
+    },
+    {
+      "id": "01a25a47-e295-7bee-850c-bcd62410f737",
+      "key": "GB0032089863",
+      "isin": "GB0032089863",
+      "kind": "Equity",
+      "name": "NEXT PLC ORD 10P"
+    },
+    {
+      "id": "01a25a47-e295-72ab-8d5e-8f1c1a63b8b9",
+      "key": "GB0033195214",
+      "isin": "GB0033195214",
+      "kind": "Equity",
+      "name": "KINGFISHER PLC ORD 15 5/7P"
+    },
+    {
+      "id": "01a25a47-e295-70e2-a621-f65c1e37b20f",
+      "key": "GB0033986497",
+      "isin": "GB0033986497",
+      "kind": "Equity",
+      "name": "ITV PLC ORD 10P"
+    },
+    {
+      "id": "01a25a47-e295-7091-9ef8-dd1c25552a0f",
+      "key": "GB00B019KW72",
+      "isin": "GB00B019KW72",
+      "kind": "Equity",
+      "name": "SAINSBURY(J) PLC ORD 28 4/7P"
+    },
+    {
+      "id": "01a25a47-e295-7560-a77c-88310d87cd73",
+      "key": "GB00B02J6398",
+      "isin": "GB00B02J6398",
+      "kind": "Equity",
+      "name": "ADMIRAL GROUP PLC ORD 0.1P"
+    },
+    {
+      "id": "01a25a47-e295-77b9-bde9-465c455b263b",
+      "key": "GB00B033F229",
+      "isin": "GB00B033F229",
+      "kind": "Equity",
+      "name": "CENTRICA PLC ORD 6 14/81P"
+    },
+    {
+      "id": "01a25a47-e295-7ccb-8e58-3244efc0b848",
+      "key": "GB00B0744B38",
+      "isin": "GB00B0744B38",
+      "kind": "Equity",
+      "name": "BUNZL PLC ORD 32 1/7P"
+    },
+    {
+      "id": "01a25a47-e295-75b5-a3ed-f64abb9a11ad",
+      "key": "GB00B082RF11",
+      "isin": "GB00B082RF11",
+      "kind": "Equity",
+      "name": "RENTOKIL INITIAL PLC ORD 1P"
+    },
+    {
+      "id": "01a25a47-e295-74f0-96f9-567b90eebe3b",
+      "key": "GB00B0LCW083",
+      "isin": "GB00B0LCW083",
+      "kind": "Equity",
+      "name": "HIKMA PHARMACEUTICALS PLC ORD SHS 10P"
+    },
+    {
+      "id": "01a25a47-e295-734e-8e3e-787210a37d6c",
+      "key": "GB00B0SWJX34",
+      "isin": "GB00B0SWJX34",
+      "kind": "Equity",
+      "name": "LONDON STOCK EXCHANGE GROUP PLC ORD SHS 6 79/86P"
+    },
+    {
+      "id": "01a25a47-e295-7654-b4fb-f0598b6dbcec",
+      "key": "GB00B0WMWD03",
+      "isin": "GB00B0WMWD03",
+      "kind": "Equity",
+      "name": "QINETIQ GROUP PLC ORD 1P"
+    },
+    {
+      "id": "01a25a47-e295-7231-8fc3-492cf96f4bbd",
+      "key": "GB00B17BBQ50",
+      "isin": "GB00B17BBQ50",
+      "kind": "Equity",
+      "name": "INVESTEC PLC ORD GBP0.0002"
+    },
+    {
+      "id": "01a25a47-e295-7727-b598-d2aec8ded87c",
+      "key": "GB00B19NLV48",
+      "isin": "GB00B19NLV48",
+      "kind": "Equity",
+      "name": "EXPERIAN PLC ORD USD0.10"
+    },
+    {
+      "id": "01a25a47-e295-76d9-b890-a7962c35cf5e",
+      "key": "GB00B1FH8J72",
+      "isin": "GB00B1FH8J72",
+      "kind": "Equity",
+      "name": "SEVERN TRENT PLC ORD 97 17/19P"
+    },
+    {
+      "id": "01a25a47-e295-74a6-9c1a-2ba4ded91b1b",
+      "key": "GB00B1KJJ408",
+      "isin": "GB00B1KJJ408",
+      "kind": "Equity",
+      "name": "WHITBREAD PLC ORD 76 122/153P"
+    },
+    {
+      "id": "01a25a47-e295-77f2-be77-2cbc7b54ec4e",
+      "key": "GB00B1QH8P22",
+      "isin": "GB00B1QH8P22",
+      "kind": "Equity",
+      "name": "FRASERS GROUP PLC ORD 10P"
+    },
+    {
+      "id": "01a25a47-e295-7521-8c42-0fd077d52553",
+      "key": "GB00B1VNSX38",
+      "isin": "GB00B1VNSX38",
+      "kind": "Equity",
+      "name": "DRAX GROUP PLC ORD 11 16/29P"
+    },
+    {
+      "id": "01a25a47-e295-72b3-a441-c94672f9581a",
+      "key": "GB00B1WY2338",
+      "isin": "GB00B1WY2338",
+      "kind": "Equity",
+      "name": "SMITHS GROUP PLC ORD 37.5P"
+    },
+    {
+      "id": "01a25a47-e295-741f-8379-1a733cfbc0ca",
+      "key": "GB00B1YW4409",
+      "isin": "GB00B1YW4409",
+      "kind": "Equity",
+      "name": "3I GROUP PLC ORD 73 19/22P"
+    },
+    {
+      "id": "01a25a47-e295-7707-bb3a-5aa73d7e364c",
+      "key": "GB00B2B0DG97",
+      "isin": "GB00B2B0DG97",
+      "kind": "Equity",
+      "name": "RELX PLC ORD 14 51/116P"
+    },
+    {
+      "id": "01a25a47-e295-7581-bb82-1709ed47cdc7",
+      "key": "GB00B2QPKJ12",
+      "isin": "GB00B2QPKJ12",
+      "kind": "Equity",
+      "name": "FRESNILLO PLC ORD USD0.50"
+    },
+    {
+      "id": "01a25a47-e295-720f-933f-99b6d6e344e7",
+      "key": "GB00B39J2M42",
+      "isin": "GB00B39J2M42",
+      "kind": "Equity",
+      "name": "UNITED UTILITIES GROUP PLC ORD 5P"
+    },
+    {
+      "id": "01a25a47-e295-7be0-91a2-686b0d247662",
+      "key": "GB00B3MBS747",
+      "isin": "GB00B3MBS747",
+      "kind": "Equity",
+      "name": "OCADO GROUP PLC ORD 2P"
+    },
+    {
+      "id": "01a25a47-e295-7125-8a12-60879e44df47",
+      "key": "GB00B4Y7R145",
+      "isin": "GB00B4Y7R145",
+      "kind": "Equity",
+      "name": "CURRYS PLC ORD 0.1P"
+    },
+    {
+      "id": "01a25a47-e295-786c-8202-e1283a85ce22",
+      "key": "GB00B5ZN1N88",
+      "isin": "GB00B5ZN1N88",
+      "kind": "Equity",
+      "name": "SEGRO PLC ORD 10P"
+    },
+    {
+      "id": "01a25a47-e295-729a-a8cf-d3ddde300fd9",
+      "key": "GB00B63H8491",
+      "isin": "GB00B63H8491",
+      "kind": "Equity",
+      "name": "ROLLS-ROYCE HOLDINGS PLC ORD SHS 20P"
+    },
+    {
+      "id": "01a25a47-e295-7e6e-a685-51f197a6d433",
+      "key": "GB00B7KR2P84",
+      "isin": "GB00B7KR2P84",
+      "kind": "Equity",
+      "name": "EASYJET PLC ORD 27 2/7P"
+    },
+    {
+      "id": "01a25a47-e295-7a17-930a-d02111222df6",
+      "key": "GB00B8C3BL03",
+      "isin": "GB00B8C3BL03",
+      "kind": "Equity",
+      "name": "THE SAGE GROUP PLC ORD 1 4/77P"
+    },
+    {
+      "id": "01a25a47-e295-7ea7-b600-151951b5e3e4",
+      "key": "GB00BDR05C01",
+      "isin": "GB00BDR05C01",
+      "kind": "Equity",
+      "name": "NATIONAL GRID PLC ORD 12 204/473P"
+    },
+    {
+      "id": "01a25a47-e295-7749-bec3-93c01c950bf7",
+      "key": "GB00BF8Q6K64",
+      "isin": "GB00BF8Q6K64",
+      "kind": "Equity",
+      "name": "ABERDEEN GROUP PLC ORD 13 61/63P"
+    },
+    {
+      "id": "01a25a47-e295-7225-9e9d-03e472af02a0",
+      "key": "GB00BG49KP99",
+      "isin": "GB00BG49KP99",
+      "kind": "Equity",
+      "name": "TRITAX BIG BOX REIT PLC ORD 1P"
+    },
+    {
+      "id": "01a25a47-e295-75ac-bc22-a6798ae6d6a7",
+      "key": "GB00BGDT3G23",
+      "isin": "GB00BGDT3G23",
+      "kind": "Equity",
+      "name": "RIGHTMOVE PLC ORD 0.1P"
+    },
+    {
+      "id": "01a25a47-e295-7cba-abc4-ecf9737b9674",
+      "key": "GB00BGLP8L22",
+      "isin": "GB00BGLP8L22",
+      "kind": "Equity",
+      "name": "IMI PLC ORD 28 4/7P"
+    },
+    {
+      "id": "01a25a47-e295-7bd3-ab7b-91bccfcfb94d",
+      "key": "GB00BGXQNP29",
+      "isin": "GB00BGXQNP29",
+      "kind": "Equity",
+      "name": "STANDARD LIFE PLC ORD 10P"
+    },
+    {
+      "id": "01a25a47-e295-7a34-adec-6d068136a002",
+      "key": "GB00BH4HKS39",
+      "isin": "GB00BH4HKS39",
+      "kind": "Equity",
+      "name": "VODAFONE GROUP PLC ORD USD0.20 20/21"
+    },
+    {
+      "id": "01a25a47-e295-78bf-9185-5061e14260f5",
+      "key": "GB00BJDQQ870",
+      "isin": "GB00BJDQQ870",
+      "kind": "Equity",
+      "name": "WATCHES OF SWITZERLAND GROUP PLC ORD GBP0.0125"
+    },
+    {
+      "id": "01a25a47-e295-7572-b76c-b12de24fea30",
+      "key": "GB00BJFFLV09",
+      "isin": "GB00BJFFLV09",
+      "kind": "Equity",
+      "name": "CRODA INTERNATIONAL PLC ORD 10.609756P"
+    },
+    {
+      "id": "01a25a47-e295-7fed-9656-42cf78644b12",
+      "key": "GB00BJHPLV88",
+      "isin": "GB00BJHPLV88",
+      "kind": "Equity",
+      "name": "NINETY ONE PLC ORD £0.0001"
+    },
+    {
+      "id": "01a25a47-e295-7eae-a338-734b6b12b3ad",
+      "key": "GB00BKFB1C65",
+      "isin": "GB00BKFB1C65",
+      "kind": "Equity",
+      "name": "M&G PLC ORD £0.05"
+    },
+    {
+      "id": "01a25a47-e295-74c1-b280-a2612a622fd5",
+      "key": "GB00BL6NGV24",
+      "isin": "GB00BL6NGV24",
+      "kind": "Equity",
+      "name": "DR. MARTENS PLC ORD GBP0.01"
+    },
+    {
+      "id": "01a25a47-e295-7b2c-854a-1c90d140c85c",
+      "key": "GB00BLGZ9862",
+      "isin": "GB00BLGZ9862",
+      "kind": "Equity",
+      "name": "TESCO PLC ORD 6 1/3P"
+    },
+    {
+      "id": "01a25a47-e295-75b0-807c-122cd426f921",
+      "key": "GB00BM8PJY71",
+      "isin": "GB00BM8PJY71",
+      "kind": "Equity",
+      "name": "NATWEST GROUP PLC ORD 107.69P"
+    },
+    {
+      "id": "01a25a47-e295-77ee-a7dc-8ee004a80a4e",
+      "key": "GB00BM8Q5M07",
+      "isin": "GB00BM8Q5M07",
+      "kind": "Equity",
+      "name": "JD SPORTS FASHION PLC ORD 0.05P"
+    },
+    {
+      "id": "01a25a47-e295-7b0f-8ff3-580ca81d99ed",
+      "key": "GB00BMBVGQ36",
+      "isin": "GB00BMBVGQ36",
+      "kind": "Equity",
+      "name": "HARBOUR ENERGY PLC ORD 0.002P"
+    },
+    {
+      "id": "01a25a47-e295-7650-b0db-b3d42bf5c1b7",
+      "key": "GB00BMJ6DW54",
+      "isin": "GB00BMJ6DW54",
+      "kind": "Equity",
+      "name": "INFORMA PLC ORD 0.1P"
+    },
+    {
+      "id": "01a25a47-e295-7fb5-bc9b-0589bdfe871f",
+      "key": "GB00BMWC6P49",
+      "isin": "GB00BMWC6P49",
+      "kind": "Equity",
+      "name": "MONDI PLC ORD EUR 0.22"
+    },
+    {
+      "id": "01a25a47-e295-77f2-8404-28537433fe02",
+      "key": "GB00BMX86B70",
+      "isin": "GB00BMX86B70",
+      "kind": "Equity",
+      "name": "HALEON PLC ORD GBP0.01"
+    },
+    {
+      "id": "01a25a47-e295-700a-a85a-737fe8ed2a86",
+      "key": "GB00BN7SWP63",
+      "isin": "GB00BN7SWP63",
+      "kind": "Equity",
+      "name": "GSK PLC ORD 31 1/4P"
+    },
+    {
+      "id": "01a25a47-e295-7187-bb32-3237fc6a772c",
+      "key": "GB00BNGDN821",
+      "isin": "GB00BNGDN821",
+      "kind": "Equity",
+      "name": "MELROSE INDUSTRIES PLC ORD GBP0.001"
+    },
+    {
+      "id": "01a25a47-e295-7a99-9c54-9402105dde1a",
+      "key": "GB00BNHSJN34",
+      "isin": "GB00BNHSJN34",
+      "kind": "Equity",
+      "name": "QUILTER PLC ORD 8 1/6P"
+    },
+    {
+      "id": "01a25a47-e295-7760-96df-24d6a338fd09",
+      "key": "GB00BNKT5L33",
+      "isin": "GB00BNKT5L33",
+      "kind": "Equity",
+      "name": "CAPRICORN ENERGY PLC ORD 799/122P"
+    },
+    {
+      "id": "01a25a47-e296-7d27-8734-92d1ee86628b",
+      "key": "GB00BNNTLN49",
+      "isin": "GB00BNNTLN49",
+      "kind": "Equity",
+      "name": "PENNON GROUP PLC ORD 61 1/20P"
+    },
+    {
+      "id": "01a25a47-e296-783a-9864-762b1f415d8e",
+      "key": "GB00BP0RGD03",
+      "isin": "GB00BP0RGD03",
+      "kind": "Equity",
+      "name": "BERKELEY GROUP HOLDINGS (THE) PLC ORD 5.6110477936P"
+    },
+    {
+      "id": "01a25a47-e296-7c2c-83f8-997046a92c97",
+      "key": "GB00BP6MXD84",
+      "isin": "GB00BP6MXD84",
+      "kind": "Equity",
+      "name": "SHELL PLC ORD EUR0.07"
+    },
+    {
+      "id": "01a25a47-e296-75c1-bd83-dd3477f8dccc",
+      "key": "GB00BP92CJ43",
+      "isin": "GB00BP92CJ43",
+      "kind": "Equity",
+      "name": "TATE & LYLE PLC ORD 29 1/6P"
+    },
+    {
+      "id": "01a25a47-e296-7f94-95a3-cc1ab8a9b789",
+      "key": "GB00BPCT7534",
+      "isin": "GB00BPCT7534",
+      "kind": "Equity",
+      "name": "CAPITA PLC ORD 31P"
+    },
+    {
+      "id": "01a25a47-e296-7229-82dc-ffcdabc4e358",
+      "key": "GB00BPQY8M80",
+      "isin": "GB00BPQY8M80",
+      "kind": "Equity",
+      "name": "AVIVA PLC ORD 32 17/19P"
+    },
+    {
+      "id": "01a25a47-e296-7c82-ab9c-14411f2cb5d4",
+      "key": "GB00BRJQ8J25",
+      "isin": "GB00BRJQ8J25",
+      "kind": "Equity",
+      "name": "HAMMERSON PLC ORD 5P"
+    },
+    {
+      "id": "01a25a47-e296-7233-9bcf-1d7c2529f2c3",
+      "key": "GB00BSZBP530",
+      "isin": "GB00BSZBP530",
+      "kind": "Equity",
+      "name": "RECKITT BENCKISER GROUP PLC ORD 10 5/12P"
+    },
+    {
+      "id": "01a25a47-e296-7c3c-ac12-f0660cfbc09b",
+      "key": "GB00BTK05J60",
+      "isin": "GB00BTK05J60",
+      "kind": "Equity",
+      "name": "ANGLO AMERICAN PLC ORD USD0.623855311355311"
+    },
+    {
+      "id": "01a25a47-e296-713a-b0c6-d3c69f30a0e8",
+      "key": "GB00BTQHVY80",
+      "isin": "GB00BTQHVY80",
+      "kind": "Equity",
+      "name": "JOHNSON MATTHEY PLC ORD 147 143/159P"
+    },
+    {
+      "id": "01a25a47-e296-7a2e-a71a-bfaf9a405a51",
+      "key": "GB00BVYVFW23",
+      "isin": "GB00BVYVFW23",
+      "kind": "Equity",
+      "name": "AUTOTRADER GROUP PLC ORD 1P"
+    },
+    {
+      "id": "01a25a47-e296-730c-bc5f-d684ff63be4f",
+      "key": "GB00BVZK7T90",
+      "isin": "GB00BVZK7T90",
+      "kind": "Equity",
+      "name": "UNILEVER PLC ORD 3.5P"
+    },
+    {
+      "id": "01a25a47-e296-77f4-82ce-165c012a8e9c",
+      "key": "GB00BYT1DJ19",
+      "isin": "GB00BYT1DJ19",
+      "kind": "Equity",
+      "name": "ICG PLC ORD 26 1/4P"
+    },
+    {
+      "id": "01a25a47-e296-7825-a89c-07fd3a7344b1",
+      "key": "GB00BYW0PQ60",
+      "isin": "GB00BYW0PQ60",
+      "kind": "Equity",
+      "name": "LAND SECURITIES GROUP PLC ORD 10 2/3P"
+    },
+    {
+      "id": "01a25a47-e296-7be9-97c9-6300f9528279",
+      "key": "IE0002424939",
+      "isin": "IE0002424939",
+      "kind": "Equity",
+      "name": "DCC ENERGY PLC ORD EUR0.25 (CDI)"
+    },
+    {
+      "id": "01a25a47-e296-7448-90ed-e55045a2771f",
+      "key": "IM00B5VQMV65",
+      "isin": "IM00B5VQMV65",
+      "kind": "Equity",
+      "name": "ENTAIN PLC ORD EUR0.01"
+    },
+    {
+      "id": "01a25a47-e296-737b-be19-e542ab5c5bae",
+      "key": "JE00B4T3BW64",
+      "isin": "JE00B4T3BW64",
+      "kind": "Equity",
+      "name": "GLENCORE PLC ORD USD0.01"
+    },
+    {
+      "id": "01a25a47-e296-79ff-a2bd-6102ccdfbc72",
+      "key": "JE00B8KF9B49",
+      "isin": "JE00B8KF9B49",
+      "kind": "Equity",
+      "name": "WPP PLC ORD 10P"
+    },
+    {
+      "id": "01a25a47-e296-76a3-99e7-d69e2a5a7d40",
+      "key": "JE00BJ1DLW90",
+      "isin": "JE00BJ1DLW90",
+      "kind": "Equity",
+      "name": "MAN GROUP PLC ORD USD0.0342857142"
+    },
+    {
+      "id": "01a25a47-e296-74f0-8c0d-bfb69c35b838",
+      "key": "JE00BN574F90",
+      "isin": "JE00BN574F90",
+      "kind": "Equity",
+      "name": "WIZZ AIR HOLDINGS PLC. ORD GBP0.0001"
+    },
+    {
+      "id": "01a25a47-e296-7be5-af56-859a7be02341",
+      "key": "JE00BVSYJW51",
+      "isin": "JE00BVSYJW51",
+      "kind": "Equity",
+      "name": "B&M EUROPEAN VALUE RETAIL PLC ORD 10P"
+    },
+    {
+      "id": "01a25a47-e296-7e9f-9b37-bf69517382f2",
+      "key": "NL0015002MS2",
+      "isin": "NL0015002MS2",
+      "kind": "Equity",
+      "name": "THE MAGNUM ICE CREAM COMPANY N.V. ORD EUR3.50 (DI)"
+    },
+    {
+      "id": "01a25a47-e296-7abd-b5e8-ee5f5f4e310c",
+      "key": "US8669661048",
+      "isin": "US8669661048",
+      "kind": "Equity",
+      "name": "SUNBELT RENTALS HOLDINGS, INC. COM STK USD0.01 (DI)"
+    },
+    {
+      "id": "01a25a47-e296-795d-9b71-00093c8ad5f8",
+      "key": "ZAE000255360",
+      "isin": "ZAE000255360",
+      "kind": "Equity",
+      "name": "OLD MUTUAL LIMITED ORD NPV (DI)"
+    },
+    {
+      "id": "01a25a47-e296-7a60-a88f-022b7857e3f8",
+      "key": "ZAE000296554",
+      "isin": "ZAE000296554",
+      "kind": "Equity",
+      "name": "THUNGELA RESOURCES LIMITED ORD NPV (DI)"
+    }
+  ]
+}

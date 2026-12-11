@@ -4568,38 +4568,6 @@
       "boards": []
     },
     {
-      "id": "01a10b24-5c25-77bf-b218-6c5d75a71ee7",
-      "mic": "IFEU",
-      "name": "ICE FUTURES EUROPE",
-      "boards": [
-        {
-          "id": "01a10b24-5c25-7903-aff7-8bd9a9ad06de",
-          "code": "IFEN",
-          "name": "ICE FUTURES EUROPE - OIL AND REFINED PRODUCTS DIVISION"
-        },
-        {
-          "id": "01a10b24-5c25-7615-82ad-d705c49e6732",
-          "code": "IFLL",
-          "name": "ICE FUTURES EUROPE - FINANCIAL PRODUCTS DIVISION"
-        },
-        {
-          "id": "01a10b24-5c25-766d-ace2-669ca8d67dc7",
-          "code": "IFLO",
-          "name": "ICE FUTURES EUROPE - EQUITY PRODUCTS DIVISION"
-        },
-        {
-          "id": "01a10b24-5c25-7c86-8624-9324bc91800d",
-          "code": "IFLX",
-          "name": "ICE FUTURES EUROPE - AGRICULTURAL PRODUCTS DIVISION"
-        },
-        {
-          "id": "01a10b24-5c25-7911-be71-22a755914be0",
-          "code": "IFUT",
-          "name": "ICE FUTURES EUROPE - EUROPEAN UTILITIES DIVISION"
-        }
-      ]
-    },
-    {
       "id": "01a10b24-5c24-72ba-9623-3146c87ada26",
       "mic": "IFLS",
       "name": "SWAPXECUTE",
@@ -4610,58 +4578,6 @@
       "mic": "IFSG",
       "name": "ICE FUTURES SINGAPORE",
       "boards": []
-    },
-    {
-      "id": "01a10b24-5c25-795e-8d0e-a5146014c37b",
-      "mic": "IFUS",
-      "name": "ICE FUTURES U.S.",
-      "boards": [
-        {
-          "id": "01a10b24-5c25-782d-80e3-d05f8e452f59",
-          "code": "IEPA",
-          "name": "INTERCONTINENTAL EXCHANGE"
-        },
-        {
-          "id": "01a10b24-5c25-7176-b361-c68d24a0f1f1",
-          "code": "IFED",
-          "name": "ICE FUTURES U.S. ENERGY DIVISION"
-        },
-        {
-          "id": "01a10b24-5c25-74ff-b8c3-0cae788ef4dd",
-          "code": "IMAG",
-          "name": "ICE MARKETS AGRICULTURE"
-        },
-        {
-          "id": "01a10b24-5c25-79ae-8412-26d1d24810ee",
-          "code": "IMBD",
-          "name": "ICE MARKETS BONDS"
-        },
-        {
-          "id": "01a10b24-5c25-79c3-b9ff-e79b15f5537f",
-          "code": "IMCG",
-          "name": "CREDITEX LLC"
-        },
-        {
-          "id": "01a10b24-5c25-7a55-853b-3a2ba820dadc",
-          "code": "IMCR",
-          "name": "ICE MARKETS CREDIT"
-        },
-        {
-          "id": "01a10b24-5c25-7075-bdfb-cab32c31c191",
-          "code": "IMEN",
-          "name": "ICE MARKETS ENERGY"
-        },
-        {
-          "id": "01a10b24-5c25-7722-88be-8ba8b74871ee",
-          "code": "IMFX",
-          "name": "ICE MARKETS FOREIGN EXCHANGE"
-        },
-        {
-          "id": "01a10b24-5c25-75f3-b61a-f025f36d33c2",
-          "code": "IMIR",
-          "name": "ICE MARKETS RATES"
-        }
-      ]
     },
     {
       "id": "01a10b24-5c24-7175-b1f8-012c073b2911",
@@ -6213,28 +6129,6 @@
       "mic": "NDCM",
       "name": "ICE ENDEX UK OCM GAS SPOT",
       "boards": []
-    },
-    {
-      "id": "01a10b24-5c24-7054-b0a6-9b1ee124b477",
-      "mic": "NDEX",
-      "name": "ICE ENDEX FUTURES",
-      "boards": [
-        {
-          "id": "01a10b24-5c24-71cb-9fee-13fe87ed21b8",
-          "code": "IMCO",
-          "name": "ICE ENDEX OTF FUTURES"
-        },
-        {
-          "id": "01a10b24-5c24-7c91-9cc0-1b3e40609357",
-          "code": "IMEQ",
-          "name": "ICE MARKETS EQUITY"
-        },
-        {
-          "id": "01a10b24-5c24-74e0-8325-8bd46e6fc9c6",
-          "code": "NDXS",
-          "name": "ICE ENDEX EUROPEAN GAS SPOT"
-        }
-      ]
     },
     {
       "id": "01a10b24-5c26-7d84-9f00-16feefdeaf80",

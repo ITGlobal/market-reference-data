@@ -8427,6 +8427,1188 @@
       "type": "Crypto",
       "name": "龙虾",
       "id": "01a19c01-530d-7f80-983f-d8e6bbd29d30"
+    },
+    {
+      "symbol": "AEC_PA_TIER1",
+      "type": "Commodity",
+      "name": "Pennsylvania Tier I Alternative Energy Credit",
+      "id": "01a25b0f-25d3-7713-b0c5-d33738c2ce20"
+    },
+    {
+      "symbol": "AEC_PA_TIER2",
+      "type": "Commodity",
+      "name": "Pennsylvania Tier II Alternative Energy Credit",
+      "id": "01a25b0f-25d4-73da-b54f-7558610e170e"
+    },
+    {
+      "symbol": "AMMONIA",
+      "type": "Commodity",
+      "name": "Ammonia",
+      "id": "01a25b0f-25d5-7058-8656-5cbd3bdfbb11"
+    },
+    {
+      "symbol": "ASPHALT",
+      "type": "Commodity",
+      "name": "Asphalt",
+      "id": "01a25b0f-25d6-7a59-b2eb-7d21e3219518"
+    },
+    {
+      "symbol": "B99",
+      "type": "Commodity",
+      "name": "B99 Biodiesel",
+      "id": "01a25b0f-25d7-7522-b9b4-9bce9ea80802"
+    },
+    {
+      "symbol": "BASEOIL_G2",
+      "type": "Commodity",
+      "name": "Base Oils Group II",
+      "id": "01a25b0f-25d8-7ec5-ab24-87bd165cfc69"
+    },
+    {
+      "symbol": "BENZENE",
+      "type": "Commodity",
+      "name": "Benzene",
+      "id": "01a25b0f-25d9-7192-a968-111c49a31294"
+    },
+    {
+      "symbol": "CAISO_NP15",
+      "type": "Commodity",
+      "name": "Electricity CAISO NP-15",
+      "id": "01a25b0f-25da-7dee-a0a4-23045739a2c1"
+    },
+    {
+      "symbol": "CAISO_SP15",
+      "type": "Commodity",
+      "name": "Electricity CAISO SP-15",
+      "id": "01a25b0f-25db-7d0c-86f1-1a94e4ee9ee5"
+    },
+    {
+      "symbol": "CANOLA",
+      "type": "Commodity",
+      "name": "Canola",
+      "id": "01a25b0f-25dc-7793-a789-604fbc8a245e"
+    },
+    {
+      "symbol": "CARBDIESEL",
+      "type": "Commodity",
+      "name": "CARB Diesel",
+      "id": "01a25b0f-25dd-7964-8f64-17ac6e1fb23c"
+    },
+    {
+      "symbol": "CCA",
+      "type": "Commodity",
+      "name": "California Carbon Allowance",
+      "id": "01a25b0f-25de-7a4f-b7da-3a4fdf48d8b6"
+    },
+    {
+      "symbol": "CFP_OR",
+      "type": "Commodity",
+      "name": "Oregon Clean Fuels Program Credit",
+      "id": "01a25b0f-25df-7852-9c82-c3e61b45b9ec"
+    },
+    {
+      "symbol": "CFR_CA",
+      "type": "Commodity",
+      "name": "Canada Clean Fuel Regulation Credit",
+      "id": "01a25b0f-25e0-7083-91c1-b371ba1b420b"
+    },
+    {
+      "symbol": "CFS_WA",
+      "type": "Commodity",
+      "name": "Washington Clean Fuel Standard Credit",
+      "id": "01a25b0f-25e1-71b2-b832-b9042213fec1"
+    },
+    {
+      "symbol": "COAL_ARA",
+      "type": "Commodity",
+      "name": "Coal API2 CIF ARA",
+      "id": "01a25b0f-25e2-71e0-8bce-c38a7f8660d4"
+    },
+    {
+      "symbol": "COAL_NEWC",
+      "type": "Commodity",
+      "name": "Coal Newcastle FOB",
+      "id": "01a25b0f-25e3-7a33-aa70-a7c5ae32a340"
+    },
+    {
+      "symbol": "COAL_RB",
+      "type": "Commodity",
+      "name": "Coal Richards Bay FOB",
+      "id": "01a25b0f-25e4-7817-896d-82b9b94aae3b"
+    },
+    {
+      "symbol": "COFFEE_ROBUSTA",
+      "type": "Commodity",
+      "name": "Robusta Coffee",
+      "id": "01a25b0f-25e5-7d55-8e1c-0d8b67ba72a7"
+    },
+    {
+      "symbol": "CORSIA_2426",
+      "type": "Commodity",
+      "name": "CORSIA Eligible Emissions Units 2024-2026",
+      "id": "01a25b0f-25e6-7320-8e73-1e451efda7f3"
+    },
+    {
+      "symbol": "CORSIA_2729",
+      "type": "Commodity",
+      "name": "CORSIA Eligible Emissions Units 2027-2029",
+      "id": "01a25b0f-25e7-7205-b48e-199f85e334a5"
+    },
+    {
+      "symbol": "CPC",
+      "type": "Commodity",
+      "name": "CPC Blend Crude Oil",
+      "id": "01a25b0f-25e8-75dd-9e32-693e1cf5fdcd"
+    },
+    {
+      "symbol": "CTFP_NM",
+      "type": "Commodity",
+      "name": "New Mexico Clean Transportation Fuel Program Credit",
+      "id": "01a25b0f-25e9-766e-b3b2-57387cd2ca66"
+    },
+    {
+      "symbol": "ERCOT_ECRS",
+      "type": "Commodity",
+      "name": "ERCOT Contingency Reserve Service",
+      "id": "01a25b0f-25ea-7d92-9e8b-ca32189ff19c"
+    },
+    {
+      "symbol": "ERCOT_HB_PAN",
+      "type": "Commodity",
+      "name": "Electricity ERCOT Panhandle 345 kV Hub",
+      "id": "01a25b0f-25eb-7981-9715-e1212f87a0b4"
+    },
+    {
+      "symbol": "ERCOT_NSRS",
+      "type": "Commodity",
+      "name": "ERCOT Non-Spinning Reserve Service",
+      "id": "01a25b0f-25ec-78aa-8aad-4b5101fb2f0b"
+    },
+    {
+      "symbol": "ERCOT_REGDN",
+      "type": "Commodity",
+      "name": "ERCOT Regulation Down Service",
+      "id": "01a25b0f-25ed-7516-bbc4-5d7dabe074fb"
+    },
+    {
+      "symbol": "ERCOT_REGUP",
+      "type": "Commodity",
+      "name": "ERCOT Regulation Up Service",
+      "id": "01a25b0f-25ee-75ca-91dc-94567f4b9d32"
+    },
+    {
+      "symbol": "ERCOT_RRS",
+      "type": "Commodity",
+      "name": "ERCOT Responsive Reserve Service",
+      "id": "01a25b0f-25ef-7da6-9a6a-b42fcdf79278"
+    },
+    {
+      "symbol": "EUROBOB_E10",
+      "type": "Commodity",
+      "name": "Eurobob E10 Gasoline",
+      "id": "01a25b0f-25f0-753c-8160-de91d2cfbb92"
+    },
+    {
+      "symbol": "GASOIL_500PPM",
+      "type": "Commodity",
+      "name": "Gasoil 500ppm (0.05% Sulphur)",
+      "id": "01a25b0f-25f1-773c-bfc0-7186ca1248b9"
+    },
+    {
+      "symbol": "GASOIL_50PPM",
+      "type": "Commodity",
+      "name": "Gasoil 50ppm",
+      "id": "01a25b0f-25f2-7b6d-8939-8dfbf414a94e"
+    },
+    {
+      "symbol": "GO_HYDRO",
+      "type": "Commodity",
+      "name": "Guarantee of Origin, Hydro",
+      "id": "01a25b0f-25f3-7bc0-8e1e-3dd1b7b3796f"
+    },
+    {
+      "symbol": "GO_NONBIO",
+      "type": "Commodity",
+      "name": "Guarantee of Origin, Renewable Non-Biomass",
+      "id": "01a25b0f-25f4-7be3-bc5d-1a7d184c898c"
+    },
+    {
+      "symbol": "GO_RENEWABLE",
+      "type": "Commodity",
+      "name": "Guarantee of Origin, Any Renewable Technology",
+      "id": "01a25b0f-25f5-7cd7-93a3-a9ec4c9d87e9"
+    },
+    {
+      "symbol": "GO_SOLAR",
+      "type": "Commodity",
+      "name": "Guarantee of Origin, Solar",
+      "id": "01a25b0f-25f6-7322-a7d9-2015ab1dcfcc"
+    },
+    {
+      "symbol": "GO_WIND",
+      "type": "Commodity",
+      "name": "Guarantee of Origin, Wind",
+      "id": "01a25b0f-25f7-727f-a9ab-e577230791be"
+    },
+    {
+      "symbol": "ISONE_CT",
+      "type": "Commodity",
+      "name": "Electricity ISO New England Connecticut",
+      "id": "01a25b0f-25f8-7df8-832b-c529e50f9c5d"
+    },
+    {
+      "symbol": "ISONE_MASS_HUB",
+      "type": "Commodity",
+      "name": "Electricity ISO New England Massachusetts Hub",
+      "id": "01a25b0f-25f9-7f42-93c5-0324a76a9874"
+    },
+    {
+      "symbol": "ISONE_ME",
+      "type": "Commodity",
+      "name": "Electricity ISO New England Maine",
+      "id": "01a25b0f-25fa-792e-b14d-ab54712af732"
+    },
+    {
+      "symbol": "ISONE_NEMA",
+      "type": "Commodity",
+      "name": "Electricity ISO New England NE Massachusetts",
+      "id": "01a25b0f-25fb-75b0-91f4-383e1d720315"
+    },
+    {
+      "symbol": "ISONE_NH",
+      "type": "Commodity",
+      "name": "Electricity ISO New England New Hampshire",
+      "id": "01a25b0f-25fc-7ba2-a43c-8fcd38c7b896"
+    },
+    {
+      "symbol": "ISONE_RI",
+      "type": "Commodity",
+      "name": "Electricity ISO New England Rhode Island",
+      "id": "01a25b0f-25fd-72f3-a769-8551ed394a97"
+    },
+    {
+      "symbol": "ISONE_SEMA",
+      "type": "Commodity",
+      "name": "Electricity ISO New England SE Massachusetts",
+      "id": "01a25b0f-25fe-7b9d-9d6d-35336ff5befe"
+    },
+    {
+      "symbol": "ISONE_WCMA",
+      "type": "Commodity",
+      "name": "Electricity ISO New England West Central Massachusetts",
+      "id": "01a25b0f-25ff-7e64-bf78-e41846214de4"
+    },
+    {
+      "symbol": "JOHANSVERDRUP",
+      "type": "Commodity",
+      "name": "Johan Sverdrup Crude Oil",
+      "id": "01a25b0f-2600-7c74-96a4-9a68c1f9ed4f"
+    },
+    {
+      "symbol": "LCFS_BC",
+      "type": "Commodity",
+      "name": "British Columbia Low Carbon Fuel Standard Credit",
+      "id": "01a25b0f-2601-7856-aac6-e2055a50e48e"
+    },
+    {
+      "symbol": "LNG_SWE",
+      "type": "Commodity",
+      "name": "LNG South West Europe Marker",
+      "id": "01a25b0f-2602-7290-ac49-4d1012ccb94e"
+    },
+    {
+      "symbol": "LNG_WIM",
+      "type": "Commodity",
+      "name": "LNG West India Marker (Platts WIM)",
+      "id": "01a25b0f-2603-7e03-9863-4542f0672ff7"
+    },
+    {
+      "symbol": "MEAD_230",
+      "type": "Commodity",
+      "name": "Electricity Mead 230",
+      "id": "01a25b0f-2604-79f2-a803-134a9213c685"
+    },
+    {
+      "symbol": "MF_01",
+      "type": "Commodity",
+      "name": "Marine Fuel 0.1% Sulphur",
+      "id": "01a25b0f-2605-7aec-9ddc-3c01de2520b1"
+    },
+    {
+      "symbol": "MID_C",
+      "type": "Commodity",
+      "name": "Electricity Mid-Columbia",
+      "id": "01a25b0f-2606-798e-8d5e-430f76b9b2ea"
+    },
+    {
+      "symbol": "MISO_AMIL_BGS6",
+      "type": "Commodity",
+      "name": "Electricity MISO AMIL.BGS6",
+      "id": "01a25b0f-2607-7f7d-bba4-609f8a1716a4"
+    },
+    {
+      "symbol": "MISO_ARK_HUB",
+      "type": "Commodity",
+      "name": "Electricity MISO Arkansas Hub",
+      "id": "01a25b0f-2608-7d69-89e8-a2280dced11f"
+    },
+    {
+      "symbol": "MISO_IL_HUB",
+      "type": "Commodity",
+      "name": "Electricity MISO Illinois Hub",
+      "id": "01a25b0f-2609-7583-9dac-6890fb6a8364"
+    },
+    {
+      "symbol": "MISO_IN_HUB",
+      "type": "Commodity",
+      "name": "Electricity MISO Indiana Hub",
+      "id": "01a25b0f-260a-71ca-aaf2-1cb54e703b8a"
+    },
+    {
+      "symbol": "MISO_LA_HUB",
+      "type": "Commodity",
+      "name": "Electricity MISO Louisiana Hub",
+      "id": "01a25b0f-260b-7f97-b222-a467d214ac4a"
+    },
+    {
+      "symbol": "MISO_MI_HUB",
+      "type": "Commodity",
+      "name": "Electricity MISO Michigan Hub",
+      "id": "01a25b0f-260c-76c5-b7dc-e869120f6a9e"
+    },
+    {
+      "symbol": "MISO_MN_HUB",
+      "type": "Commodity",
+      "name": "Electricity MISO Minnesota Hub",
+      "id": "01a25b0f-260d-756d-a9cd-1e43a0661f35"
+    },
+    {
+      "symbol": "MISO_TX_HUB",
+      "type": "Commodity",
+      "name": "Electricity MISO Texas Hub",
+      "id": "01a25b0f-260e-74e3-a9ec-c6f1fadb6d90"
+    },
+    {
+      "symbol": "NGL_BASKET",
+      "type": "Commodity",
+      "name": "NGL Basket Mont Belvieu",
+      "id": "01a25b0f-260f-73c1-b3bc-daa06f25e03d"
+    },
+    {
+      "symbol": "NG_AECO",
+      "type": "Commodity",
+      "name": "Natural Gas AECO (AB NIT)",
+      "id": "01a25b0f-2610-702b-b037-29a86cb2b0b7"
+    },
+    {
+      "symbol": "NG_ALGONQUIN",
+      "type": "Commodity",
+      "name": "Natural Gas Algonquin Citygates",
+      "id": "01a25b0f-2611-7b64-af3d-2457c28d6d42"
+    },
+    {
+      "symbol": "NG_ANR_SE",
+      "type": "Commodity",
+      "name": "Natural Gas ANR SE Louisiana",
+      "id": "01a25b0f-2612-7289-89d8-544f67b441c3"
+    },
+    {
+      "symbol": "NG_ANR_SW",
+      "type": "Commodity",
+      "name": "Natural Gas ANR SW Oklahoma",
+      "id": "01a25b0f-2613-7fcd-84cf-49a3d9796a20"
+    },
+    {
+      "symbol": "NG_CEGH",
+      "type": "Commodity",
+      "name": "Natural Gas Austrian CEGH VTP",
+      "id": "01a25b0f-2614-705d-a9fa-7cfefadaa787"
+    },
+    {
+      "symbol": "NG_CENTERPOINT",
+      "type": "Commodity",
+      "name": "Natural Gas Centerpoint East",
+      "id": "01a25b0f-2615-7fbe-903e-06e95bd6676b"
+    },
+    {
+      "symbol": "NG_CG_MAINLINE",
+      "type": "Commodity",
+      "name": "Natural Gas Columbia Gulf Mainline",
+      "id": "01a25b0f-2616-73fe-a1c5-401e3f880459"
+    },
+    {
+      "symbol": "NG_CG_ONSHORE",
+      "type": "Commodity",
+      "name": "Natural Gas Columbia Gulf Onshore",
+      "id": "01a25b0f-2617-70a1-916f-d0b5b74e35b7"
+    },
+    {
+      "symbol": "NG_CHEYENNE",
+      "type": "Commodity",
+      "name": "Natural Gas Cheyenne Hub",
+      "id": "01a25b0f-2618-758d-99b3-911bfc3e0dab"
+    },
+    {
+      "symbol": "NG_CHICAGO",
+      "type": "Commodity",
+      "name": "Natural Gas Chicago Citygates",
+      "id": "01a25b0f-2619-72a6-98fb-da22ca56d02d"
+    },
+    {
+      "symbol": "NG_CIG_ROCKIES",
+      "type": "Commodity",
+      "name": "Natural Gas CIG Rockies",
+      "id": "01a25b0f-261a-7103-9f62-bc9984e324d0"
+    },
+    {
+      "symbol": "NG_CONSUMERS",
+      "type": "Commodity",
+      "name": "Natural Gas Consumers Energy Citygate",
+      "id": "01a25b0f-261b-77f1-969f-7306ac1c3325"
+    },
+    {
+      "symbol": "NG_DAWN",
+      "type": "Commodity",
+      "name": "Natural Gas Dawn Hub",
+      "id": "01a25b0f-261c-7c92-9ef9-de3177e7e3d1"
+    },
+    {
+      "symbol": "NG_EGTS",
+      "type": "Commodity",
+      "name": "Natural Gas Eastern Gas North",
+      "id": "01a25b0f-261d-7cf4-8413-77f22170947b"
+    },
+    {
+      "symbol": "NG_EGTS_SOUTH",
+      "type": "Commodity",
+      "name": "Natural Gas Eastern Gas South",
+      "id": "01a25b0f-261e-754c-b4e8-d0d781ed1feb"
+    },
+    {
+      "symbol": "NG_ENABLE",
+      "type": "Commodity",
+      "name": "Natural Gas Enable Gas Transmission",
+      "id": "01a25b0f-261f-7476-8b5d-7df59bbeaaee"
+    },
+    {
+      "symbol": "NG_EP_PERMIAN",
+      "type": "Commodity",
+      "name": "Natural Gas El Paso Permian",
+      "id": "01a25b0f-2620-79fe-a383-292223df1b81"
+    },
+    {
+      "symbol": "NG_EP_SANJUAN",
+      "type": "Commodity",
+      "name": "Natural Gas El Paso San Juan",
+      "id": "01a25b0f-2621-7979-86cf-4b1e85321dab"
+    },
+    {
+      "symbol": "NG_EP_WTX",
+      "type": "Commodity",
+      "name": "Natural Gas El Paso West Texas",
+      "id": "01a25b0f-2622-7173-9596-1b954faa0395"
+    },
+    {
+      "symbol": "NG_FGT_Z3",
+      "type": "Commodity",
+      "name": "Natural Gas Florida Gas Zone 3",
+      "id": "01a25b0f-2623-7d62-9a74-9d388bef9ebb"
+    },
+    {
+      "symbol": "NG_HSC",
+      "type": "Commodity",
+      "name": "Natural Gas Houston Ship Channel",
+      "id": "01a25b0f-2624-7f86-beea-0606ab772e43"
+    },
+    {
+      "symbol": "NG_IROQUOIS",
+      "type": "Commodity",
+      "name": "Natural Gas Iroquois Receipts",
+      "id": "01a25b0f-2625-758b-9bf3-d1c30bd88a4d"
+    },
+    {
+      "symbol": "NG_IROQUOIS_Z2",
+      "type": "Commodity",
+      "name": "Natural Gas Iroquois Zone 2",
+      "id": "01a25b0f-2626-7a6b-b94b-47484abe2ff0"
+    },
+    {
+      "symbol": "NG_KATY",
+      "type": "Commodity",
+      "name": "Natural Gas Katy",
+      "id": "01a25b0f-2627-768e-93bc-b31673835ae7"
+    },
+    {
+      "symbol": "NG_KERN_DEL",
+      "type": "Commodity",
+      "name": "Natural Gas Kern River Delivered",
+      "id": "01a25b0f-2628-7b28-b48c-2ed4b9d59390"
+    },
+    {
+      "symbol": "NG_MALIN",
+      "type": "Commodity",
+      "name": "Natural Gas Malin",
+      "id": "01a25b0f-2629-7101-969c-823fcc99f996"
+    },
+    {
+      "symbol": "NG_MICHCON",
+      "type": "Commodity",
+      "name": "Natural Gas Michcon Citygate",
+      "id": "01a25b0f-262a-713b-b984-04d7c9c6a472"
+    },
+    {
+      "symbol": "NG_MILLENNIUM",
+      "type": "Commodity",
+      "name": "Natural Gas Millennium East Pool",
+      "id": "01a25b0f-262b-72e9-a590-d0c63d5e54c4"
+    },
+    {
+      "symbol": "NG_NGPL_MIDCON",
+      "type": "Commodity",
+      "name": "Natural Gas NGPL Midcontinent",
+      "id": "01a25b0f-262c-736e-ae56-d4c2f991b980"
+    },
+    {
+      "symbol": "NG_NGPL_STX",
+      "type": "Commodity",
+      "name": "Natural Gas NGPL South Texas",
+      "id": "01a25b0f-262d-7a0a-90d3-6225131ad0ab"
+    },
+    {
+      "symbol": "NG_NGPL_TXOK",
+      "type": "Commodity",
+      "name": "Natural Gas NGPL TexOk",
+      "id": "01a25b0f-262e-7025-92e3-baffb8d320d4"
+    },
+    {
+      "symbol": "NG_NNG_DEMARC",
+      "type": "Commodity",
+      "name": "Natural Gas NNG Demarc",
+      "id": "01a25b0f-262f-7bb7-93aa-afa69043b418"
+    },
+    {
+      "symbol": "NG_NNG_VENTURA",
+      "type": "Commodity",
+      "name": "Natural Gas NNG Ventura",
+      "id": "01a25b0f-2630-7903-a239-72e73390bb1f"
+    },
+    {
+      "symbol": "NG_NWP_ROCKIES",
+      "type": "Commodity",
+      "name": "Natural Gas NWP Rockies",
+      "id": "01a25b0f-2631-7931-a5cd-3e6d4e613859"
+    },
+    {
+      "symbol": "NG_ONEOK",
+      "type": "Commodity",
+      "name": "Natural Gas ONEOK Gas Transportation",
+      "id": "01a25b0f-2632-76e7-bf29-9851724f55c4"
+    },
+    {
+      "symbol": "NG_PANHANDLE",
+      "type": "Commodity",
+      "name": "Natural Gas Panhandle Eastern",
+      "id": "01a25b0f-2633-77dd-ae73-9f3288af0306"
+    },
+    {
+      "symbol": "NG_PEG",
+      "type": "Commodity",
+      "name": "Natural Gas French PEG",
+      "id": "01a25b0f-2634-7027-a5a7-2ab805f3e3f9"
+    },
+    {
+      "symbol": "NG_PGE_CITYGATE",
+      "type": "Commodity",
+      "name": "Natural Gas PG&E Citygate",
+      "id": "01a25b0f-2635-7b68-9726-58bc36975904"
+    },
+    {
+      "symbol": "NG_PINE_PRAIRIE",
+      "type": "Commodity",
+      "name": "Natural Gas Pine Prairie",
+      "id": "01a25b0f-2636-7495-a5bd-820c65cc9dc9"
+    },
+    {
+      "symbol": "NG_PSV",
+      "type": "Commodity",
+      "name": "Natural Gas Italian PSV",
+      "id": "01a25b0f-2637-7162-bc7d-3c8fbd2b5c6b"
+    },
+    {
+      "symbol": "NG_REX_Z3",
+      "type": "Commodity",
+      "name": "Natural Gas Rockies Express Zone 3",
+      "id": "01a25b0f-2638-7afb-9143-551f4fabb225"
+    },
+    {
+      "symbol": "NG_SOCAL_BORDER",
+      "type": "Commodity",
+      "name": "Natural Gas SoCal Border",
+      "id": "01a25b0f-2639-72f2-be8b-ebd12892062f"
+    },
+    {
+      "symbol": "NG_SOCAL_CITYGT",
+      "type": "Commodity",
+      "name": "Natural Gas SoCal Citygate",
+      "id": "01a25b0f-263a-737d-a1c8-5b9744d9d317"
+    },
+    {
+      "symbol": "NG_SONAT",
+      "type": "Commodity",
+      "name": "Natural Gas Southern Natural (Sonat)",
+      "id": "01a25b0f-263b-7a95-8458-fdbe1e30e936"
+    },
+    {
+      "symbol": "NG_SOUTHERN_STAR",
+      "type": "Commodity",
+      "name": "Natural Gas Southern Star TX OK KS",
+      "id": "01a25b0f-263c-7bcc-a35f-1412eb8e6ae7"
+    },
+    {
+      "symbol": "NG_STATION2",
+      "type": "Commodity",
+      "name": "Natural Gas Enbridge Station 2",
+      "id": "01a25b0f-263d-763d-a8ad-53de2b9b8441"
+    },
+    {
+      "symbol": "NG_SUMAS",
+      "type": "Commodity",
+      "name": "Natural Gas NWP Sumas",
+      "id": "01a25b0f-263e-7b2d-990f-b4f758c2582d"
+    },
+    {
+      "symbol": "NG_TCO",
+      "type": "Commodity",
+      "name": "Natural Gas Columbia Gas (TCO)",
+      "id": "01a25b0f-263f-7cbc-a643-69ae4d7584af"
+    },
+    {
+      "symbol": "NG_TETCO_ELA",
+      "type": "Commodity",
+      "name": "Natural Gas TETCO East Louisiana",
+      "id": "01a25b0f-2640-74a0-b1f0-01b17febe23c"
+    },
+    {
+      "symbol": "NG_TETCO_M2",
+      "type": "Commodity",
+      "name": "Natural Gas TETCO M2 Receipts",
+      "id": "01a25b0f-2641-7a20-961d-e418e04b5309"
+    },
+    {
+      "symbol": "NG_TETCO_M3",
+      "type": "Commodity",
+      "name": "Natural Gas TETCO M3",
+      "id": "01a25b0f-2642-7301-9b6b-941929d7656b"
+    },
+    {
+      "symbol": "NG_TETCO_STX",
+      "type": "Commodity",
+      "name": "Natural Gas TETCO South Texas",
+      "id": "01a25b0f-2643-7175-8567-7e390ddb747b"
+    },
+    {
+      "symbol": "NG_TETCO_WLA",
+      "type": "Commodity",
+      "name": "Natural Gas TETCO West Louisiana",
+      "id": "01a25b0f-2644-7a51-8b15-247031afb416"
+    },
+    {
+      "symbol": "NG_TGP_500L",
+      "type": "Commodity",
+      "name": "Natural Gas Tennessee 500 Leg",
+      "id": "01a25b0f-2645-72c2-b9f7-89bc666aec65"
+    },
+    {
+      "symbol": "NG_TGP_800L",
+      "type": "Commodity",
+      "name": "Natural Gas Tennessee 800 Leg",
+      "id": "01a25b0f-2646-7d4a-bc05-d00223f9471e"
+    },
+    {
+      "symbol": "NG_TGP_Z0",
+      "type": "Commodity",
+      "name": "Natural Gas Tennessee Zone 0",
+      "id": "01a25b0f-2647-7943-b0c8-feabc44b21ff"
+    },
+    {
+      "symbol": "NG_TGP_Z1",
+      "type": "Commodity",
+      "name": "Natural Gas Tennessee Zone 1",
+      "id": "01a25b0f-2648-7a52-a52f-5c7389e0840a"
+    },
+    {
+      "symbol": "NG_TGP_Z4_200L",
+      "type": "Commodity",
+      "name": "Natural Gas Tennessee Zone 4 200 Leg",
+      "id": "01a25b0f-2649-7f05-8c81-c2ff5200e8c7"
+    },
+    {
+      "symbol": "NG_TGP_Z4_300L",
+      "type": "Commodity",
+      "name": "Natural Gas Tennessee Zone 4 300 Leg",
+      "id": "01a25b0f-264a-7b8b-8617-e37e7c6660fe"
+    },
+    {
+      "symbol": "NG_TGP_Z6_NORTH",
+      "type": "Commodity",
+      "name": "Natural Gas Tennessee Zone 6 200 Leg North",
+      "id": "01a25b0f-264b-738a-9e4b-065950939a30"
+    },
+    {
+      "symbol": "NG_TGP_Z6_SOUTH",
+      "type": "Commodity",
+      "name": "Natural Gas Tennessee Zone 6 200 Leg South",
+      "id": "01a25b0f-264c-7855-a387-04543ddca8e7"
+    },
+    {
+      "symbol": "NG_TGT_Z1",
+      "type": "Commodity",
+      "name": "Natural Gas Texas Gas Zone 1",
+      "id": "01a25b0f-264d-7f66-b15c-2263d84ace26"
+    },
+    {
+      "symbol": "NG_THE",
+      "type": "Commodity",
+      "name": "Natural Gas German THE",
+      "id": "01a25b0f-264e-7985-ae55-80a7d9f5d4b7"
+    },
+    {
+      "symbol": "NG_TRANSCO_165",
+      "type": "Commodity",
+      "name": "Natural Gas Transco Station 165",
+      "id": "01a25b0f-264f-7146-947f-67318ac21088"
+    },
+    {
+      "symbol": "NG_TRANSCO_30",
+      "type": "Commodity",
+      "name": "Natural Gas Transco Station 30",
+      "id": "01a25b0f-2650-70ec-9766-e3d62b84e545"
+    },
+    {
+      "symbol": "NG_TRANSCO_45",
+      "type": "Commodity",
+      "name": "Natural Gas Transco Station 45",
+      "id": "01a25b0f-2651-72f4-9dd3-58e2bda6fa55"
+    },
+    {
+      "symbol": "NG_TRANSCO_65",
+      "type": "Commodity",
+      "name": "Natural Gas Transco Station 65",
+      "id": "01a25b0f-2652-755c-bc79-c7a8d781647b"
+    },
+    {
+      "symbol": "NG_TRANSCO_85",
+      "type": "Commodity",
+      "name": "Natural Gas Transco Station 85",
+      "id": "01a25b0f-2653-702f-acf9-40382b27dc9b"
+    },
+    {
+      "symbol": "NG_TRANSCO_LEIDY",
+      "type": "Commodity",
+      "name": "Natural Gas Transco Leidy Line",
+      "id": "01a25b0f-2654-7201-ba49-6974bf9596ee"
+    },
+    {
+      "symbol": "NG_TRANSCO_Z3",
+      "type": "Commodity",
+      "name": "Natural Gas Transco Zone 3",
+      "id": "01a25b0f-2655-7784-a282-d386ef5c491f"
+    },
+    {
+      "symbol": "NG_TRANSCO_Z5",
+      "type": "Commodity",
+      "name": "Natural Gas Transco Zone 5",
+      "id": "01a25b0f-2656-7248-aae3-11035699d9de"
+    },
+    {
+      "symbol": "NG_TRANSCO_Z5S",
+      "type": "Commodity",
+      "name": "Natural Gas Transco Zone 5 South",
+      "id": "01a25b0f-2657-7b40-a5c7-2262e9dd3446"
+    },
+    {
+      "symbol": "NG_TRANSCO_Z6NNY",
+      "type": "Commodity",
+      "name": "Natural Gas Transco Zone 6 non-NY",
+      "id": "01a25b0f-2658-7974-b588-dd018f2ef5dc"
+    },
+    {
+      "symbol": "NG_TRANSCO_Z6NY",
+      "type": "Commodity",
+      "name": "Natural Gas Transco Zone 6 NY",
+      "id": "01a25b0f-2659-7860-acd4-7908a7d82e6f"
+    },
+    {
+      "symbol": "NG_TRUNKLINE_Z1A",
+      "type": "Commodity",
+      "name": "Natural Gas Trunkline Zone 1A",
+      "id": "01a25b0f-265a-716f-a4bc-43a9e5b7017d"
+    },
+    {
+      "symbol": "NG_WAHA",
+      "type": "Commodity",
+      "name": "Natural Gas Waha",
+      "id": "01a25b0f-265b-75d0-bb51-73e89a041f58"
+    },
+    {
+      "symbol": "NG_ZTP",
+      "type": "Commodity",
+      "name": "Natural Gas Belgian ZTP",
+      "id": "01a25b0f-265c-7129-9dde-874958250300"
+    },
+    {
+      "symbol": "NYISO_CAP_LHV",
+      "type": "Commodity",
+      "name": "NYISO Lower Hudson Valley Capacity",
+      "id": "01a25b0f-265d-7799-a80d-2838a9d56729"
+    },
+    {
+      "symbol": "NYISO_CAP_NYC",
+      "type": "Commodity",
+      "name": "NYISO New York City Capacity",
+      "id": "01a25b0f-265e-7720-92fb-ef58c925c0b1"
+    },
+    {
+      "symbol": "NYISO_CAP_ROS",
+      "type": "Commodity",
+      "name": "NYISO Rest of State Capacity",
+      "id": "01a25b0f-265f-72cf-8ad9-96c8989daf2c"
+    },
+    {
+      "symbol": "NYISO_ZONE_A",
+      "type": "Commodity",
+      "name": "Electricity NYISO Zone A",
+      "id": "01a25b0f-2660-7c03-ae88-b0288f65e54a"
+    },
+    {
+      "symbol": "NYISO_ZONE_B",
+      "type": "Commodity",
+      "name": "Electricity NYISO Zone B",
+      "id": "01a25b0f-2661-7b3d-a876-ad48d0da3d84"
+    },
+    {
+      "symbol": "NYISO_ZONE_C",
+      "type": "Commodity",
+      "name": "Electricity NYISO Zone C",
+      "id": "01a25b0f-2662-7ecc-98b1-67e2f1940632"
+    },
+    {
+      "symbol": "NYISO_ZONE_D",
+      "type": "Commodity",
+      "name": "Electricity NYISO Zone D",
+      "id": "01a25b0f-2663-7a0c-b828-b4146ee22d8b"
+    },
+    {
+      "symbol": "NYISO_ZONE_E",
+      "type": "Commodity",
+      "name": "Electricity NYISO Zone E",
+      "id": "01a25b0f-2664-7cba-8982-7c6645d8bf09"
+    },
+    {
+      "symbol": "NYISO_ZONE_F",
+      "type": "Commodity",
+      "name": "Electricity NYISO Zone F",
+      "id": "01a25b0f-2665-7a49-b5b8-0f928788f6fa"
+    },
+    {
+      "symbol": "NYISO_ZONE_G",
+      "type": "Commodity",
+      "name": "Electricity NYISO Zone G",
+      "id": "01a25b0f-2666-7f1d-a229-255393ecf91b"
+    },
+    {
+      "symbol": "NYISO_ZONE_I",
+      "type": "Commodity",
+      "name": "Electricity NYISO Zone I",
+      "id": "01a25b0f-2667-7cea-af15-baf76f489a4d"
+    },
+    {
+      "symbol": "NYISO_ZONE_J",
+      "type": "Commodity",
+      "name": "Electricity NYISO Zone J",
+      "id": "01a25b0f-2668-7b8d-b468-18f1a928e64f"
+    },
+    {
+      "symbol": "NYISO_ZONE_K",
+      "type": "Commodity",
+      "name": "Electricity NYISO Zone K",
+      "id": "01a25b0f-2669-72f7-9b99-0c7e6516fa26"
+    },
+    {
+      "symbol": "PALO_VERDE",
+      "type": "Commodity",
+      "name": "Electricity Palo Verde",
+      "id": "01a25b0f-266a-7685-b27f-179122a9bfee"
+    },
+    {
+      "symbol": "PARAXYLENE",
+      "type": "Commodity",
+      "name": "Paraxylene",
+      "id": "01a25b0f-266b-7994-b1a1-bd126239b2a0"
+    },
+    {
+      "symbol": "PJM_APS",
+      "type": "Commodity",
+      "name": "Electricity PJM APS Zone",
+      "id": "01a25b0f-266c-729f-9ea7-5b698842dbcb"
+    },
+    {
+      "symbol": "PJM_EAST_HUB",
+      "type": "Commodity",
+      "name": "Electricity PJM Eastern Hub",
+      "id": "01a25b0f-266d-7c7c-9cc1-91c38f6ac186"
+    },
+    {
+      "symbol": "PJM_PECO",
+      "type": "Commodity",
+      "name": "Electricity PJM PECO Zone",
+      "id": "01a25b0f-266e-7cb8-89f8-d4e2a8ac3c9f"
+    },
+    {
+      "symbol": "PJM_SOUTH",
+      "type": "Commodity",
+      "name": "Electricity PJM South Zone",
+      "id": "01a25b0f-266f-7106-9965-d2de983bd501"
+    },
+    {
+      "symbol": "POWER_BE",
+      "type": "Commodity",
+      "name": "Electricity Belgium",
+      "id": "01a25b0f-2670-73de-bce9-2336f4da27ce"
+    },
+    {
+      "symbol": "POWER_ES",
+      "type": "Commodity",
+      "name": "Electricity Spain",
+      "id": "01a25b0f-2671-7458-8815-e3d21cc33ba9"
+    },
+    {
+      "symbol": "POWER_FR",
+      "type": "Commodity",
+      "name": "Electricity France",
+      "id": "01a25b0f-2672-7aa5-bfab-eac77bb38051"
+    },
+    {
+      "symbol": "POWER_JP_CHUBU",
+      "type": "Commodity",
+      "name": "Electricity Japan Chubu Area",
+      "id": "01a25b0f-2673-73ce-a131-938acfb5f762"
+    },
+    {
+      "symbol": "POWER_MALIN",
+      "type": "Commodity",
+      "name": "Electricity CAISO Malin",
+      "id": "01a25b0f-2674-7dce-b4b0-7db3bb084b7f"
+    },
+    {
+      "symbol": "POWER_NL",
+      "type": "Commodity",
+      "name": "Electricity Netherlands",
+      "id": "01a25b0f-2675-7fb5-8b30-bb06aa8ec17b"
+    },
+    {
+      "symbol": "POWER_UK",
+      "type": "Commodity",
+      "name": "Electricity United Kingdom",
+      "id": "01a25b0f-2676-7584-ba3c-cf1189fffe97"
+    },
+    {
+      "symbol": "PROPANE_ANI",
+      "type": "Commodity",
+      "name": "Propane Argus Ningbo Index",
+      "id": "01a25b0f-2677-762a-9254-03e7e9634b38"
+    },
+    {
+      "symbol": "PROPANE_EDM",
+      "type": "Commodity",
+      "name": "Propane Edmonton",
+      "id": "01a25b0f-2678-783f-83e0-6a07319539eb"
+    },
+    {
+      "symbol": "PROPANE_HATT",
+      "type": "Commodity",
+      "name": "Propane Hattiesburg",
+      "id": "01a25b0f-2679-7a4d-935f-5fc0625e4884"
+    },
+    {
+      "symbol": "PROPANE_SONA_CP",
+      "type": "Commodity",
+      "name": "Propane Sonatrach CP",
+      "id": "01a25b0f-267a-79d8-9fa8-9cd71c0840cf"
+    },
+    {
+      "symbol": "REC_CT_CLASS1",
+      "type": "Commodity",
+      "name": "Connecticut Class I Renewable Energy Certificate",
+      "id": "01a25b0f-267b-7cf1-852a-1fc38f61313c"
+    },
+    {
+      "symbol": "REC_MA_CLASS1",
+      "type": "Commodity",
+      "name": "Massachusetts Class I Renewable Energy Certificate",
+      "id": "01a25b0f-267c-736e-b64c-3220e8f1f30c"
+    },
+    {
+      "symbol": "REC_MD_T1_NBL",
+      "type": "Commodity",
+      "name": "Maryland Tier 1 Non-Black Liquor Renewable Energy Credit",
+      "id": "01a25b0f-267d-78e0-853a-9faa5b5cd7c6"
+    },
+    {
+      "symbol": "REC_MD_TIER1",
+      "type": "Commodity",
+      "name": "Maryland Tier 1 Renewable Energy Credit",
+      "id": "01a25b0f-267e-71d7-b4cd-5bca24683d99"
+    },
+    {
+      "symbol": "REC_MRETS_WIND",
+      "type": "Commodity",
+      "name": "M-RETS Wind Renewable Energy Certificate",
+      "id": "01a25b0f-267f-7818-bf83-ab2098738613"
+    },
+    {
+      "symbol": "REC_NAR_WIND",
+      "type": "Commodity",
+      "name": "NAR Wind Renewable Energy Certificate",
+      "id": "01a25b0f-2680-7b2b-87c0-cd22253d6f55"
+    },
+    {
+      "symbol": "REC_NEPOOL_DQ1",
+      "type": "Commodity",
+      "name": "NEPOOL Dual Qualified Class I Renewable Energy Certificate",
+      "id": "01a25b0f-2681-70aa-ad02-ea297d64de10"
+    },
+    {
+      "symbol": "REC_NJ_CLASS1",
+      "type": "Commodity",
+      "name": "New Jersey Class I Renewable Energy Certificate",
+      "id": "01a25b0f-2682-794b-b5b6-f21dd7dc6f1a"
+    },
+    {
+      "symbol": "REC_NJ_CLASS2",
+      "type": "Commodity",
+      "name": "New Jersey Class II Renewable Energy Certificate",
+      "id": "01a25b0f-2683-76f7-b96d-d2e1c60d82fe"
+    },
+    {
+      "symbol": "REC_PJM_TQ1",
+      "type": "Commodity",
+      "name": "PJM Tri-Qualified Class I Renewable Energy Certificate",
+      "id": "01a25b0f-2684-76f2-ba87-b79fcc5fb07b"
+    },
+    {
+      "symbol": "REC_TX",
+      "type": "Commodity",
+      "name": "Texas Renewable Energy Certificate",
+      "id": "01a25b0f-2685-7c5c-97e9-f42278d43f7c"
+    },
+    {
+      "symbol": "REC_VA",
+      "type": "Commodity",
+      "name": "Virginia Renewable Energy Credit",
+      "id": "01a25b0f-2686-7ef7-ae53-2318c731b442"
+    },
+    {
+      "symbol": "RENEWDIESEL",
+      "type": "Commodity",
+      "name": "Renewable Diesel",
+      "id": "01a25b0f-2687-7815-99b0-474b60817dcb"
+    },
+    {
+      "symbol": "RIN_D5",
+      "type": "Commodity",
+      "name": "D5 Advanced Biofuel RIN",
+      "id": "01a25b0f-2688-75ba-b55a-53778665730f"
+    },
+    {
+      "symbol": "RVO",
+      "type": "Commodity",
+      "name": "Renewable Volume Obligation",
+      "id": "01a25b0f-2689-7d91-8669-98cc58f47fc0"
+    },
+    {
+      "symbol": "SAEC_PA",
+      "type": "Commodity",
+      "name": "Pennsylvania Solar Alternative Energy Credit",
+      "id": "01a25b0f-268a-77cf-aa50-21fb4050d7da"
+    },
+    {
+      "symbol": "SAF",
+      "type": "Commodity",
+      "name": "Sustainable Aviation Fuel",
+      "id": "01a25b0f-268b-7327-9316-627eac6602c9"
+    },
+    {
+      "symbol": "SGC",
+      "type": "Commodity",
+      "name": "Southern Green Canyon Crude Oil",
+      "id": "01a25b0f-268c-7624-8e63-2c3daab479da"
+    },
+    {
+      "symbol": "SPP_NORTH_HUB",
+      "type": "Commodity",
+      "name": "Electricity SPP North Hub",
+      "id": "01a25b0f-268d-76ee-a8c3-8ea5f4996623"
+    },
+    {
+      "symbol": "SPP_SOUTH_HUB",
+      "type": "Commodity",
+      "name": "Electricity SPP South Hub",
+      "id": "01a25b0f-268e-7824-9fb1-438b4251d926"
+    },
+    {
+      "symbol": "SREC_MA_CO2",
+      "type": "Commodity",
+      "name": "Massachusetts Solar Carve-Out II Renewable Energy Certificate",
+      "id": "01a25b0f-268f-7980-8877-ef322a5f7e33"
+    },
+    {
+      "symbol": "SREC_MD",
+      "type": "Commodity",
+      "name": "Maryland Solar Renewable Energy Credit",
+      "id": "01a25b0f-2690-76f1-96bc-6fd7756257d5"
+    },
+    {
+      "symbol": "SREC_NJ",
+      "type": "Commodity",
+      "name": "New Jersey Solar Renewable Energy Certificate",
+      "id": "01a25b0f-2691-7af7-95ce-e13ff1303ae6"
+    },
+    {
+      "symbol": "SREC_TX",
+      "type": "Commodity",
+      "name": "Texas Solar Renewable Energy Certificate",
+      "id": "01a25b0f-2692-7d72-8e3e-b2dfeca8f5dd"
+    },
+    {
+      "symbol": "SUGAR_WHITE",
+      "type": "Commodity",
+      "name": "White Sugar",
+      "id": "01a25b0f-2693-7509-b778-c060936d020f"
+    },
+    {
+      "symbol": "SULPHUR",
+      "type": "Commodity",
+      "name": "Sulphur",
+      "id": "01a25b0f-2694-7fa0-84fc-b5f3b8572bf8"
+    },
+    {
+      "symbol": "UKA",
+      "type": "Commodity",
+      "name": "UK Emission Allowance (UK ETS)",
+      "id": "01a25b0f-2695-739a-b1c1-0c245413abde"
+    },
+    {
+      "symbol": "WCA",
+      "type": "Commodity",
+      "name": "Washington Carbon Allowance",
+      "id": "01a25b0f-2696-7c36-a6b0-5ba58e80acd7"
+    },
+    {
+      "symbol": "WHEAT_UKFEED",
+      "type": "Commodity",
+      "name": "UK Feed Wheat",
+      "id": "01a25b0f-2697-7089-ae8e-1f3c36ab385f"
     }
   ]
 }
