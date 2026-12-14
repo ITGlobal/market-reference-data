@@ -607,6 +607,246 @@
       "specificationLink": "https://www.moex.com/ru/documents/24522"
     },
     {
+      "id": "01a2750e-8e25-70b0-a173-e0c348dd4d47",
+      "code": "AAOIF",
+      "name": "Однодневный фьючерсный контракт с автопролонгацией на Фиксинг МосБиржи AAOI",
+      "venue": "MISX",
+      "contractSize": 1,
+      "quoteUnit": "Currency",
+      "quoteAsset": "USD",
+      "settlementMethod": "Cash",
+      "underlying": {
+        "security": "US03823U1025"
+      },
+      "settlementFixing": "FIXAAOI",
+      "specificationLink": "https://www.moex.com/ru/documents/odnodnevnye-fyuchersnye-kontrakty-na-fiksingi-moskovskoj-birzhi-inostrannyh-tsennyh-bumag"
+    },
+    {
+      "id": "01a2750e-8e39-7436-a11c-c91815c469e6",
+      "code": "ALABF",
+      "name": "Однодневный фьючерсный контракт с автопролонгацией на Фиксинг МосБиржи ALAB",
+      "venue": "MISX",
+      "contractSize": 1,
+      "quoteUnit": "Currency",
+      "quoteAsset": "USD",
+      "settlementMethod": "Cash",
+      "underlying": {
+        "security": "US04626A1034"
+      },
+      "settlementFixing": "FIXALAB",
+      "specificationLink": "https://www.moex.com/ru/documents/odnodnevnye-fyuchersnye-kontrakty-na-fiksingi-moskovskoj-birzhi-inostrannyh-tsennyh-bumag"
+    },
+    {
+      "id": "01a2750e-8e3a-7dff-b1ad-0616a3952548",
+      "code": "ANTF",
+      "name": "Однодневный фьючерсный контракт с автопролонгацией на Фиксинг МосБиржи ANT",
+      "venue": "MISX",
+      "contractSize": 1,
+      "quoteUnit": "Currency",
+      "quoteAsset": "USD",
+      "settlementMethod": "Cash",
+      "underlying": {
+        "security": "US03703U1079"
+      },
+      "settlementFixing": "FIXANT",
+      "specificationLink": "https://www.moex.com/ru/documents/odnodnevnye-fyuchersnye-kontrakty-na-fiksingi-moskovskoj-birzhi-inostrannyh-tsennyh-bumag"
+    },
+    {
+      "id": "01a2750e-8e3b-7173-bd57-84ca391015fb",
+      "code": "ARMF",
+      "name": "Однодневный фьючерсный контракт с автопролонгацией на Фиксинг МосБиржи ARM",
+      "venue": "MISX",
+      "contractSize": 1,
+      "quoteUnit": "Currency",
+      "quoteAsset": "USD",
+      "settlementMethod": "Cash",
+      "underlying": {
+        "security": "US0420682058"
+      },
+      "settlementFixing": "FIXARM",
+      "specificationLink": "https://www.moex.com/ru/documents/odnodnevnye-fyuchersnye-kontrakty-na-fiksingi-moskovskoj-birzhi-inostrannyh-tsennyh-bumag"
+    },
+    {
+      "id": "01a2750e-8e3b-738d-8a54-c87761f12115",
+      "code": "BEF",
+      "name": "Однодневный фьючерсный контракт с автопролонгацией на Фиксинг МосБиржи BE",
+      "venue": "MISX",
+      "contractSize": 1,
+      "quoteUnit": "Currency",
+      "quoteAsset": "USD",
+      "settlementMethod": "Cash",
+      "underlying": {
+        "security": "US0937121079"
+      },
+      "settlementFixing": "FIXBE",
+      "specificationLink": "https://www.moex.com/ru/documents/odnodnevnye-fyuchersnye-kontrakty-na-fiksingi-moskovskoj-birzhi-inostrannyh-tsennyh-bumag"
+    },
+    {
+      "id": "01a2750e-8e3c-7b53-af09-ef18735d6acc",
+      "code": "CIENF",
+      "name": "Однодневный фьючерсный контракт с автопролонгацией на Фиксинг МосБиржи CIEN",
+      "venue": "MISX",
+      "contractSize": 1,
+      "quoteUnit": "Currency",
+      "quoteAsset": "USD",
+      "settlementMethod": "Cash",
+      "underlying": {
+        "security": "US1717793095"
+      },
+      "settlementFixing": "FIXCIEN",
+      "specificationLink": "https://www.moex.com/ru/documents/odnodnevnye-fyuchersnye-kontrakty-na-fiksingi-moskovskoj-birzhi-inostrannyh-tsennyh-bumag"
+    },
+    {
+      "id": "01a2750e-8e3c-7846-bb86-84df809baafc",
+      "code": "CRCLF",
+      "name": "Однодневный фьючерсный контракт с автопролонгацией на Фиксинг МосБиржи CRCL",
+      "venue": "MISX",
+      "contractSize": 1,
+      "quoteUnit": "Currency",
+      "quoteAsset": "USD",
+      "settlementMethod": "Cash",
+      "underlying": {
+        "security": "US1725731079"
+      },
+      "settlementFixing": "FIXCRCL",
+      "specificationLink": "https://www.moex.com/ru/documents/odnodnevnye-fyuchersnye-kontrakty-na-fiksingi-moskovskoj-birzhi-inostrannyh-tsennyh-bumag"
+    },
+    {
+      "id": "01a2750e-8e3d-7b48-b577-c170fc546d2f",
+      "code": "CRDOF",
+      "name": "Однодневный фьючерсный контракт с автопролонгацией на Фиксинг МосБиржи CRDO",
+      "venue": "MISX",
+      "contractSize": 1,
+      "quoteUnit": "Currency",
+      "quoteAsset": "USD",
+      "settlementMethod": "Cash",
+      "underlying": {
+        "security": "KYG254571055"
+      },
+      "settlementFixing": "FIXCRDO",
+      "specificationLink": "https://www.moex.com/ru/documents/odnodnevnye-fyuchersnye-kontrakty-na-fiksingi-moskovskoj-birzhi-inostrannyh-tsennyh-bumag"
+    },
+    {
+      "id": "01a2750e-8e3d-7cd2-9efc-fb174acc1996",
+      "code": "CRWVF",
+      "name": "Однодневный фьючерсный контракт с автопролонгацией на Фиксинг МосБиржи CRWV",
+      "venue": "MISX",
+      "contractSize": 1,
+      "quoteUnit": "Currency",
+      "quoteAsset": "USD",
+      "settlementMethod": "Cash",
+      "underlying": {
+        "security": "US21873S1087"
+      },
+      "settlementFixing": "FIXCRWV",
+      "specificationLink": "https://www.moex.com/ru/documents/odnodnevnye-fyuchersnye-kontrakty-na-fiksingi-moskovskoj-birzhi-inostrannyh-tsennyh-bumag"
+    },
+    {
+      "id": "01a2750e-8e3e-7c14-9c4d-572c70d787cd",
+      "code": "DUOLF",
+      "name": "Однодневный фьючерсный контракт с автопролонгацией на Фиксинг МосБиржи DUOL",
+      "venue": "MISX",
+      "contractSize": 1,
+      "quoteUnit": "Currency",
+      "quoteAsset": "USD",
+      "settlementMethod": "Cash",
+      "underlying": {
+        "security": "US26603R1068"
+      },
+      "settlementFixing": "FIXDUOL",
+      "specificationLink": "https://www.moex.com/ru/documents/odnodnevnye-fyuchersnye-kontrakty-na-fiksingi-moskovskoj-birzhi-inostrannyh-tsennyh-bumag"
+    },
+    {
+      "id": "01a2750e-8e3e-7b3f-8f76-0f41d6250f1f",
+      "code": "GTLBF",
+      "name": "Однодневный фьючерсный контракт с автопролонгацией на Фиксинг МосБиржи GTLB",
+      "venue": "MISX",
+      "contractSize": 1,
+      "quoteUnit": "Currency",
+      "quoteAsset": "USD",
+      "settlementMethod": "Cash",
+      "underlying": {
+        "security": "US37637K1088"
+      },
+      "settlementFixing": "FIXGTLB",
+      "specificationLink": "https://www.moex.com/ru/documents/odnodnevnye-fyuchersnye-kontrakty-na-fiksingi-moskovskoj-birzhi-inostrannyh-tsennyh-bumag"
+    },
+    {
+      "id": "01a2750e-8e3e-7848-820d-00a784c7e444",
+      "code": "IRENF",
+      "name": "Однодневный фьючерсный контракт с автопролонгацией на Фиксинг МосБиржи IREN",
+      "venue": "MISX",
+      "contractSize": 1,
+      "quoteUnit": "Currency",
+      "quoteAsset": "USD",
+      "settlementMethod": "Cash",
+      "underlying": {
+        "security": "AU0000185993"
+      },
+      "settlementFixing": "FIXIREN",
+      "specificationLink": "https://www.moex.com/ru/documents/odnodnevnye-fyuchersnye-kontrakty-na-fiksingi-moskovskoj-birzhi-inostrannyh-tsennyh-bumag"
+    },
+    {
+      "id": "01a2750e-8e3f-7ce1-a4d5-05949cb9c40a",
+      "code": "RDDTF",
+      "name": "Однодневный фьючерсный контракт с автопролонгацией на Фиксинг МосБиржи RDDT",
+      "venue": "MISX",
+      "contractSize": 1,
+      "quoteUnit": "Currency",
+      "quoteAsset": "USD",
+      "settlementMethod": "Cash",
+      "underlying": {
+        "security": "US75734B1008"
+      },
+      "settlementFixing": "FIXRDDT",
+      "specificationLink": "https://www.moex.com/ru/documents/odnodnevnye-fyuchersnye-kontrakty-na-fiksingi-moskovskoj-birzhi-inostrannyh-tsennyh-bumag"
+    },
+    {
+      "id": "01a2750e-8e3f-79b5-ab87-579a76270640",
+      "code": "SHOPF",
+      "name": "Однодневный фьючерсный контракт с автопролонгацией на Фиксинг МосБиржи SHOP",
+      "venue": "MISX",
+      "contractSize": 1,
+      "quoteUnit": "Currency",
+      "quoteAsset": "USD",
+      "settlementMethod": "Cash",
+      "underlying": {
+        "security": "CA82509L1076"
+      },
+      "settlementFixing": "FIXSHOP",
+      "specificationLink": "https://www.moex.com/ru/documents/odnodnevnye-fyuchersnye-kontrakty-na-fiksingi-moskovskoj-birzhi-inostrannyh-tsennyh-bumag"
+    },
+    {
+      "id": "01a2750e-8e40-78a4-abda-f62a6175ae2d",
+      "code": "SNOWF",
+      "name": "Однодневный фьючерсный контракт с автопролонгацией на Фиксинг МосБиржи SNOW",
+      "venue": "MISX",
+      "contractSize": 1,
+      "quoteUnit": "Currency",
+      "quoteAsset": "USD",
+      "settlementMethod": "Cash",
+      "underlying": {
+        "security": "US8334451098"
+      },
+      "settlementFixing": "FIXSNOW",
+      "specificationLink": "https://www.moex.com/ru/documents/odnodnevnye-fyuchersnye-kontrakty-na-fiksingi-moskovskoj-birzhi-inostrannyh-tsennyh-bumag"
+    },
+    {
+      "id": "01a2750e-8e40-7b66-9152-be2a74d8dbe4",
+      "code": "TEAMF",
+      "name": "Однодневный фьючерсный контракт с автопролонгацией на Фиксинг МосБиржи TEAM",
+      "venue": "MISX",
+      "contractSize": 1,
+      "quoteUnit": "Currency",
+      "quoteAsset": "USD",
+      "settlementMethod": "Cash",
+      "underlying": {
+        "security": "US0494681010"
+      },
+      "settlementFixing": "FIXTEAM",
+      "specificationLink": "https://www.moex.com/ru/documents/odnodnevnye-fyuchersnye-kontrakty-na-fiksingi-moskovskoj-birzhi-inostrannyh-tsennyh-bumag"
+    },
+    {
       "id": "01a15db5-c388-787e-bd89-6416c33f61d8",
       "code": "AAOIperpA",
       "name": "Бессрочный фьючерсный контракт на акции Applied Optoelectronics, Inc.",
@@ -722,6 +962,21 @@
       "settlementMethod": "Cash",
       "underlying": {
         "security": "KYG254571055"
+      },
+      "settlementFixing": "IUSD2",
+      "specificationLink": "https://spbexchange.ru/about/raskrytie_informacii/vn_norm_docs/specf_icb/"
+    },
+    {
+      "id": "01a27505-1e52-720b-9b2f-70e547c6f826",
+      "code": "ANTperpA",
+      "name": "Бессрочный фьючерсный контракт на акции Anthropic, PBC",
+      "venue": "SPBE",
+      "contractSize": 1,
+      "quoteUnit": "Currency",
+      "quoteAsset": "USD",
+      "settlementMethod": "Cash",
+      "underlying": {
+        "security": "US03703U1079"
       },
       "settlementFixing": "IUSD2",
       "specificationLink": "https://spbexchange.ru/about/raskrytie_informacii/vn_norm_docs/specf_icb/"

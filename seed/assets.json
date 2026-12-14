@@ -2489,6 +2489,12 @@
       "id": "01a0ed47-b495-75da-ae6d-9ba585db2d4b"
     },
     {
+      "symbol": "PEARL",
+      "type": "Crypto",
+      "name": "Pearl",
+      "id": "01a27505-1e46-7e7b-b277-de83e2a57639"
+    },
+    {
       "symbol": "PENDLE",
       "type": "Crypto",
       "name": "Pendle",

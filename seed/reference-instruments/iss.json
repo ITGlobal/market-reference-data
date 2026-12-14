@@ -6147,6 +6147,96 @@
       "venue": "MISX",
       "quoteUnit": "Points",
       "provider": "Московская Биржа"
+    },
+    {
+      "id": "01a274f8-1f23-76d9-9678-b6f7994b67f1",
+      "type": "Index",
+      "code": "FIXAAPL",
+      "description": "Фиксинг МосБиржи AAPL",
+      "venue": "MISX",
+      "quoteUnit": "Points",
+      "provider": "Московская Биржа"
+    },
+    {
+      "id": "01a274f8-1f24-7ba7-84a4-108d808e7af9",
+      "type": "Index",
+      "code": "FIXAVGO",
+      "description": "Фиксинг МосБиржи AVGO ",
+      "venue": "MISX",
+      "quoteUnit": "Points",
+      "provider": "Московская Биржа"
+    },
+    {
+      "id": "01a274f8-1f24-7014-b8c6-38d95239d63f",
+      "type": "Index",
+      "code": "FIXGOOGL",
+      "description": "Фиксинг МосБиржи GOOGL",
+      "venue": "MISX",
+      "quoteUnit": "Points",
+      "provider": "Московская Биржа"
+    },
+    {
+      "id": "01a274f8-1f24-7371-8f4b-b03905ab4ada",
+      "type": "Index",
+      "code": "FIXMCD",
+      "description": "Фиксинг МосБиржи MCD ",
+      "venue": "MISX",
+      "quoteUnit": "Points",
+      "provider": "Московская Биржа"
+    },
+    {
+      "id": "01a274f8-1f24-7134-b003-caa527b7506a",
+      "type": "Index",
+      "code": "FIXMRVL",
+      "description": "Фиксинг МосБиржи MRVL ",
+      "venue": "MISX",
+      "quoteUnit": "Points",
+      "provider": "Московская Биржа"
+    },
+    {
+      "id": "01a274f8-1f24-70ca-b4bc-ec1afd8bd725",
+      "type": "Index",
+      "code": "FIXMSFT",
+      "description": "Фиксинг МосБиржи MSFT",
+      "venue": "MISX",
+      "quoteUnit": "Points",
+      "provider": "Московская Биржа"
+    },
+    {
+      "id": "01a274f8-1f24-7781-8b67-f279b150b6f0",
+      "type": "Index",
+      "code": "FIXMU",
+      "description": "Фиксинг МосБиржи MU",
+      "venue": "MISX",
+      "quoteUnit": "Points",
+      "provider": "Московская Биржа"
+    },
+    {
+      "id": "01a274f8-1f24-717c-b600-507401f03092",
+      "type": "Index",
+      "code": "FIXNVDA",
+      "description": "Фиксинг МосБиржи NVDA",
+      "venue": "MISX",
+      "quoteUnit": "Points",
+      "provider": "Московская Биржа"
+    },
+    {
+      "id": "01a274f8-1f24-7b52-a000-d35d2ccbc26f",
+      "type": "Index",
+      "code": "FIXORCL",
+      "description": "Фиксинг МосБиржи ORCL ",
+      "venue": "MISX",
+      "quoteUnit": "Points",
+      "provider": "Московская Биржа"
+    },
+    {
+      "id": "01a274f8-1f24-7b7e-bcb9-52266e2cecbb",
+      "type": "Index",
+      "code": "FIXWMT",
+      "description": "Фиксинг МосБиржи WMT ",
+      "venue": "MISX",
+      "quoteUnit": "Points",
+      "provider": "Московская Биржа"
     }
   ]
 }

@@ -1629,6 +1629,20 @@
       "specificationLink": "https://support.deribit.com/hc/en-us/articles/31424969384605-Linear-Perpetual"
     },
     {
+      "id": "01a27505-ac70-7526-8a56-91fc59a1e25a",
+      "code": "PEARL_USDC-PERPETUAL",
+      "name": "PEARL_USDC perpetual",
+      "venue": "XDRB",
+      "contractSize": 1,
+      "quoteUnit": "Currency",
+      "quoteAsset": "USDC",
+      "settlementMethod": "Cash",
+      "underlying": {
+        "asset": "PEARL"
+      },
+      "specificationLink": "https://support.deribit.com/hc/en-us/articles/31424969384605-Linear-Perpetual"
+    },
+    {
       "id": "01a0ed7b-469a-784a-8212-ecd4b19b8beb",
       "code": "PENDLE_USDC-PERPETUAL",
       "name": "PENDLE_USDC perpetual",
