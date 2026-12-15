@@ -179,6 +179,18 @@
       "provider": "Binance"
     },
     {
+      "id": "01a274fb-8179-70b7-8aa8-592b453a5ac1",
+      "type": "Index",
+      "code": "ANDDUSDT",
+      "description": "Binance ANDD index price",
+      "venue": "XBNF",
+      "quoteUnit": "Currency",
+      "settlementAsset": "USDT",
+      "base": "ANDD",
+      "methodology": "Index price of ANDD in USDT, computed by Binance as a weighted average of vendor prices. Weights as of 2026-12-14: dxfeed ANDD:USLF24//uindex(USDTUSD) 34.65%, kaiko KK_RFR_ANDDUSD//uindex(USDTUSD) 34.65%, databento ANDD//uindex(USDTUSD) 14.85%, massive FMV.ANDD//uindex(USDTUSD) 14.85%, binance_future ANDDUSDT 0.99%. Binance changes the composition; current one: GET https://fapi.binance.com/fapi/v1/constituents?symbol=ANDDUSDT",
+      "provider": "Binance"
+    },
+    {
       "id": "01a159aa-8b46-7c36-bf11-2aca08ee7c56",
       "type": "Index",
       "code": "ANETUSDT",
@@ -212,6 +224,18 @@
       "settlementAsset": "USDT",
       "base": "ANT",
       "methodology": "Pre-IPO price of ANT in USDT, computed by Binance; the company is not publicly listed",
+      "provider": "Binance"
+    },
+    {
+      "id": "01a274fb-8179-7c3f-bff0-5ad2b3cd35c2",
+      "type": "Index",
+      "code": "ANUUUSDT",
+      "description": "Binance ANUU index price",
+      "venue": "XBNF",
+      "quoteUnit": "Currency",
+      "settlementAsset": "USDT",
+      "base": "ANUU",
+      "methodology": "Index price of ANUU in USDT, computed by Binance as a weighted average of vendor prices. Weights as of 2026-12-14: dxfeed ANUU:USLF24//uindex(USDTUSD) 34.65%, kaiko KK_RFR_ANUUUSD//uindex(USDTUSD) 34.65%, databento ANUU//uindex(USDTUSD) 14.85%, massive FMV.ANUU//uindex(USDTUSD) 14.85%, binance_future ANUUUSDT 0.99%. Binance changes the composition; current one: GET https://fapi.binance.com/fapi/v1/constituents?symbol=ANUUUSDT",
       "provider": "Binance"
     },
     {
@@ -713,6 +737,18 @@
       "settlementAsset": "USDT",
       "base": "CYPH",
       "methodology": "Index price of CYPH in USDT, computed by Binance as a weighted average of vendor prices. Weights as of 2026-10-20: dxfeed CYPH:USLF24//uindex(USDTUSD) 25.74%, kaiko KK_RFR_CYPHUSD//uindex(USDTUSD) 25.74%, pyth_pro CYPH//uindex(USDTUSD) 25.74%, databento CYPH//uindex(USDTUSD) 11.03%, massive FMV.CYPH//uindex(USDTUSD) 11.03%, binance_future CYPHUSDT 0.74%. Binance changes the composition; current one: GET https://fapi.binance.com/fapi/v1/constituents?symbol=CYPHUSDT",
+      "provider": "Binance"
+    },
+    {
+      "id": "01a274fb-8179-775a-95de-9c323bb50d8c",
+      "type": "Index",
+      "code": "DAMDUSDT",
+      "description": "Binance DAMD index price",
+      "venue": "XBNF",
+      "quoteUnit": "Currency",
+      "settlementAsset": "USDT",
+      "base": "DAMD",
+      "methodology": "Index price of DAMD in USDT, computed by Binance as a weighted average of vendor prices. Weights as of 2026-12-14: dxfeed DAMD:USLF24//uindex(USDTUSD) 25.74%, kaiko KK_RFR_DAMDUSD//uindex(USDTUSD) 25.74%, pyth_pro DAMD//uindex(USDTUSD) 25.74%, databento DAMD//uindex(USDTUSD) 11.03%, massive FMV.DAMD//uindex(USDTUSD) 11.03%, binance_future DAMDUSDT 0.74%. Binance changes the composition; current one: GET https://fapi.binance.com/fapi/v1/constituents?symbol=DAMDUSDT",
       "provider": "Binance"
     },
     {
@@ -1826,6 +1862,18 @@
       "settlementAsset": "USDT",
       "base": "NVDL",
       "methodology": "Index price of NVDL in USDT, computed by Binance as a weighted average of vendor prices. Weights as of 2026-10-20: dxfeed NVDL:USLF24//uindex(USDTUSD) 25.74%, kaiko KK_RFR_NVDLUSD//uindex(USDTUSD) 25.74%, pyth_pro NVDL//uindex(USDTUSD) 25.74%, databento NVDL//uindex(USDTUSD) 11.03%, massive FMV.NVDL//uindex(USDTUSD) 11.03%, binance_future NVDLUSDT 0.74%. Binance changes the composition; current one: GET https://fapi.binance.com/fapi/v1/constituents?symbol=NVDLUSDT",
+      "provider": "Binance"
+    },
+    {
+      "id": "01a274fb-8179-7d4c-aad7-4234b3ecd442",
+      "type": "Index",
+      "code": "NVDUSDT",
+      "description": "Binance NVD index price",
+      "venue": "XBNF",
+      "quoteUnit": "Currency",
+      "settlementAsset": "USDT",
+      "base": "NVD",
+      "methodology": "Index price of NVD in USDT, computed by Binance as a weighted average of vendor prices. Weights as of 2026-12-14: dxfeed NVD:USLF24//uindex(USDTUSD) 25.74%, kaiko KK_RFR_NVDUSD//uindex(USDTUSD) 25.74%, pyth_pro NVD//uindex(USDTUSD) 25.74%, databento NVD//uindex(USDTUSD) 11.03%, massive FMV.NVD//uindex(USDTUSD) 11.03%, binance_future NVDUSDT 0.74%. Binance changes the composition; current one: GET https://fapi.binance.com/fapi/v1/constituents?symbol=NVDUSDT",
       "provider": "Binance"
     },
     {

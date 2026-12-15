@@ -3170,6 +3170,22 @@
       "issuerName": "Biomea Fusion, Inc."
     },
     {
+      "id": "01a274fa-2ea4-7ab2-88bc-ad2cd70b4fc7",
+      "key": "BMG0171K2008@ITSL",
+      "isin": "BMG0171K2008",
+      "kind": "Equity",
+      "name": "Alibaba Health Information Technology Limited",
+      "issuerName": "Alibaba Health Information Technology Limited"
+    },
+    {
+      "id": "01a274fa-2ea5-763c-a835-fe36806eba06",
+      "key": "BMG162371022@ITSL",
+      "isin": "BMG162371022",
+      "kind": "Equity",
+      "name": "Brookfield Corporation Ltd.",
+      "issuerName": "Brookfield Corporation Ltd."
+    },
+    {
       "id": "01a1165e-d544-7286-8245-2c618afd6897",
       "key": "BMI@ITSL",
       "isin": "US0565251081",
@@ -11402,6 +11418,22 @@
       "issuerName": "Kingsway Corporation"
     },
     {
+      "id": "01a274fa-2ea5-765b-9ec8-50775922d5bd",
+      "key": "KYG531521071@ITSL",
+      "isin": "KYG531521071",
+      "kind": "Equity",
+      "name": "Korsana Biosciences, Inc.",
+      "issuerName": "Korsana Biosciences, Inc."
+    },
+    {
+      "id": "01a274fa-2ea5-7f46-9bef-a1de57c14917",
+      "key": "KYG677001078@ITSL",
+      "isin": "KYG677001078",
+      "kind": "Equity",
+      "name": "Opera Limited",
+      "issuerName": "Opera Limited"
+    },
+    {
       "id": "01a1165e-d545-71c4-b169-5f9a2c797304",
       "key": "KYMR@ITSL",
       "isin": "US5015751044",
@@ -18529,6 +18561,14 @@
       "issuerName": "Tidal Trust II"
     },
     {
+      "id": "01a274fa-2ea5-7b5d-a1f1-eb86e04cc090",
+      "key": "SMDS@ITSL",
+      "isin": "US23335X2045",
+      "kind": "Equity",
+      "name": "depositary receipt of Citibank, N.A. representing ordinary share of DS Smith plc",
+      "issuerName": "Citibank, N.A."
+    },
+    {
       "id": "01a1165e-d545-7837-ac99-0a85d2f12833",
       "key": "SMG@ITSL",
       "isin": "US8101861065",
@@ -20654,6 +20694,14 @@
       "issuerName": "ProShares Trust"
     },
     {
+      "id": "01a274fa-2ea5-79ab-9ba1-dc5309a8d4c6",
+      "key": "US03836J3005@ITSL",
+      "isin": "US03836J3005",
+      "kind": "Equity",
+      "name": "Aprea Therapeutics, Inc.",
+      "issuerName": "Aprea Therapeutics, Inc."
+    },
+    {
       "id": "01a1165e-d545-7a3e-8c05-c72ba394ec8e",
       "key": "US042908@ITSL",
       "isin": "US912810FJ26",
@@ -20729,6 +20777,22 @@
       "issuerName": "KALA BIO, Inc."
     },
     {
+      "id": "01a274fa-2ea5-7688-af6e-3185cba6e3eb",
+      "key": "US66986U1025@ITSL",
+      "isin": "US66986U1025",
+      "kind": "Equity",
+      "name": "NovaGold Corporation",
+      "issuerName": "NovaGold Corporation"
+    },
+    {
+      "id": "01a274fa-2ea5-7aee-8f3b-cf0aec73e7ce",
+      "key": "US69317D1046@ITSL",
+      "isin": "US69317D1046",
+      "kind": "Equity",
+      "name": "PBT Land and Minerals, Inc.",
+      "issuerName": "PBT Land and Minerals, Inc."
+    },
+    {
       "id": "01a22c5d-2216-7a14-af94-a146c00d8e11",
       "key": "US74350X4051@ITSL",
       "isin": "US74350X4051",
@@ -20743,6 +20807,14 @@
       "kind": "Fund",
       "name": "ProShares Trust",
       "issuerName": "ProShares Trust"
+    },
+    {
+      "id": "01a274fa-2ea5-709f-941f-93797113ff2c",
+      "key": "US75574U8201@ITSL",
+      "isin": "US75574U8201",
+      "kind": "Equity",
+      "name": "Ready Capital Corporation",
+      "issuerName": "Ready Capital Corporation"
     },
     {
       "id": "01a22c5d-2216-7bb6-b0a4-f36c02133360",

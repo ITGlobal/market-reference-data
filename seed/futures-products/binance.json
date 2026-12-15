@@ -1082,6 +1082,23 @@
       "specificationLink": "https://www.binance.com/en/about-legal/contractspecs-usdmperpetualamzn"
     },
     {
+      "id": "01a274fb-823d-759d-ac6c-b1e4a64d546d",
+      "code": "ANDDUSDT",
+      "name": "ANDD perpetual",
+      "venue": "XBNF",
+      "contractSize": 1,
+      "quoteUnit": "Currency",
+      "quoteAsset": "USDT",
+      "settlementMethod": "Cash",
+      "underlying": {
+        "reference": {
+          "code": "ANDDUSDT",
+          "venue": "XBNF"
+        }
+      },
+      "specificationLink": "https://www.binance.com/en/about-legal/contract-specifications-equities-securities"
+    },
+    {
       "id": "01a159aa-8b54-7028-8ee7-66b156b5291b",
       "code": "ANETUSDT",
       "name": "ANET perpetual",
@@ -1158,6 +1175,23 @@
         }
       },
       "specificationLink": "https://www.binance.com/en/about-legal/contractspecs-usdmperpetualant"
+    },
+    {
+      "id": "01a274fb-823d-7944-a914-cd3c84216312",
+      "code": "ANUUUSDT",
+      "name": "ANUU perpetual",
+      "venue": "XBNF",
+      "contractSize": 1,
+      "quoteUnit": "Currency",
+      "quoteAsset": "USDT",
+      "settlementMethod": "Cash",
+      "underlying": {
+        "reference": {
+          "code": "ANUUUSDT",
+          "venue": "XBNF"
+        }
+      },
+      "specificationLink": "https://www.binance.com/en/about-legal/contract-specifications-equities-securities"
     },
     {
       "id": "01a144c4-d129-7964-a4dd-460e1042aff5",
@@ -3845,6 +3879,23 @@
         "asset": "CYS"
       },
       "specificationLink": "https://www.binance.com/en/about-legal/contractspecs-usdsmperpetual"
+    },
+    {
+      "id": "01a274fb-823d-7a70-8b9d-3c7aab73ec78",
+      "code": "DAMDUSDT",
+      "name": "DAMD perpetual",
+      "venue": "XBNF",
+      "contractSize": 1,
+      "quoteUnit": "Currency",
+      "quoteAsset": "USDT",
+      "settlementMethod": "Cash",
+      "underlying": {
+        "reference": {
+          "code": "DAMDUSDT",
+          "venue": "XBNF"
+        }
+      },
+      "specificationLink": "https://www.binance.com/en/about-legal/contract-specifications-equities-securities"
     },
     {
       "id": "01a144c4-d129-7782-9a90-7ba673d306b1",
@@ -8968,6 +9019,23 @@
         }
       },
       "specificationLink": "https://www.binance.com/en/about-legal/contractspecs-usdmperpetualnvdl"
+    },
+    {
+      "id": "01a274fb-823d-7661-96ab-46cf33de9bb2",
+      "code": "NVDUSDT",
+      "name": "NVD perpetual",
+      "venue": "XBNF",
+      "contractSize": 1,
+      "quoteUnit": "Currency",
+      "quoteAsset": "USDT",
+      "settlementMethod": "Cash",
+      "underlying": {
+        "reference": {
+          "code": "NVDUSDT",
+          "venue": "XBNF"
+        }
+      },
+      "specificationLink": "https://www.binance.com/en/about-legal/contract-specifications-equities-securities"
     },
     {
       "id": "01a159aa-8b54-73f4-a46d-bc1ff69324dd",
