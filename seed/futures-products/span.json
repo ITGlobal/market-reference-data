@@ -24024,22 +24024,6 @@
       }
     },
     {
-      "id": "01a0fbf5-08a0-749d-933b-4d8b90b50e1f",
-      "code": "XEURBI",
-      "name": "CME EUR/USD XCCY BASIS INDEX",
-      "venue": "XCME",
-      "contractSize": 125000,
-      "quoteUnit": "Currency",
-      "quoteAsset": "USD",
-      "settlementMethod": "Cash",
-      "underlying": {
-        "reference": {
-          "code": "CMEXEURBI",
-          "venue": "XCME"
-        }
-      }
-    },
-    {
       "id": "01a0fbf5-08a0-7e7a-b8ad-665c92f25e61",
       "code": "XFT",
       "name": "BTIC SP 500 FINANCIAL SECTOR TIC",
